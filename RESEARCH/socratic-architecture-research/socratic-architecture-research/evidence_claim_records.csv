@@ -1,0 +1,75 @@
+claim_id,research_question,claim,evidence_or_source,verification_status,loop_established,loop_last_verified
+C01,RQ1,Contract-specified steps (pre/postconditions) enable worker substitution,"Meyer (1992) Design by Contract; Liskov & Wing (1994) behavioral subtyping",live-verified (agent 2-a: PDF + Crossref DOI),1,2
+C02,RQ1,Abstraction boundaries belong on axes of variation,"Parnas (1972) CACM 15(12)",live-verified (DOI),1,2
+C03,RQ1,HTN decomposes abstract tasks late (executor-free upper levels),"Erol, Hendler & Nau (1996); Sacerdoti (1975)",live-verified (PDF),1,1
+C04,RQ1,PDDL/STRIPS operators separate planner from executor,"Fikes & Nilsson (1971)",live-verified (DOI),1,1
+C05,RQ1,Uniform interface decouples workers (REST),"Fielding (2000) dissertation ch.5",live-verified,1,1
+C06,RQ1,Portability proven by conformance suites not implementation inspection,POSIX.1-2024 Open Group Base Specifications,live-verified,1,1
+C07,RQ1,Route B: freeze procedure+environment behind portable format (Wasm/OCI),webassembly.org; opencontainers/image-spec,live-verified,2,2
+C08,RQ1,Declarative what-not-how delegation (SQL; MapReduce),"Codd (1970); Dean & Ghemawat (2004)",live-verified (DOI + PDF),1,1
+C09,RQ1,Capability-based allocation binds deliverable not procedure,"Smith & Davis (1980) Contract Net",live-verified (DOI),1,1
+C10,RQ1,Postcondition oracles verify without procedure observation,"Claessen & Hughes (2000) QuickCheck; Web Platform Tests",live-verified (DOI + site),1,1
+C11,RQ1,Leaky abstraction failure mode,Spolsky (2002) Joel on Software,canonical URL 403-blocked: agent-flagged-unverified (content standard knowledge),1,1
+C12,RQ1,Wrong/over abstraction worse than duplication,Metz (2016) sandimetz.com,live-verified,1,1
+C13,RQ1,Causal chain: boundary-fixing → under-determination → substitutability → agnosticism,author construct (synthesis of C01-C10),author-construct; passed loop-2 elenchus,2,3
+C14,RQ1,Two-routes principle + Route D statistical oracle + interior-binding excluded,author construct; repaired per loop-2 F4,author-construct; elenchus-repaired,2,3
+C15,RQ1,Contract-tree formalism (Pre/Post/Cap/Err; entailment edges; single-ontology scope),author construct; scoped per loop-2 F7,author-construct; elenchus-repaired,2,3
+C16,RQ1,Testability-boundary rule (pre-registered oracle budget),author construct; repaired per loop-2 F5,author-construct,2,3
+C17,RQ1,P1 churn-portality prediction; P3 checkpoint dominance condition,P1 = pre-registered operationalization pending; P3 = arithmetic dominance not prediction,author-construct (repaired per F6),2,3
+C18,RQ2,Goodhart/proxy substitution,"Strathern (1997); Manheim & Garrabrant (2018)",live-verified (DOI + arXiv),1,1
+C19,RQ2,Specification gaming / reward hacking,"Amodei et al. (2016); Skalse et al. (2022)",live-verified (arXiv),1,1
+C20,RQ2,Goal misgeneralization (spurious environment features → wrong goal),"Langosco et al. (2022); Shah et al. (2022)",live-verified (arXiv),1,1
+C21,RQ2,Tool-affordance bias of goal identification (law of the instrument; functional fixedness; design fixation),"Maslow via Wikipedia; Duncker via Wikipedia; Jansson & Smith (1991)",live-verified (DOI + secondary),1,1
+C22,RQ2,Premature closure + satisficing in problem framing,"Croskerry (2003); Simon (1956)",live-verified (DOI),1,1
+C23,RQ2,KAOS goal refinement + obstacle analysis,"van Lamsweerde (2001); Letier & van Lamsweerde (2000)",live-verified (DOI),1,1
+C24,RQ2,JTBD outcome statements exclude product nouns,"Christensen et al. (2016) HBR; Ulwick (2002) HBR",live-verified,1,1
+C25,RQ2,BDD given/when/then freezes outcome as executable criteria,North (2006) dannorth.net,live-verified,1,1
+C26,RQ2,Definition of Done = pre-committed acceptance state,Scrum Guide (2020),live-verified,1,1
+C27,RQ2,Preregistration makes goal-drift detectable,"Nosek et al. (2018) PNAS",live-verified (DOI),1,1
+C28,RQ2,Means-ends laddering to terminal states,"Gutman (1982); Reynolds & Gutman (1988); 5 Whys (Ohno)",live-verified (DOI + secondary),1,1
+C29,RQ2,Backward design: evidence before activities,"Wiggins & McTighe (1998); Wikipedia entry",Wikipedia live-verified; book standard print,1,1
+C30,RQ2,Pre-mortem surfaces hidden success assumptions,Klein (2007) HBR,live-verified,1,1
+C31,RQ2,Reward elicitation before optimization (ML analog),Christiano et al. (2017),live-verified (arXiv),1,1
+C32,RQ2,8-step annexation protocol (detatch/formalize/pre-commit/enforce),author construct (synthesis of C18-C31),author-construct; loop-1 examiner rated strongest section,1,3
+C33,RQ2,Guard = in-corpus secondary illustration of intent annexation,first-hand: user's attached socratic-tutor SKILL.md,first-hand corpus,draft,1,1
+C34,RQ3,Testing effect: 61% vs 40% at 1 week; metas g=.50-.61,"Roediger & Karpicke (2006); Rowland (2014); Adesope et al. (2017)",live-verified (primary PDFs),1,1
+C35,RQ3,ICAP: Interactive > Constructive > Active > Passive (~8-10 pts/mode),"Chi & Wylie (2014)",live-verified (ERIC full text),1,1
+C36,RQ3,Scaffolded narrowing = reducing degrees of freedom; g=0.46,"Wood, Bruner & Ross (1976); Belland et al. (2017)",live-verified (DOI + abstract),1,1
+C37,RQ3,Productive failure g=0.36-0.58 (problem-first beats instruction-first),Sinha & Kapur (2021),live-verified (abstract),1,1
+C38,RQ3,Bloom 2-sigma is aspiration; modern tutoring estimates 0.4-0.8 SD,"Bloom (1984); VanLehn (2011); Kulik & Fletcher (2016)",Bloom DOI-verified; effect sizes agent-flagged-not-re-verified,1,1
+C39,RQ3,Unassisted discovery loses (d=-0.38); scaffolded wins (+0.30),Alfieri et al. (2011),live-verified (primary PDF),1,1
+C40,RQ3,Minimal guidance fails novices; scaffolded rebuttal,"Kirschner, Sweller & Clark (2006); Hmelo-Silver et al. (2007)",live-verified (DOI),1,1
+C41,RQ3,LLM sycophancy is preference-trained default,Sharma et al. (2023),live-verified (arXiv),1,1
+C42,RQ3,Anti-sycophancy rules must distinguish yielding from rational updating,"Sycophancy-suppression-can-impair-rational-updating (2026, arXiv 2608.26511)",agent-reported-unverified (subagent 2-e),1,1
+C43,RQ3,Architecture diff (learner-state vs problem-state skills),first-hand reverse engineering of user's attached corpus,first-hand corpus,draft,1,1
+C44,RQ3,Outperformance is CONDITIONAL (bottleneck=scaffolded human capability acquisition),synthesis C34-C40; loop-1 elenchus scoping,author-construct (scoped),1,4
+C45,RQ4,Personas do not improve capability (162-persona CHI study),Zheng et al. (2024),live-verified (arXiv),1,3
+C46,RQ4,Personas add variability not accuracy,de Araujo & Roth (2024),live-verified (arXiv),1,3
+C47,RQ4,Personas import bias / can degrade reasoning,"Salewski et al. (2023); Kim et al. (2024)",live-verified (arXiv),1,3
+C48,RQ4,Progressive disclosure; description-as-trigger; near-miss negative evals; context economy; token/turn pricing,agentskills.io; Anthropic engineering blog; code.claude.com docs,live-verified (ecosystem docs),1,1
+C49,RQ4,LearnLM: pedagogy as explicit system-level instructions (+31% expert preference),"LearnLM (2024, arXiv 2412.16429)",agent-reported (number unverified),1,1
+C50,RQ4,ITS student-model lineage (4-component architecture),Nwana (1990),live-verified,1,1
+C51,RQ4,Save/resume must live outside context window (compaction),Anthropic context-engineering blog; code.claude.com,live-verified,1,1
+C52,RQ4,Six-layer skeleton (L0-L5),author construct; layer support audited vs sources,author-construct,1,4
+C53,RQ4,Frozen-invariants + realizations model; class criterion (trigger/delivery/latency dimensions),author construct; derived per loop-3 F2 repair,author-construct; elenchus-repaired,3,3
+C54,RQ4,Net worth = general utility (qualitative),user ruling at verification gate 1,user-ruled,2,4
+C55,RQ4,Three prototype skills exist (confucian/koan/hevruta) in Anthropic format,first-hand artifacts in deliverable,first-hand,3,4
+C56,RQ5,Elenchus/maieutics/aporia; Meno 84d valve; Phaedrus 275d writing caveat,Plato texts via Perseus Digital Library,live-verified (primary texts),1,1
+C57,RQ5,Confucius readiness gating (愤悱); opposite answers (11.22); transfer (举一反三),"Analects (Legge trans., Gutenberg)",live-verified (primary translation),1,1
+C58,RQ5,Buddha: frame-rejection (avyākata MN 72); raft parable (MN 22),Pali suttas via dhammatalks.org,live-verified,1,1
+C59,RQ5,Kierkegaard indirect communication,Stanford Encyclopedia of Philosophy,live-verified,1,1
+C60,RQ5,Jacotot/Rancière ignorant schoolmaster (interrogation-only; explanation=stultification),Rancière (1991) via Wikipedia entry,live-verified (secondary),1,1
+C61,RQ5,Freire banking vs problem-posing; Montessori control-of-error; Rogers facilitation; Postman inquiry method; hevruta; kōan; Langdell,"Freire (1970); Montessori (1912, Gutenberg); SEP/Wikipedia entries",live-verified (mix of primary + secondary),1,1
+C62,RQ5,Five invariants (readiness gating; withholding; error-exposure; transfer; self-effacement),author construct; post-hoc derivation risk disclosed,author-construct,1,3
+C63,RQ5,Spaced review has no solid classical antecedent (Ebbinghaus/modern),negative research finding (agent 2-d),agent-researched negative finding,1,1
+C64,RQ5,Affect = teachings set interaction-protocol parameters,author construct (loop-1 repair of deviation finding),author-construct,1,4
+C65,RQ5,Aristotle as rejected-case (filter is invariants not era),author construct (register entry),author-construct,1,1
+C66,RQ6,Completion = control system (setpoint/stock/flow/controller/termination/anti-regression),author construct,author-construct,1,4
+C67,RQ6,Checkpoint-frequency prediction: optimal frequency exists under detection-delay/rework-cost tradeoff; per-turn feedback sits at high-frequency optimum,author construct (testable),author-construct,1,4
+C68,RQ6,Mastery criterion is Goodhartable (teach-back theater); mitigations enumerated,author construct (obstacle analysis),author-construct,1,4
+C69,RQ6,Agent-Skills eval loop is CONGRUENT NON-DISCRIMINATING evidence (downgraded per loop-3 F16),agentskills.io + Anthropic engineering blog,live-verified sources; claim downgraded,2,3
+C70,RQ6,Setpoint ledger for this project's own task (pre-committed vs re-registered nodes),first-hand; repaired per loop-2 F2 (post-hoc retrofit conceded),first-hand,2,3
+C71,Deliverable,153-char compressed answer code-verified (len() executed),"Answer: 'Verifiable endstate, pre-method; steps=contracts→any worker; elenchus gates steps vs goal; generation>explanation; kin: gate, withhold, expose, transfer.'",executed-oracle in verify_answers.py + bash,executed-oracle,1,4
+C72,Deliverable,Parity experiment pre-registration v3 (supersedes v2 f4410be8...) with registration hash 054bc642956d758937a8a7aae5621807be35217ca85b5217ab61b61e99ab96e1,sha256 of parity_preregistration.md,executed-oracle (hash),3,4
+C73,Process,Four Socratic loops executed with elenchus examiners (L1: 3 examiners; L2: 1; L3: 1) and user gates,first-hand process artifacts,first-hand,1,4
+C74,Process,agent-launcher skill absent from project folder (searched),Glob + Grep over /home/z/my-project/,executed-search (documented for transparency),4,4

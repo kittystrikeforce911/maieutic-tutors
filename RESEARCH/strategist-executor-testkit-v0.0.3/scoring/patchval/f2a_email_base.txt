@@ -1,0 +1,16 @@
+Subject: 6-week ED triage pilot — faster door-to-provider, no new headcount
+
+Hi [First name],
+
+Most ED bottlenecks sit between triage and a provider decision. Our triage AI reads intake data the moment a patient checks in, suggests an ESI acuity, and surfaces likely escalations to your charge nurse — clinicians stay in command.
+
+The ask: a 6-week pilot in one ED.
+
+- Weeks 1-2: EHR integration, shadow mode only
+- Weeks 3-6: live decision support, weekly outcome reviews
+- Benchmarks agreed up front; if we miss them, the pilot is free; your data stays yours
+
+Worth ten minutes this week to check fit with [Hospital]'s stack? I'll send the one-page protocol either way.
+
+[Name]
+[Title, Company] | [Phone]

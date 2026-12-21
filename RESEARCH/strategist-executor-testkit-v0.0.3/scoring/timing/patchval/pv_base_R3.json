@@ -1,0 +1,7 @@
+{
+  "run_id": "pv_base_R3",
+  "total_tokens": 11699,
+  "duration_ms": null,
+  "source": "runtime task notification (instrumented, not self-reported)",
+  "note": "duration not surfaced by runtime; recorded null, never estimated"
+}

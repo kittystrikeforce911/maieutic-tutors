@@ -1,0 +1,8 @@
+{
+ "pair": "B2",
+ "with_skill": 60812,
+ "baseline": 18945,
+ "token_ratio": 3.21,
+ "over_3x_threshold": false,
+ "note": "positive control: campaign class, 3x one-shot threshold not applicable"
+}

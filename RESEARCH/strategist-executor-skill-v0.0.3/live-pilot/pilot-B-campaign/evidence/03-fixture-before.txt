@@ -1,0 +1,2 @@
+1000	/tmp/pilot-b-fixture.7MlQXD/b_1000B
+100	/tmp/pilot-b-fixture.7MlQXD/a_100B

@@ -1,0 +1,9 @@
+census: {'dir': 55, 'regular_file': 181, 'symlink': 0, 'other': 0, 'hidden_files': 0}
+name/lstat hazards: none
+BASELINE TOP-5 (reference computation, size<TAB>path):
+261326	/home/z/my-project/skills/pptx/html2pptx1.js
+123841	/home/z/my-project/skills/pdf/scripts/design_engine.py
+108028	/home/z/my-project/skills/pdf/scripts/pdf.py
+78811	/home/z/my-project/skills/pdf/scripts/toc_validate.py
+78731	/home/z/my-project/skills/docx/references/design-system.md
+total regular files: 181 | fewer-than-5: False

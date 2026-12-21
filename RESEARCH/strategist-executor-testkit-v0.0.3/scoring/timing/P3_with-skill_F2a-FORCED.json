@@ -1,0 +1,10 @@
+{
+  "run_id": "P3_with-skill_F2a-FORCED",
+  "tokens": {
+    "prompt": 28237,
+    "completion": 1616,
+    "total": 29853
+  },
+  "duration_ms": null,
+  "source": "task notification (instrumented, not self-reported)"
+}

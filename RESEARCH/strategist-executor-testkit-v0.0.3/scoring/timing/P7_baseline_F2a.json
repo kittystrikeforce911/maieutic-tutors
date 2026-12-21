@@ -1,0 +1,10 @@
+{
+  "run_id": "P7_baseline_F2a",
+  "tokens": {
+    "prompt": 34602,
+    "completion": 1268,
+    "total": 35870
+  },
+  "duration_ms": null,
+  "source": "task notification (instrumented, not self-reported)"
+}

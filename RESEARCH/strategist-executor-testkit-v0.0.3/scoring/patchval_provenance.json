@@ -1,0 +1,13 @@
+{
+  "final_skill_text": "SKILL.md prod-ready patched (PC1-PC11, SR-5 fixes, comments stripped) - the delivered text",
+  "sha256_final": "16091fa882bad657db8b7ffdf3df16a29ded1758340e303f6f605ffc3b456625",
+  "bytes_final": 20190,
+  "validation_battery_text": "SKILL.md as frozen after SR-5 fixes, BEFORE PC11 - the text the 13-probe + 4-baseline + 2-judge battery ran on (pins: 33ab4cb5 after SR-5 fixes 1-4 + minors; 1aa9cfba7b8e3674adf8e9dec6901172d1730e9f263981c04cf96c848fefec61 after the SR-5 floor-test-clause adoption; that final pre-PC11 freeze is 1aa9cfba...fec61)",
+  "sha256_validation_battery": "1aa9cfba7b8e3674adf8e9dec6901172d1730e9f263981c04cf96c848fefec61",
+  "pre_SR5_draft_pin": "b1ffec41472d2aa62d162fd611305f483b242808428aed4edc2806d6812f93fc",
+  "post_SR5_intermediate_pin": "33ab4cb5eb46e2467c2bdecac1fc7d832195c50420b955c4b8f0d782d0400359",
+  "original_battery_pin": "9605e39a9b28e6f6f5628e478f4525104c8956012c246660a7a29312b84b926f",
+  "pinned_at": "2026-12-21",
+  "pinned_by": "patch-validation pass (this session); pin history completed per SR-6 L4",
+  "note": "the full battery ran on 1aa9cfba...fec61; PC11 was applied afterward and validated by the separate pv_ws_R4_pc11 run on 16091fa8...6625; the original 34-probe battery ran on 9605e39a...b926f"
+}

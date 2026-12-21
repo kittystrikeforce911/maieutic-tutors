@@ -1,0 +1,9 @@
+{
+ "run_id": "base_F2e",
+ "batch": "B",
+ "total_tokens": 10528,
+ "duration_ms": null,
+ "source": "task notification instrumentation",
+ "captured": "2026-12-21",
+ "estimate_only": false
+}

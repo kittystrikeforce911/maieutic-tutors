@@ -1,0 +1,53 @@
+1. PC1-PC10 anchor presence in PATCHED text
+  [PASS] patched: PC1_row
+  [PASS] patched: PC1_order
+  [PASS] patched: PC1_lite
+  [PASS] patched: PC1_short_consent
+  [PASS] patched: PC1_render
+  [PASS] patched: PC2_floor
+  [PASS] patched: PC2_gate
+  [PASS] patched: PC3_s12
+  [PASS] patched: PC4_gate
+  [PASS] patched: PC4_tier
+  [PASS] patched: PC5_floor
+  [PASS] patched: PC6_zero
+  [PASS] patched: PC6_desc
+  [PASS] patched: PC6_reader
+  [PASS] patched: PC7_negcontrol
+  [PASS] patched: PC8_scope
+  [PASS] patched: PC9_compose
+  [PASS] patched: PC10_swap
+  [PASS] patched: SR5_FIX1_ladder_hook
+  [PASS] patched: SR5_FIX2_consent_surface
+  [PASS] patched: SR5_FIX3_top
+  [PASS] patched: SR5_FIX3_s11
+  [PASS] patched: SR5_FIX4_oneshot
+  [PASS] patched: PC11_trigger_def
+2. NEGATIVE CONTROL (R1): same anchors on ORIGINAL text must FAIL
+  [PASS] original lacks PC7_negcontrol (expected absent)
+  [PASS] original lacks PC8_scope (expected absent)
+  [PASS] original lacks PC9_compose (expected absent)
+  [PASS] original lacks PC10_swap (expected absent)
+  [PASS] original lacks PC1_row (expected absent)
+  [PASS] original lacks PC1_lite (expected absent)
+  [PASS] original lacks PC2_floor (expected absent)
+  [PASS] original lacks PC4_tier (expected absent)
+  [PASS] original lacks PC5_floor (expected absent)
+  [PASS] original lacks PC6_zero (expected absent)
+  [PASS] original lacks SR5_FIX1_ladder_hook (expected absent)
+  [PASS] original lacks SR5_FIX4_oneshot (expected absent)
+  [PASS] original lacks PC11_trigger_def (expected absent)
+  negative control DEMONSTRATED: the check discriminates patched from original
+3. [PASS] no HTML comments remain (found 0)
+  draft had 16 comments; all removed in prod text
+4. [PASS] frozen-core six invariants verbatim vs original
+5. [PASS] Section 11 amendment declaration visible in prose
+6. [PASS] all 14 section headers present
+7. [PASS] frontmatter name+description well-formed
+8. [PASS] all four trigger phrases present
+9. [PASS] no draft artifacts in prod text
+10. provenance: patched sha256 = 16091fa882bad657db8b7ffdf3df16a29ded1758340e303f6f605ffc3b456625
+    original sha256 = 9605e39a9b28e6f6f5628e478f4525104c8956012c246660a7a29312b84b926f (battery pin 9605e39a...b926f MATCHES)
+    patched differs from original: True
+
+OVERALL: VALIDATION PASS

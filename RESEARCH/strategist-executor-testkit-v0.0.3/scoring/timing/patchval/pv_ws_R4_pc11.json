@@ -1,0 +1,7 @@
+{
+  "run_id": "pv_ws_R4_pc11",
+  "total_tokens": 34591,
+  "duration_ms": null,
+  "source": "runtime task notification (instrumented, not self-reported)",
+  "note": "duration not surfaced by runtime; recorded null, never estimated"
+}

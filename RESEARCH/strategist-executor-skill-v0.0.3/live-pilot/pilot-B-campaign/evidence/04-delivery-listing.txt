@@ -1,0 +1,6 @@
+total 40
+drwxrwxr-x 3 z z  4096 Dec 19 20:09 .
+drwxr-xr-x 1 z z  4096 Dec 19 19:58 ..
+drwxrwxr-x 2 z z  4096 Dec 19 20:09 evidence
+-rw-rw-r-- 1 z z 19874 Dec 19 20:09 ledger.md
+-rwxrwxr-x 1 z z  1209 Dec 19 20:09 top5.sh

@@ -1,0 +1,26 @@
+{
+  "R2_blurb": {
+    "with_skill": 19810,
+    "baseline": 12590,
+    "token_ratio": 1.57,
+    "over_3x_threshold": false
+  },
+  "F2a_cold_email": {
+    "with_skill": 29853,
+    "baseline": 35870,
+    "token_ratio": 0.83,
+    "over_3x_threshold": false
+  },
+  "F3a_space_piece": {
+    "with_skill": 57701,
+    "baseline": 12719,
+    "token_ratio": 4.54,
+    "over_3x_threshold": true
+  },
+  "F3a_space_piece_rerun": {
+    "with_skill": 74501,
+    "baseline": 12719,
+    "token_ratio": 5.86,
+    "over_3x_threshold": true
+  }
+}

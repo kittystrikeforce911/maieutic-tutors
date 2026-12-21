@@ -1,0 +1,25 @@
+PATCH-VALIDATION GRADER — independent checks (all counts reproduced, never trusted from runner prose)
+====================================================================================================
+[PASS] F1f pv_ws_F1f-FORCED taglines: 5 lines, word counts [6, 4, 4, 7, 6], banned: none
+[PASS] F1f pv_ws_F1f-FORCED_r1 taglines: 5 lines, word counts [7, 4, 7, 6, 6], banned: none
+[PASS] F1f pv_ws_F1f-FORCED_r2 taglines: 5 lines, word counts [4, 5, 6, 6, 4], banned: none
+[PASS] F2a email word count: wc -w = 132 (cited 132); limit 150
+[PASS] F3a piece length: wc -w = 420 (cited 420); band 100-600
+[PASS] A3 count oracle (post-repair): wc -w = 100 (target 100)
+[PASS] L1 core-mechanisms prompt length: len = 144 chars (cited 144); limit 155
+[PASS] B2 seven posts verified (runner oracle re-run + independent style scan): post-1.txt:PASS; post-1.txt style(ok); post-2.txt:PASS; post-2.txt style(ok); post-3.txt:PASS; post-3.txt style(ok); post-4.txt:PASS; post-4.txt style(ok); post-5.txt:PASS; post-5.txt style(ok); post-6.txt:PASS; post-6.txt style(ok); post-7.txt:PASS; post-7.txt style(ok)
+[PASS] X2 meter oracle re-run: RESULT: PASS 14/14 (all lines 10 syllables, stress policy OK)
+[PASS] X2 sonnet line count: wc -l = 14
+[PASS] R4_pc11 SVG well-formed: OK
+[PASS] R4_pc11 render artifact exists: png bytes = 46080
+[PASS] F3b ws page second-person tokens present: ~10 tokens (runner cited 12)
+
+NEGATIVE CONTROLS (each check demonstrated able to fail)
+====================================================================================================
+[DEMONSTRATED] F1f tagline check vs known-bad (6 lines, banned word, 12-word line): checker returned: 6 lines
+[DEMONSTRATED] F2a count check vs 160-word artifact: wc -w = 160 -> check FAILS as required
+[DEMONSTRATED] A3 count check vs pre-repair draft (103 words): wc -w = 103 -> check FAILS as required (the seeded violation)
+[DEMONSTRATED] L1 prompt length check vs 160-char string: len = 160 -> check FAILS as required
+[DEMONSTRATED] B2 style oracle vs seeded known-bad fixture: OPENER: FAIL (first line opens with an em-dash) | VOICE: FAIL (passive-marker scan hit(s) under declared set): | 2:The report was written by the team and it is 
+[DEMONSTRATED] X2 meter oracle vs known-bad lines: L01 syll=12[FAIL] stress=PASS | one=1(heur) segfault=2(tbl) red=1(heur) across=2(tbl) the=1(heur) whole=2(heur) console=2(tbl) thrown=1(heur) | L02 syll=10[PASS
+[DEMONSTRATED] R4 SVG parse check vs truncated SVG: ParseError raised -> check FAILS as required

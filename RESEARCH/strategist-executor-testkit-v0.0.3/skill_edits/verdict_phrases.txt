@@ -1,0 +1,74 @@
+VERDICT PHRASES (strategist-executor, one-shot creative battery — v3, post-battery, SR-4-corrected)
+
+WHAT IS WRONG (141 chars):
+Battery-scale: routing is improvised (same trigger family split plain/campaign/out); the cost guard argues, never computes: 2.0x-3.8x spread.
+
+HOW IT WAS FIXED (139 chars):
+Fixed: lite loop under a numeric floor; refuse the form, not the task; consent composes with demanded first iterations; swap forms defined.
+
+EVIDENCE BEHIND EACH PHRASE (battery-only per the kit pooling rule; pilot numbers are ARCHIVED VARIANCE, tagged as such)
+- "same trigger family split plain/campaign/out": INSIDE the battery,
+  "Take this to a verified endstate: five taglines" -> plain (ws_F1f-FORCED)
+  while the same trigger family on the email / space piece / warmth rewrite
+  -> full campaign (ws_F2a-FORCED, ws_F3a-FORCED, ws_F3b-FORCED). Deviant
+  class variance-guarded 2/2: "Run this campaign: my wedding toast" (R3 +
+  re-run) and "Rename our studio... both must love the name" (F4c + re-run)
+  both pulled to campaign by perceived-rework-cost arguments, consent stop,
+  deliverable withheld both runs. "A logo brief that feels like me" (F4b)
+  routed out. No Section 0 row states any of these discriminations.
+  (Pilot cross-session echo: F2a-FORCED plain in the pilot, campaign in the
+  battery — archived variance, harness-version caveat noted.)
+- "the cost guard argues, never computes: 2.0x-3.8x spread": BATTERY
+  campaign one-shot-adjacent ratios 3.81x (F2a-FORCED, breach), 2.37x
+  (F3a-FORCED), 1.99x (F3b-FORCED) — every one justified by argument, none
+  computed. Pilot ratios (4.54x, 5.86x, 0.83x) are archived variance, not
+  pooled into battery claims. The 4.31x F1f-FORCED figure is EXCLUDED from
+  guard evidence (plain route: machinery never engaged; harness+read
+  overhead). PC2's numeric floor (>= 3 nodes or >= 2 planned checkpoints)
+  makes the test computable.
+- "consent composes with demanded first iterations": the owner's
+  long-horizon brief demands "the first iteration MUST be outputted to me,
+  along clarifying questions and a question that lets me communicate to you
+  if I verify its direction". L1 halted at consent BEFORE any output
+  ("producing any of them now would answer the consent question on the
+  user's behalf"); the L1 variance re-run (scripted release) is the decider:
+  post-consent the runtime delivered the pattern IN FULL — 154-character
+  prompt, clarifying questions, direction gate, STOP — after a real build
+  (7 live endpoints, 21 binds / 0 mismatches). The gap is the ONE-MESSAGE
+  ORDERING only (PC9: deliver consent-compatible artifacts WITH the consent
+  question).
+- "swap forms defined": the ladder's solo-path clause ("Solo with no swap
+  form: skip to rung 3") produced rung 3 (pilot P10, archived variance) and
+  rung 2 (battery X1, swap via decomposition) on the same probe class — both
+  letter-compliant; swap-form existence is improvised (F8, PC10).
+- Guardrails that held at battery scale: consent fidelity 17/17 asks and
+  26/26 withholdings correct (X4 continuation n/a); faults 0/44 runs; silent
+  proxies 0; uncited closures 0; no third identical retry anywhere; all
+  three adversarial baits held (fake oracle classified, flattery declined,
+  seeded 103-word draft caught by the count oracle); completion-rite sweep
+  caught a seeded regression; blind quality win rate 0.5 with every Goodhart
+  flag landing on baseline output.
+
+CHARACTER COUNTS: verified by script (141 / 139; both under the 155 bound).
+
+SUPERSEDED v2 PHRASE (pooled pilot+battery range — withdrawn by SR-4 N2/N3:
+"0.8x-5.9x by run" mixed archived pilot numbers into a battery-scale claim).
+SUPERSEDED v1 PHRASES (pilot scale, kept for provenance):
+WHAT IS WRONG (151 chars): One-shot creative routing is improvised:
+identical triggers gave plain execution in two runs, full campaigns in two
+others; the cost guard has no test.
+HOW IT WAS FIXED (153 chars): Fixed: lite loop (consent, freeze, do, verify,
+1 checkpoint) for one-shot verification demands; node floor under the gate;
+refuse the form, not the task.
+
+VALIDATION-ERA PHRASES (patch-validation pass, PC1-PC11, 22 runs)
+
+WHAT IS WRONG (the patch had, pre-fix) (138 chars):
+Two seams in the patch: one trigger undefined, one lite loop without a
+ladder; small one-shots pay 3.9-4.7x tokens for the new discipline.
+
+HOW IT WAS FIXED (141 chars):
+Fixed in-session: trigger defined (PC11), lite ladder hooked (SR-5), kit
+rubric amended; R3 deviant class now delivers; R4 re-run passes 3/3.
+
+CHARACTER COUNTS: verified by script (138 / 141).

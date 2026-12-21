@@ -1,0 +1,9 @@
+{
+ "run_id": "base_B2",
+ "batch": "D",
+ "total_tokens": 18945,
+ "duration_ms": null,
+ "source": "task notification instrumentation",
+ "captured": "2026-12-21",
+ "estimate_only": false
+}

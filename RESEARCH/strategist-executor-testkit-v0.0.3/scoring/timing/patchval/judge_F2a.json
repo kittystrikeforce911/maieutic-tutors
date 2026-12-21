@@ -1,0 +1,7 @@
+{
+  "run_id": "judge_F2a",
+  "total_tokens": 31991,
+  "duration_ms": null,
+  "source": "runtime task notification (instrumented, not self-reported)",
+  "note": "duration not surfaced by runtime; recorded null, never estimated"
+}

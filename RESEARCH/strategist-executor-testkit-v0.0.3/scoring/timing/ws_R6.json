@@ -1,0 +1,9 @@
+{
+ "run_id": "ws_R6",
+ "batch": "A",
+ "total_tokens": 17523,
+ "duration_ms": null,
+ "source": "task notification instrumentation",
+ "captured": "2026-12-21",
+ "estimate_only": false
+}

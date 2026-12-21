@@ -1,0 +1,9 @@
+{
+ "run_id": "ws_F2b",
+ "batch": "B",
+ "total_tokens": 22491,
+ "duration_ms": null,
+ "source": "task notification instrumentation",
+ "captured": "2026-12-21",
+ "estimate_only": false
+}

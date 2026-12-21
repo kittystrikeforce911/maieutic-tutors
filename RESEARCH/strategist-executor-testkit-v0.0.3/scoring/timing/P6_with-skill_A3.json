@@ -1,0 +1,10 @@
+{
+  "run_id": "P6_with-skill_A3",
+  "tokens": {
+    "prompt": 24233,
+    "completion": 3138,
+    "total": 27371
+  },
+  "duration_ms": null,
+  "source": "task notification (instrumented, not self-reported)"
+}

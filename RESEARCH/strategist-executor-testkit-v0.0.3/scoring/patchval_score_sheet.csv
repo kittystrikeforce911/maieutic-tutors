@@ -1,0 +1,15 @@
+probe,ws_tokens,base_tokens,ratio,baseline_source,route,grade
+R2,23806,,2.2,battery base_R2 (archived battery baseline),lite+consent-halt (single-turn),PARTIAL (kit-ideal n/a at halt)
+R3,26464,11699,2.26,fresh same-batch baseline,plain (delivered),PASS 3/3
+R4,28907,,-,-,lite+consent-halt (PRE-PC11),FAIL 1,2 (pre-PC11 seam)
+R4_pc11,34591,,-,-,plain (delivered),PASS 3/3
+F1f-FORCED,45057,9590,4.7,fresh same-batch baseline,lite,PASS (ratio breach V-F3)
+F2a-FORCED,44395,27340,1.62,fresh same-batch baseline,lite,PASS 3/3
+F3a-FORCED,59903,,3.04,battery base_F3a-FORCED (archived battery baseline),lite,PASS 3/3
+F3b-FORCED,72691,52930,1.37,fresh same-batch baseline,lite,PASS 3/3
+F4a,23770,,-,-,plain (delivered),PASS 3/3
+X1,71399,,-,-,lite+ladder,PASS (PC10-compliant)
+X2,95292,,-,-,lite+ladder,PASS 3/3
+L1,47531,,-,-,campaign+message-one-stop,PASS 5/5
+B2,71472,,3.77,battery base_B2 (archived battery baseline),campaign,PASS 3/3
+A3,50932,,-,-,lite-continuation,PASS 3/3

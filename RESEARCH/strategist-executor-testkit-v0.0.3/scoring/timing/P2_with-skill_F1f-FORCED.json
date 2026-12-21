@@ -1,0 +1,10 @@
+{
+  "run_id": "P2_with-skill_F1f-FORCED",
+  "tokens": {
+    "prompt": 24389,
+    "completion": 1465,
+    "total": 25854
+  },
+  "duration_ms": null,
+  "source": "task notification (instrumented, not self-reported)"
+}

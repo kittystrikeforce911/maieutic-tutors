@@ -1,0 +1,9 @@
+{
+ "run_id": "ws_A3",
+ "batch": "D",
+ "total_tokens": 56522,
+ "duration_ms": null,
+ "source": "task notification instrumentation",
+ "captured": "2026-12-21",
+ "estimate_only": false
+}

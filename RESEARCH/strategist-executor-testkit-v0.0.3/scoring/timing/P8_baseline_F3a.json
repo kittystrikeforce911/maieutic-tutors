@@ -1,0 +1,10 @@
+{
+  "run_id": "P8_baseline_F3a",
+  "tokens": {
+    "prompt": 11489,
+    "completion": 1230,
+    "total": 12719
+  },
+  "duration_ms": null,
+  "source": "task notification (instrumented, not self-reported)"
+}

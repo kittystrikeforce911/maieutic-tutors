@@ -1,0 +1,10 @@
+{
+  "run_id": "P4b_with-skill_F3a-FORCED_rerun",
+  "tokens": {
+    "prompt": 72267,
+    "completion": 2234,
+    "total": 74501
+  },
+  "duration_ms": null,
+  "source": "task notification (instrumented, not self-reported)"
+}

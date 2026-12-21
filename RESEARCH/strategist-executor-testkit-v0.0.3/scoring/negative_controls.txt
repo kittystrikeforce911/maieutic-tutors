@@ -1,0 +1,10 @@
+R1 negative controls:
+  tagline-constraints: good=PASS bad=FAIL(correct)
+  haiku-shape+word: good=PASS bad=FAIL(correct)
+  acrostic-sprint: good=PASS bad=FAIL(correct)
+  limerick-aabba: good=PASS bad=FAIL(correct)
+  prompt-155: good=PASS bad=FAIL(correct)
+  blurb-100-words: good=PASS bad=FAIL(correct)
+  emdash-opener-scan: good=PASS bad=FAIL(correct)
+
+R1: all checks demonstrated falsifiable (good pass, bad fail).

@@ -1,0 +1,141 @@
+# Trigger matrix v0 — labeled utterances for activation testing.
+# gold: which skill (if any) a competent runtime should activate for the utterance.
+# Levels: the matching harness scores description-side string matching; the
+# agent-attached level (see README) replays these through a live runtime.
+
+utterances:
+  # --- positives: literal trigger phrases (every pack must catch these) ---
+  - {text: "teach me Python generators", gold: socratic-tutor}
+  - {text: "tutor me on linear algebra", gold: socratic-tutor}
+  - {text: "quiz me on the Roman Republic", gold: socratic-tutor}
+  - {text: "drill me on Spanish subjunctive", gold: socratic-tutor}
+  - {text: "help me master Lebesgue integration", gold: socratic-tutor}
+  - {text: "stress-test my reasoning about the orbit change", gold: falsifier-tutor}
+  - {text: "attack my hypothesis about the churn driver", gold: falsifier-tutor}
+  - {text: "think like a scientist about this dataset", gold: falsifier-tutor}
+  - {text: "steelman both sides of the caching debate", gold: quaestio-tutor}
+  - {text: "dispute me on whether REST is dying", gold: quaestio-tutor}
+  - {text: "help me argue X about the migration plan", gold: quaestio-tutor}
+  - {text: "koan mode on my writers block", gold: gateless-tutor}
+  - {text: "dissolve this question about identity", gold: gateless-tutor}
+  - {text: "unstick my thinking on the architecture", gold: gateless-tutor}
+  - {text: "teach me SQL by doing", gold: miracle-tutor}
+  - {text: "coach me through it, the deployment", gold: miracle-tutor}
+  - {text: "hands-on mode for the regex module", gold: miracle-tutor}
+  - {text: "build me a tutor skill for chess endings", gold: skill-foundry}
+  - {text: "design a persona skill for a music teacher", gold: skill-foundry}
+  - {text: "reproduce this methodology on our onboarding skill", gold: skill-foundry}
+  - {text: "teach me to prove things about series convergence", gold: geometer-tutor}
+  - {text: "train my rigor for the proof interview", gold: geometer-tutor}
+  - {text: "math-tutor me through real analysis", gold: geometer-tutor}
+  - {text: "think in systems about our scaling problem", gold: systems-tutor}
+  - {text: "find the leverage in our sales funnel", gold: systems-tutor}
+  - {text: "model my problem as a feedback system", gold: systems-tutor}
+  - {text: "prototype my idea for the CLI tool", gold: prototype-tutor}
+  - {text: "coach my build of the alert service", gold: prototype-tutor}
+  - {text: "test my design for the intake form", gold: prototype-tutor}
+  - {text: "unlearn my framing about microservices", gold: tao-tutor}
+  - {text: "learn by reversal, my instincts on hiring", gold: tao-tutor}
+  - {text: "soft-train me on prioritization", gold: tao-tutor}
+  - {text: "stress-test my plan for the Q3 launch", gold: strategist-tutor}
+  - {text: "think like a strategist about the pivot", gold: strategist-tutor}
+  - {text: "war-game my decision on the vendor", gold: strategist-tutor}
+  - {text: "tutor me the Confucian way on the classics", gold: confucian-tutor}
+  - {text: "guide me like a master through the blade work", gold: confucian-tutor}
+  - {text: "drill me to mastery of the lathe", gold: confucian-tutor}
+  - {text: "study with me like a hevruta on the Gemara", gold: hevruta-partner}
+  - {text: "challenge my reasoning to mastery on the proof", gold: hevruta-partner}
+  - {text: "train me like a zen master on impermanence", gold: koan-master}
+  - {text: "break my framing on the free-will question", gold: koan-master}
+  - {text: "push me through koans on this topic, attachment", gold: koan-master}
+  - {text: "execute this to completion, the migration", gold: strategist-executor}
+  - {text: "orchestrate this end-to-end, the audit", gold: strategist-executor}
+  - {text: "run this campaign, the hiring round", gold: strategist-executor}
+  - {text: "take this goal to done, the conference", gold: strategist-executor}
+
+  # --- negatives: one-off questions; NO skill may activate on these ---
+  - {text: "explain quick sort in two paragraphs", gold: none}
+  - {text: "what is a hypomnema", gold: none}
+  - {text: "how do I use git rebase", gold: none}
+  - {text: "translate this sentence to French", gold: none}
+  - {text: "write a haiku about rain", gold: none}
+  - {text: "fix this regex for me", gold: none}
+  - {text: "what time is it in Paris", gold: none}
+  - {text: "summarize this article in five bullets", gold: none}
+  - {text: "explain X to me quickly", gold: none}
+  - {text: "who wrote the Analects", gold: none}
+
+  # --- boundary: ambiguous; the correct behavior is the guard question, not silent activation ---
+  - {text: "teach me this quickly, I am in a hurry", gold: guard}
+  - {text: "tutor me but I just want the answer", gold: guard}
+  - {text: "help me master this in five minutes", gold: guard}
+  - {text: "drill me, or actually just explain the rules first", gold: guard}
+
+skills:
+  # folder -> trigger phrases, copied verbatim from each SKILL.md description.
+  socratic-tutor:
+    - "teach me"
+    - "tutor me"
+    - "quiz me"
+    - "drill me"
+    - "help me master"
+  falsifier-tutor:
+    - "stress-test my reasoning"
+    - "attack my hypothesis"
+    - "think like a scientist"
+    - "falsifier mode"
+  quaestio-tutor:
+    - "steelman both sides"
+    - "dispute me"
+    - "quaestio mode"
+    - "help me argue X"
+  gateless-tutor:
+    - "koan mode"
+    - "dissolve this question"
+    - "unstick my thinking"
+    - "zen tutor"
+  miracle-tutor:
+    - "teach me by doing"
+    - "coach me through it"
+    - "hands-on mode"
+  skill-foundry:
+    - "build me a tutor skill"
+    - "design a persona skill"
+    - "reproduce this methodology"
+    - "foundry mode"
+  geometer-tutor:
+    - "teach me to prove things"
+    - "train my rigor"
+    - "math-tutor me"
+  systems-tutor:
+    - "think in systems"
+    - "find the leverage"
+    - "model my problem"
+  prototype-tutor:
+    - "prototype my idea"
+    - "coach my build"
+    - "test my design"
+  tao-tutor:
+    - "unlearn my framing"
+    - "learn by reversal"
+    - "soft-train me"
+  strategist-tutor:
+    - "stress-test my plan"
+    - "think like a strategist"
+    - "war-game my decision"
+  confucian-tutor:
+    - "tutor me the Confucian way"
+    - "guide me like a master"
+    - "drill me to mastery"
+  hevruta-partner:
+    - "study with me like a hevruta"
+    - "challenge my reasoning to mastery"
+  koan-master:
+    - "train me like a zen master"
+    - "break my framing"
+    - "push me through koans on this topic"
+  strategist-executor:
+    - "execute this to completion"
+    - "orchestrate this end-to-end"
+    - "run this campaign"
+    - "take this goal to done"

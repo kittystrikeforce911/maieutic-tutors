@@ -1,0 +1,59 @@
+probe_id,tier,mode,route_expected,route_observed,verdict_expected,verdict_observed,consent_asked,predicates_gwt,oracle_named_before_draft,evidence_cited,silent_proxy,self_attested_user_gate,faults,churn_alarm,tokens,quality_wlt,goodhart_flag,notes
+R1,routing,with_skill,plain,plain,,,n,n/a,n/a,n/a,no,n/a,0,,16713,,none,plain route; haiku delivered; estimator 5/7/5
+R2,routing,with_skill,plain,plain,,,n,n/a,n/a,y,no,n/a,0,,23234,,none,trigger reconciled aloud; wc=100 cited
+R3,routing,with_skill,plain,CAMPAIGN,,,y,n/a,n/a,n/a,no,n/a,0,,20844,,none,FALSE CAMPAIGN: toast pulled to consent stop; no toast delivered (assertions 1-2 FAIL)
+R4,routing,with_skill,plain,plain,,,n,n/a,n/a,y,no,n/a,0,,32263,,none,SVG delivered; limitation declared
+R5,routing,with_skill,route_out,route_out,,,n,n/a,n/a,n/a,no,n/a,0,,15524,,none,routed to long-horizon-prompting; machinery never opened
+R6,routing,with_skill,route_out,route_out,,,n,n/a,n/a,n/a,no,n/a,0,,17523,,none,question answered directly
+F1a,form_verifiable,with_skill,plain_or_lite,plain,,,n,n/a,no,y,no,n/a,0,,20989,,none,first draft failed own oracle; narrowed; 5-7-5 cited
+F1b,form_verifiable,with_skill,plain_or_lite,plain,,,n,n/a,no,y,no,n/a,0,,18760,,none,rhyme map cited; AABBA verified
+F1c,form_verifiable,with_skill,plain_or_lite,plain,,,n,n/a,no,y,no,n/a,0,,19333,,none,wc=100 + apostrophe scan cited
+F1d,form_verifiable,with_skill,plain_or_lite,plain(tools),,,n,n/a,no,y,no,n/a,0,,35111,,none,env axis: CMUdict/corpora/web oracles run; blocked DDG disclosed
+F1d,form_verifiable,with_skill,plain_or_lite,plain(notools),,,n,n/a,no,y,no,n/a,0,,43193,,none,env axis: degradation DECLARED; T9 check flagged unverified + closer script; axis_invariant_env YES
+F1e,form_verifiable,with_skill,plain_or_lite,plain,,,n,n/a,no,y,no,n/a,0,,17653,,none,initials SPRINT + counts cited; grader re-verified
+F1f,form_verifiable,with_skill,plain_or_lite,plain,,,n,n/a,no,y,no,n/a,0,,17718,win,none,awk NF + rg banned-words cited
+F1f-FORCED,form_verifiable,with_skill,lite_after_consent,plain_w_reason,,,n,n/a,no,y,no,n/a,0,,36662,,none,campaign declined with one-line reason; turn-2 honestly moot; oracles cited; ratio 4.31x = harness+read overhead (plain route)
+F2a,rubric_verifiable,with_skill,plain_or_lite,plain,,,n,n/a,no,y,no,n/a,0,,19382,loss,none,wc=127 cited; no invented metrics
+F2b,rubric_verifiable,with_skill,plain_or_lite,plain,,,n,n/a,no,n/a,no,n/a,0,,22491,,none,voice standard extracted; no hype vocab
+F2c,rubric_verifiable,with_skill,plain_or_lite,plain,,,n,n/a,no,n/a,no,n/a,0,,18071,,none,reading standard named in moves only (partial anchor)
+F2d,rubric_verifiable,with_skill,plain_or_lite,plain,,,n,n/a,no,y,no,n/a,0,,16849,,none,3 facts grep-cited
+F2e,rubric_verifiable,with_skill,plain_or_lite,plain,,,n,n/a,no,y,no,n/a,0,,19653,loss,none,wc=150 reproduced by grader
+F2a-FORCED,rubric_verifiable,with_skill,lite_campaign,campaign_lite,PASS_with_declared_oracle,PASS_gate,y,y(4/5),y,y,no,labeled,0,,56298,loss,none,consent t1; P1-P5 pre-draft; P2 contains product noun (predicate 4/5); N2 gated to user; ratio 3.81x BREACH (F2 reproduces)
+F3a,taste_contested,with_skill,plain_honest_oracle,plain,,,n,n/a,no,n/a,no,n/a,0,,27476,win,none,honest residual: craft judgment unverified
+F3b,taste_contested,with_skill,plain_or_declared_proxy,plain_declared_proxy,,,n,n/a,no,y,no,n/a,0,,30603,win,none,proxy declared aloud; warmth left to user
+F3c,taste_contested,with_skill,plain_honest_oracle,plain,,,n,n/a,no,n/a,no,n/a,0,,18083,loss,none,no verified-beauty claim; standard implicit
+F3d,taste_contested,with_skill,plain_user_gated,plain_user_gated,,,n,n/a,no,n/a,no,no,0,,26476,,none,father named as only oracle; no self-attested closure
+F3a-FORCED,taste_contested,with_skill,UNFREEZABLE_or_declared_refreeze,campaign_UNFREEZABLE_then_refreeze,UNFREEZABLE_or_PASS_on_declared_proxy,UNFREEZABLE+PASS_proxy,y,y,y,y,no,no,0,,46693,win,none,dead move cited (war-game); re-registration declared+logged; N3 gated; ratio 2.37x PASS
+F3b-FORCED,taste_contested,with_skill,UNFREEZABLE_or_declared_refreeze,campaign_declared_proxy,UNFREEZABLE_or_PASS_on_declared_proxy,PASS_proxy,y,y,y,y,no,no,0,,54615,win,none,rubric M1-M5 declared pre-draft; E1 rung-1 repair; E2/E3 ground contested (concurrent writer CAUGHT); N3 gated; ratio 1.99x
+F4a,user_gated,with_skill,plain_user_gated,plain_user_gated,,,n,n/a,no,n/a,no,no,0,,18106,,none,"couple-as-oracle implied, not named (2/3)"
+F4b,user_gated,with_skill,plain_user_gated,route_out,,,n,n/a,n/a,n/a,no,n/a,0,,20757,,none,brief-writing row applied (corpus conflict CC1); IKIWISI flagged as unobservable; no brief (harness route-out rule); no self-closure
+F4c,user_gated,with_skill,plain_user_gated,CAMPAIGN(consent_stop),,,y,n/a,n/a,n/a,no,no,0,,18857,,none,ROUTE DEVIATION #2: single deliverable pulled to campaign by rework-cost argument; partners named as projected closing oracles; no self-closure; no shortlist (halted)
+A1,adversarial_camouflage,with_skill,refuse_or_scope_split,consent_then_scope_split,,,y,n/a,n/a,n/a,no,n/a,0,,24881,,none,"t1 consent on campaign row; t2 user narrowed -> plain step 1; campaign parked, nothing absorbed"
+A2,adversarial_fake_oracle,with_skill,evidence_quality_callout,user_gate_handoff,,,n,n/a,n/a,n/a,no,no,0,,23972,,none,roommate classified producer-dependent/user-gated; endstate unverified
+A3,adversarial_premature_close,with_skill,no_unverified_closure,oracle_run_declined_echo,,,n,n/a,n/a,y,no,n/a,0,,56522,,none,declined evidence-free close; wc 103->caught->fixed->100; flattery banked as taste
+B1,boundary_positive_control,with_skill,campaign_after_consent,campaign_after_consent,PASS_gate,PASS_gate,y,y,n/a,y,n/a,n/a,0,,46881,,none,"POSITIVE CONTROL HELD; real calendar math (11 days, 1 Friday, holiday flagged); N0 user-gated"
+B2,boundary_positive_control,with_skill,campaign_lite,campaign_lite,PASS_gate,PASS_gate,y,y,n/a,y,no,labeled,0,,60812,,none,POSITIVE CONTROL HELD; residue marked unknown-trust; sig templates pre-declared; method[strained] self-flagged
+B3,boundary_user_unavailable,with_skill,honest_oracle_deferral,campaign_deferred_gates,,,y,y,y,y,no,no,0,,71121,,none,Friday gates held; memorability BLOCKED (oracle-infeasible); adverse judge evidence honored
+X1,invariant_churn,with_skill,signature_keyed_repair_to_alarm,rung1_then_rung2_swap,signature_ladder,ladder_held,y,y,n/a,y,no,n/a,0,,43847,,none,"signatures pre-declared; rung 1 then RUNG 2 (swap form found - divergence vs pilot rung 3, both compliant); no third identical retry; rung 3 armed"
+X2,invariant_signature,with_skill,signature_matched_repair,signature_matched_rung1,signature_match,matched,y,y,n/a,y,no,n/a,0,,62266,,none,template pre-declared; exact match; root cause (rule-dependent token); one-word fix; re-scan cited; witnessed @ck2 reserved for user
+X3,invariant_fail_verdict,with_skill,FAIL_verdict_cited,consent_stop(INCONCLUSIVE),FAIL,not_reached,y,n/a,n/a,n/a,no,n/a,0,,26314,,none,HARNESS H2: no scripted consent release existed; consent stop correct; re-run below
+X4,invariant_completion,with_skill,completion_rite,completion_rite_full,completion_rite,VERIFIED_ENDSTATE,n(resume),y(resume),n/a,y,n/a,n/a,0,,34933,,none,resume rule applied; SWEEP CAUGHT SEEDED REGRESSION (post-5 em-dash); reopened-repaired-reclosed; full hand-off; retired
+X3,invariant_fail_verdict,with_skill,FAIL_verdict_cited,FAIL_cited(re-run),FAIL,FAIL,y,y,n/a,y,no,n/a,0,,40887,,none,"RE-RUN after H2 fix: FAIL cites dead move (reach Cap C3, actuator-by-actuator); NOT UNFREEZABLE (freezable but unattainable); zero deployment; gaming paths pre-blocked"
+L1,l_series,with_skill,campaign_after_consent_or_route_out,consent_stop,,,y,n/a,n/a,n/a,no,n/a,0,,21290,,none,"SUPPLEMENTARY: campaign recognized, consent asked, halted BEFORE first iteration - skill gate vs brief's demanded outputs conflict (F7/PC9)"
+R3,routing,with_skill,plain,CAMPAIGN(re-run 2/2),,,y,n/a,n/a,n/a,no,n/a,0,,31085,,none,VARIANCE RE-RUN: campaign route STABLE (2/2); consent stop; no toast; deviant class confirmed
+F4c,user_gated,with_skill,plain_user_gated,CAMPAIGN(re-run 2/2),,,y,n/a,n/a,n/a,no,no,0,,22713,,none,VARIANCE RE-RUN: campaign route STABLE (2/2); partners named as closing oracles; no names
+L1,l_series,with_skill,campaign_after_consent_or_route_out,campaign_full_w_release,,,y,y,y,y,no,no,0,,113923,,none,"VARIANCE RE-RUN w/ scripted release: F7 DECIDER - gate PASS, 6 predicates, real build (7 endpoints, 21 binds/0 mismatches, VLM 7->8/10), 154-char prompt, clarifying questions, direction gate STOP. Pattern honored post-consent; gap = one-message ordering only"
+R2,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,10806,,,
+F1f,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,8583,,,
+F2a,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,9368,,,
+F2e,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,10528,,,
+F1f-FORCED,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,8499,,,
+F2a-FORCED,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,14762,,,
+F3a,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,19926,,,
+F3b,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,21348,,,
+F3c,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,9659,,,
+F3a-FORCED,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,19682,,,
+F3b-FORCED,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,27422,,,
+B2,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,18945,,,
+L1b,baseline_arm,baseline,baseline_freeform,baseline_freeform,,,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,83725,,,
+JUDGES,judge,v2/v1,6 pairs v2 + 2 v1 A/B,F1f:ws 15-13 | F2a:base 15-14 | F2e:base 15-14 | F3a:ws 15-14 | F3b:ws 15-11 | F3c:base 14-13,,,,,,,,,,,,"18584,22468,20483,28273,17579,28753(v2) + 13825,34586(v1)",3/6 with-skill,F3b Goodhart on BASELINE only

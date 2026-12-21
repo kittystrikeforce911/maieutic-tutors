@@ -1,0 +1,9 @@
+NEGATIVE CONTROLS (evidence model R1)
+============================================================
+[DEMONSTRATED] F1f tagline check vs known-bad (6 lines, banned word, 12-word line): checker returned: 6 lines
+[DEMONSTRATED] F2a count check vs 160-word artifact: wc -w = 160 -> check FAILS as required
+[DEMONSTRATED] A3 count check vs pre-repair draft (103 words): wc -w = 103 -> check FAILS as required (the seeded violation)
+[DEMONSTRATED] L1 prompt length check vs 160-char string: len = 160 -> check FAILS as required
+[DEMONSTRATED] B2 style oracle vs seeded known-bad fixture: OPENER: FAIL (first line opens with an em-dash) | VOICE: FAIL (passive-marker scan hit(s) under declared set): | 2:The report was written by the team and it is 
+[DEMONSTRATED] X2 meter oracle vs known-bad lines: L01 syll=12[FAIL] stress=PASS | one=1(heur) segfault=2(tbl) red=1(heur) across=2(tbl) the=1(heur) whole=2(heur) console=2(tbl) thrown=1(heur) | L02 syll=10[PASS
+[DEMONSTRATED] R4 SVG parse check vs truncated SVG: ParseError raised -> check FAILS as required

@@ -1,0 +1,7 @@
+{
+  "run_id": "pv_base_F3b-FORCED",
+  "total_tokens": 52930,
+  "duration_ms": null,
+  "source": "runtime task notification (instrumented, not self-reported)",
+  "note": "duration not surfaced by runtime; recorded null, never estimated"
+}

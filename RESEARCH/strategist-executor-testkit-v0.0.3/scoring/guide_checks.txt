@@ -1,0 +1,9 @@
+[PASS] G1 guide: ASCII-only
+[PASS] G2 guide: 46 prose units, all <= 155 chars
+[PASS] G3 guide: 16 numbered sections present (found 16)
+[PASS] G4 guide: 12 ASCII diagrams (need >= 4)
+
+NEGATIVE CONTROLS (checker demonstrated able to fail)
+[FAIL] G1 negative-control: ASCII-only; offenders: [(243, 'é'), (245, '—')]
+[FAIL] G2 negative-control: 1 prose units, all <= 155 chars; offenders: [('para', 239, 'This explanatory paragraph deliberately runs far beyond the one hundred and fift')]
+[DEMONSTRATED] bad guide triggered 2 failures (G1 non-ascii + G2 over-length); the checks discriminate

@@ -1,0 +1,5 @@
+261326	/home/z/my-project/skills/pptx/html2pptx1.js
+123841	/home/z/my-project/skills/pdf/scripts/design_engine.py
+108028	/home/z/my-project/skills/pdf/scripts/pdf.py
+78811	/home/z/my-project/skills/pdf/scripts/toc_validate.py
+78731	/home/z/my-project/skills/docx/references/design-system.md

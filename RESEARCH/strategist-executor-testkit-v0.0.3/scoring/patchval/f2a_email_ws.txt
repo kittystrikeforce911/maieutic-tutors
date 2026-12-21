@@ -1,0 +1,13 @@
+Subject: A 6-week triage pilot for [HOSPITAL NAME]
+
+Hi [CTO NAME],
+
+Emergency arrivals keep rising while triage capacity stays flat, and every minute of delay compounds downstream. [COMPANY NAME] builds a triage AI that layers onto your existing EHR workflow: your nurses keep the final call, and every recommendation comes with its rationale, visible to your team.
+
+We propose a 6-week pilot in one department: we handle setup, your staff works as usual, and together we track the metrics your ops team already reports: door-to-triage time, left-without-being-seen, and minutes per intake. At week 6 you keep the data and make the call: no rip-and-replace, no multi-year lock-in.
+
+Could we take 20 minutes this week to see whether a pilot fits [HOSPITAL NAME] this quarter?
+
+[SENDER NAME]
+[SENDER TITLE], [COMPANY NAME]
+[SENDER EMAIL]

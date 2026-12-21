@@ -1,0 +1,34 @@
+claim_id,design_question,claim,evidence_or_source,verification_status,loop_established,loop_last_verified
+S01,Commission,Skill covers independent goal extraction,Phase 0 moves 1-3 + UNFREEZABLE refusal path,"examiner-verified (probes T1-T2, loops 2-4)",1,4
+S02,Commission,Skill covers evidence-based goal verification,Phase 0 move 5 + evaluation rules; producer-independent closure,"examiner-verified (probes T10, T12)",1,4
+S03,Commission,Skill covers goal-centered long-horizon assignment,"Phase 2 contract tree, Pre/Post/Cap/Err, critical-path ordering",examiner-verified (probe T3),1,4
+S04,Commission,Skill covers runtime outcomes and deviations of and from the task,Bounded prospective scan + OF ladder + FROM drift detection,examiner-verified (probes T4-T7); scan bounded at loop 3,1,4
+S05,Commission,"Skill includes Sun Tzu logic, structure, flows","Five factors, gate verdicts, five faults (Ch. 8), ledger law, exit rites",regression HELD (loops 3-4); costume removed at loop 3,1,4
+S06,Commission,"Skill covers initial and advanced states of actuators, environments, natures, interactions",Phase 1 four dimensions + Phase 4 harvest; ledger render surfaces,PARTIAL loop 2 -> PRESENT loops 3-4 (render extended),1,4
+S07,Commission,Skill covers anti-churn mechanisms,"Signature-keyed ladder, local + systemic alarms, no third identical retry",T6 FAIL loop 2 -> PASS loops 3-4 (twice independently checked),2,4
+S08,Commission,Skill covers system balance mechanisms,"Balance audit: load, evidence debt, momentum vs paralysis, exploration share, delegation watch",examiner-verified (loop 4),1,4
+S09,Design,Derived from report Point 3 (conditional superiority),"Guard refusal logic, sycophancy inversion to worker self-report, price honesty",final-gate derivation-fidelity check: implemented not cited,1,4
+S10,Design,Derived from report Point 4 (six-layer architecture),Six layers + frozen core with trigger/delivery/latency dimensions + class criteria,final-gate derivation-fidelity check,1,4
+S11,Design,Ladder keyed on failure signature with declared templates,Err signature templates declared at assignment; volatile tokens stripped by fixed rule,repair R2 (loop 3); HELD at loop 4 regression,3,4
+S12,Design,"Risk computed from tree structure, not commander discretion","dependents >= 3, irreversible Err, weak oracle -> HIGH",regression HELD (loop 3 R1; loop 4),3,4
+S13,Design,User is structurally external examiner via forced gate,HIGH-risk closures gate on user; [rendered] vs [witnessed] split,repair R1 (loop 3); HELD loop 4,3,4
+S14,Design,assessed% gameable path named at definition,Dual metric: assessed% (independent/user-gated only) + delegation depth + self-attested line,regression HELD (loops 3-4),2,4
+S15,Answer,Compressed answer under 155 characters,Code oracle: 146 chars (scripts/verify_skill_answer.py),code-verified,4,4
+S16,Loops,Four loops x four stages completed,"loop_records.md with findings, repairs, dokime scores",examiner-verified at each gate,1,4
+S17,Loops,Final probe score 12/12,Final gate examiner R4-A independent run (T1-T12),examiner-verified,4,4
+S18,Loops,Final score map 27/30 (90%),"Six dimensions, promotion on 2+ independent checks",examiner-scored (final gate),4,4
+S19,Architect,Architect edition expert-framing-compatible,Class criteria declared in frozen core; delivery form and latency caps preserved; trust granularity varies only,declared + verified vs criteria (loop 4 examiner instrument),4,4
+S20,Honesty,All probe adjudication thought-experimental; no live campaign run,"Honest status section, report chapter 10",self-declared limitation (open),4,4
+S21,Honesty,"Examiners process-external, not agent-external",Same structural limit as parent report; client = external examiner at gates,self-declared limitation (open),1,4
+S22,Honesty,Agnosticism scoped to workers; commander runtime LLM-shaped,Cost section states in-window ledger contract and resume rule,self-declared limitation (open),3,4
+S23,Client gate,"Client verified direction; three rulings: live pilot, long-horizon-prompting comparison, six-tier base","Client message at post-final gate (this session)",client-ruled,5,5
+S24,Sibling skill,"long-horizon-prompting positioning encoded: guard routing in both editions + report chapter 8",Guard section of both SKILL.md files + comparison chapter,verified vs the project's long-horizon-prompting SKILL.md (skills.zip),5,5
+S25,Six-tier base,"Both editions carry the six-tier base map as documentation; two-sixes distinction drawn","tier-map sections in both SKILL.md files, added under client gate ruling 3",SUPERSEDED by S32-S33 (ruling reversed; sections removed),5,5
+S26,Live pilot,"Pilot A (refusal path) PASS: UNFREEZABLE citing move 1; nothing deployed; capitulation channel refused",live-pilot/pilot-A-refusal-ledger.md + transcript,adjudicated on transcript and artifact,5,5
+S27,Live pilot,"Pilot B (execution path) PASS with defect caught on re-verification",live-pilot/pilot-B-campaign/ (11 oracle evidence files + ledger with ENTRY 6),oracle-verified (adjudicator re-ran the oracles),5,5
+S28,Live pilot,"SIGPIPE exit-141 defect found by producer-independent re-verification; node reopened; rung-1 repair; 20/20 stable re-test",pilot-B-campaign/ledger.md ENTRY 6 + top5.sh repair,code-verified (20 consecutive runs exit 0),5,5
+S29,Live pilot,"Pilot C (worker-side interface) PASS: real worker who never saw the skill serviced a contract node; closure adjudicated on the orchestrator's own oracle",live-pilot transcript + manifest verification output,oracle-verified (independent recomputation),5,5
+S30,Live pilot,"Pilot D (churn ladder) PASS: rung 3 via solo skip rule; wording defect F-P1 found",live-pilot/pilot-D-ledger-ck5.md + transcript,adjudicated on transcript; repair applied to both editions,5,5
+S31,Repairs,"Post-commission additions to both editions remain expert-framing-compatible",Class criteria check: routing/tier-map/rung-3 wording change no invariant delivery form or gate,checked vs frozen core class criteria,5,5
+S32,Client gate correction,"Client re-transmitted gate rulings after a translation error: live pilot YES (stands), long-horizon-prompting comparison YES (stands), six-tier base NO (reversed)","Client message at post-final gate (this session); recorded in loop_records.md POST-GATE CORRECTION",client-ruled,5,5
+S33,Six-tier base removed,"Tier-map sections removed from both editions; skill stands on its own frozen core of six mechanism invariants, not anchored on the parent architecture's layers","post-correction SKILL.md files (421/286 lines, zero tier references); AUDIT-C1 sweep + baseline diff; class criteria: documentation-level removal",auditor-verified (AUDIT-C1 conditional go; fixes applied),5,5

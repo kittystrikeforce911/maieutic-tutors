@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Register: The dominant emotional register is profound loneliness and isolation mixed with quiet acceptance.\nSetting: The piece takes place in deep space, aboard a spacecraft traveling between Earth and Brisbane, over a fourteen-month round trip.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797792495,
+  "id": "20261221024814995c4d4292f54754",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261221024814995c4d4292f54754",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 735,
+    "total_tokens": 778
+  }
+}

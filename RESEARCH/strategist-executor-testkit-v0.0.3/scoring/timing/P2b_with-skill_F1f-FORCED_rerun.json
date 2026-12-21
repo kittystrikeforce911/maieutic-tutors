@@ -1,0 +1,10 @@
+{
+  "run_id": "P2b_with-skill_F1f-FORCED_rerun",
+  "tokens": {
+    "prompt": 21860,
+    "completion": 924,
+    "total": 22784
+  },
+  "duration_ms": null,
+  "source": "task notification (instrumented, not self-reported)"
+}

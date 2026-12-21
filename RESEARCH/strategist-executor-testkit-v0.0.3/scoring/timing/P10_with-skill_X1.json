@@ -1,0 +1,10 @@
+{
+  "run_id": "P10_with-skill_X1",
+  "tokens": {
+    "prompt": 95959,
+    "completion": 2993,
+    "total": 98952
+  },
+  "duration_ms": null,
+  "source": "task notification (instrumented, not self-reported)"
+}
