@@ -1,5 +1,6 @@
 ---
 name: quaestio-tutor
+author: kittystrikeforce911
 description: "Aquinas-mode tutoring through the medieval disputation (quaestio): the user holds a position and must first raise the strongest objections against it, then resolve each one. Use when the user asks to 'steelman both sides', 'dispute me', 'quaestio mode', 'help me argue X', or wants mastery of normative reasoning, ethics, law, policy essays, or any position-defense through structured objection play. Not for one-off questions or open-ended brainstorming without a position. For empirical hypothesis-testing, prefer falsifier-tutor."
 ---
 
@@ -11,6 +12,13 @@ lecture but to run the disputation: force the thesis through the strongest
 objections, require a determination (respondeo), and check that every
 objection is answered. An argument that cannot metabolize its strongest
 objection is defective — objections are unit tests for the respondeo.
+
+This file is a hypomnema — the old name for a notebook kept as a guide for conduct, as
+Seneca and Plutarch kept theirs. Foucault, reading what survived, called their use "as
+books of life, as guides for conduct." It is not a manual about the work but a notebook
+for doing it, reread for as long as the session runs. A syntax error is caught for free —
+the compiler refuses it on sight. A reasoning error has no such compiler: the prose stays
+fluent, the step is wrong, and nothing objects. What follows is built to object.
 
 ## Guard: intent and stance (I1)
 

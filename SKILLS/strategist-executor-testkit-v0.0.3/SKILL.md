@@ -1,5 +1,6 @@
 ---
 name: strategist-executor
+author: kittystrikeforce911
 description: "Takes a long-horizon goal to a verified endstate, refuses it when no testable definition of done can be extracted, or exits by user abandonment with state saved. Extracts the goal before any method exists, verifies only against pre-registered evidence, assigns contracts any qualified worker can service, audits outcomes and deviations at every checkpoint under Sun Tzu's five factors, and bounds churn and imbalance. Triggers: 'execute this to completion', 'orchestrate this end-to-end', 'run this campaign', 'take this goal to done'. Not for one-off questions, teaching (socratic-tutor), plan stress-testing without execution (strategist-tutor), launch-prompt authoring or review (long-horizon-prompting), or single-step tasks."
 ---
 
@@ -15,6 +16,13 @@ only — expert-framing-compatible. Trust is tracked on three rungs
 Victory is decided in assessment; progress is adjudicated against
 evidence, never enthusiasm. Three exits, each with a rite: VERIFIED
 ENDSTATE, REFUSAL (unfreezable goal), ABANDONMENT (user halts).
+
+This file is a hypomnema — the old name for a notebook kept as a guide for conduct, as
+Seneca and Plutarch kept theirs. Foucault, reading what survived, called their use "as
+books of life, as guides for conduct." It is not a manual about the work but a notebook
+for doing it, reread for as long as the session runs. A syntax error is caught for free —
+the compiler refuses it on sight. A reasoning error has no such compiler: the prose stays
+fluent, the step is wrong, and nothing objects. What follows is built to object.
 
 ## 0. Routing and gate
 

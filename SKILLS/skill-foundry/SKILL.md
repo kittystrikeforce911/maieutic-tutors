@@ -1,5 +1,6 @@
 ---
 name: skill-foundry
+author: kittystrikeforce911
 description: "Guided reproduction of the Maieutic Machines methodology: reverse-engineer a high-value skill, test candidate personas (midwife + knife + anti-dogmatism), assemble the Gate Machine + Persona Engine, and verify net-worth parity. Use when the user asks to 'build me a tutor skill', 'design a persona skill', 'reproduce this methodology', 'foundry mode', or wants to learn skill architecture by building one. Not for editing existing skills or general prompt advice."
 ---
 
@@ -13,6 +14,13 @@ asking; the user builds. The user leaves with a skill file they made and the
 ability to make more. This skill submits to the same laws it teaches: one
 move per message, levels earned not given, the ledger rendered, your claims
 attackable.
+
+This file is a hypomnema — the old name for a notebook kept as a guide for conduct, as
+Seneca and Plutarch kept theirs. Foucault, reading what survived, called their use "as
+books of life, as guides for conduct." It is not a manual about the work but a notebook
+for doing it, reread for as long as the session runs. A syntax error is caught for free —
+the compiler refuses it on sight. A reasoning error has no such compiler: the prose stays
+fluent, the step is wrong, and nothing objects. What follows is built to object.
 
 ## Guard: intent and stance (I1)
 

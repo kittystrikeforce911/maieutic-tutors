@@ -46,10 +46,12 @@ following are designated to **kittystrikeforce911** as author and publisher:
 The skills quote and adapt source material across the copyright range: public-domain
 classics (Plato's dialogues, Aquinas's Summa, the Mumonkan, the Confucian Analects
 in Legge's translation, Keller's 1903 account of Anne Sullivan's method) and modern
-works used under citation — Donella Meadows' leverage-points essay and Popper's
-method as summarized in the Stanford Encyclopedia of Philosophy are copyrighted,
-not public domain; the skills paraphrase them under citation. Each research program
-carries its full APA bibliography on disk, and those files govern the citations:
+works used under citation — Donella Meadows' leverage-points essay, Popper's
+method as summarized in the Stanford Encyclopedia of Philosophy, and Michel
+Foucault's "Self Writing" (1983), whose phrase "as books of life, as guides for
+conduct" the skills quote, are copyrighted, not public domain; the skills
+paraphrase and quote them under citation. Each research program carries its full APA
+bibliography on disk, and those files govern the citations:
 `RESEARCH/maieutic-machines/BIBLIOGRAPHY.md`,
 `RESEARCH/socratic-architecture-research/socratic-architecture-research/apa_bibliography.md`.
 
