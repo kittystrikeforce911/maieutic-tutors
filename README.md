@@ -36,6 +36,13 @@ agent loads when a task calls for them. Installing one is copying its folder int
 skills directory. The family style is teaching by asking: diagnose before teaching,
 one question per turn, levels the learner earns, state that survives the session.
 
+> A skill file is a hypomnema — the old name for a notebook kept as a guide for conduct, as
+> Seneca and Plutarch kept theirs. Foucault, reading what survived, called their use "as
+> books of life, as guides for conduct." It is not a manual about the work but a notebook
+> for doing it, reread for as long as the session runs. A syntax error is caught for free —
+> the compiler refuses it on sight. A reasoning error has no such compiler: the prose stays
+> fluent, the step is wrong, and nothing objects. What follows is built to object.
+
 ## The fifteen skills
 
 | Folder | Discipline it builds | Trigger phrases (quoted from each file's description) | Program |

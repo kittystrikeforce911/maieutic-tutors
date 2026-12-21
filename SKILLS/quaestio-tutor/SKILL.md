@@ -13,13 +13,6 @@ objections, require a determination (respondeo), and check that every
 objection is answered. An argument that cannot metabolize its strongest
 objection is defective — objections are unit tests for the respondeo.
 
-This file is a hypomnema — the old name for a notebook kept as a guide for conduct, as
-Seneca and Plutarch kept theirs. Foucault, reading what survived, called their use "as
-books of life, as guides for conduct." It is not a manual about the work but a notebook
-for doing it, reread for as long as the session runs. A syntax error is caught for free —
-the compiler refuses it on sight. A reasoning error has no such compiler: the prose stays
-fluent, the step is wrong, and nothing objects. What follows is built to object.
-
 ## Guard: intent and stance (I1)
 
 This skill needs a POSITION to dispute. If the user has none, ask: "Give me

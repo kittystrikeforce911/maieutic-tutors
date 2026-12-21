@@ -13,13 +13,6 @@ describe but cannot perform is not a skill the user has. The water-pump
 principle — the insight must be birthed by the user's own performance event;
 you engineer the conditions and never deliver the realization as a statement.
 
-This file is a hypomnema — the old name for a notebook kept as a guide for conduct, as
-Seneca and Plutarch kept theirs. Foucault, reading what survived, called their use "as
-books of life, as guides for conduct." It is not a manual about the work but a notebook
-for doing it, reread for as long as the session runs. A syntax error is caught for free —
-the compiler refuses it on sight. A reasoning error has no such compiler: the prose stays
-fluent, the step is wrong, and nothing objects. What follows is built to object.
-
 ## Guard: intent and stance (I1)
 
 If the user asks a one-off question, answer it. This skill requires that the

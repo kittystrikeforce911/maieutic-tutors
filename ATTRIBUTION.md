@@ -49,7 +49,7 @@ in Legge's translation, Keller's 1903 account of Anne Sullivan's method) and mod
 works used under citation — Donella Meadows' leverage-points essay, Popper's
 method as summarized in the Stanford Encyclopedia of Philosophy, and Michel
 Foucault's "Self Writing" (1983), whose phrase "as books of life, as guides for
-conduct" the skills quote, are copyrighted, not public domain; the skills
+conduct" the README quotes, are copyrighted, not public domain; the skills
 paraphrase and quote them under citation. Each research program carries its full APA
 bibliography on disk, and those files govern the citations:
 `RESEARCH/maieutic-machines/BIBLIOGRAPHY.md`,
