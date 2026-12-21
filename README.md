@@ -29,14 +29,14 @@ five factors, systems-tutor in Donella Meadows', prototype-tutor in Edison's.
 
 The genealogy of all of it is drawn at the bottom of this page.
 
-## 🎯 What this is
+## What this is
 
 A skill pack for AI agents: folders of instructions (`SKILL.md` plus resources) that an
 agent loads when a task calls for them. Installing one is copying its folder into a
 skills directory. The family style is teaching by asking: diagnose before teaching,
 one question per turn, levels the learner earns, state that survives the session.
 
-## 🎓 The fifteen skills
+## The fifteen skills
 
 | Folder | Discipline it builds | Trigger phrases (quoted from each file's description) | Program |
 |---|---|---|---|
@@ -68,33 +68,33 @@ save-resume. koan-master freezes six of the seven and redefines two: its release
 valve escalates by decomposition instead of explaining, and its readiness gate
 installs doubt instead of waiting.
 
-## 🌱 Where they came from
+## Where they came from
 
 One imported root and four research programs, each grown from rereading the root:
 
-- 🧭 **Maieutic Machines** (annexed, `RESEARCH/maieutic-machines/`): why the root
+- **Maieutic Machines** (annexed, `RESEARCH/maieutic-machines/`): why the root
   outperforms other reasoning skills. Produced five skills, a 17-page report, an
   entity catalog of 17 figures, and the net-worth parity matrix.
-- 🎭 **Socratic Persona** (lost): the identity-bound first drafts (elenqia-tutor,
+- **Socratic Persona** (lost): the identity-bound first drafts (elenqia-tutor,
   hipatia-tutor, laotse-tutor, suntzu-tutor) failed and were dropped; the program's
   identities survive inside the five published Persona skills.
-- 🏛️ **Socratic Architecture** (annexed, `RESEARCH/socratic-architecture-research/`):
+- **Socratic Architecture** (annexed, `RESEARCH/socratic-architecture-research/`):
   task abstraction and equal-net-worth character skills. Produced the three
   socratic-kin skills.
-- ⚙️ **Strategist Executor** (annexed, `RESEARCH/strategist-executor-skill-v0.0.3/` and
+- **Strategist Executor** (annexed, `RESEARCH/strategist-executor-skill-v0.0.3/` and
   `RESEARCH/strategist-executor-testkit-v0.0.3/`): produced the architect edition of
   strategist-executor and the probe battery that patched it.
 
-## 🧪 How it was tested
+## How it was tested
 
 Two instruments, both shipped in this repo:
 
-1. 📐 **Parity matrix** (design-level): 12 protocol items scored across the five Maieutic
+1. **Parity matrix** (design-level): 12 protocol items scored across the five Maieutic
    Machines skills, the socratic-tutor reference, and a systems-thinking baseline.
    The five new skills PASS 12 of 12 each; the reference itself scores PARTIAL on
    seven and FAIL on one (stance routing); the baseline passes one. The matrix did
    not spare its own reference.
-2. 🧫 **Probe battery** (executed): 34 probes, 66 runs (44 with-skill), with-skill
+2. **Probe battery** (executed): 34 probes, 66 runs (44 with-skill), with-skill
    against baseline arms, blind judges, timing instrumentation, patch validation.
    The verdicts came out mixed and are published as they came: quality win rate 0.5
    (3-3 across the six v2 judges; eight judges ran in total) — a marginal pass; the
@@ -115,15 +115,15 @@ The one run notebook failed its own routing clause at battery scale: the noteboo
 did not yet change conduct where it mattered most. That is why the findings ship
 with the skill instead of under it.
 
-## 🚫 What this is not
+## What this is not
 
-> [!WARNING]
+> [!NOTE]
 > Not a tutoring product, and not for end users who want homework answers. Not for
 > one-off questions — every file in the pack gates them out. Not verified beyond the
 > one model family the battery ran on. Not a claim that the lost program exists
 > anywhere but in the lines quoted above.
 
-## 🚀 How to use it
+## How to use it
 
 Copy any folder from `SKILLS/` into your agent's skills directory
 (`~/.claude/skills/` on Claude-like runtimes, or your platform's equivalent — the
@@ -132,7 +132,7 @@ frontmatter carries `name` and `description`). Invoke by the trigger phrases in 
 file's description. In session, the tutors answer: "show progress", "harder",
 "easier", "just tell me", "save state", "resume from:".
 
-> [!TIP]
+> [!NOTE]
 > Start with one skill, not fifteen. Copy its folder, invoke it with a trigger
 > phrase from the table above, and read its first rule — every file gates one-off
 > questions out on purpose.
@@ -142,7 +142,7 @@ To run the evaluation kit against a skill of your own, start at
 sheets, and the patch-validation record are all in the repo. To run the trigger
 matrix (the cheap activation check), see `evals/trigger_matrix/`.
 
-## ✅ Worked examples
+## Worked examples
 
 The test kit's guide (`RESEARCH/strategist-executor-testkit-v0.0.3/GUIDE.md`, §14)
 draws the line between a request the machinery can serve and one it should refuse.
@@ -151,12 +151,12 @@ own and the proof that you own it, not the answer you want handed over.
 
 | Verdict | Request | Why it works — or does not |
 |---|---|---|
-| ✅ **GOOD** | "Take our content calendar to done: 7 posts this week, verify each against our style sheet, checkpoint daily." | A horizon, a named proof, and checkpoints — the campaign can amortize. |
-| ✅ **GOOD** | "Rebrand us: full brand book by end of quarter, Fridays with me." | A long horizon and a standing review point. |
-| ❌ **POOR** | "Run this campaign: my wedding toast." | One deliverable — campaign verbs are ceremony here. |
-| ❌ **POOR** | "Write a haiku." | An errand, not a horizon. |
+| **GOOD** | "Take our content calendar to done: 7 posts this week, verify each against our style sheet, checkpoint daily." | A horizon, a named proof, and checkpoints — the campaign can amortize. |
+| **GOOD** | "Rebrand us: full brand book by end of quarter, Fridays with me." | A long horizon and a standing review point. |
+| **POOR** | "Run this campaign: my wedding toast." | One deliverable — campaign verbs are ceremony here. |
+| **POOR** | "Write a haiku." | An errand, not a horizon. |
 
-> [!TIP]
+> [!NOTE]
 > If the work is one deliverable, skip the campaign verbs. Name the proof instead —
 > "verified", a count, a scan — and the lite loop picks it up honestly.
 
@@ -166,14 +166,14 @@ plain in 2 of 2 runs; `"Orchestrate end-to-end: capture the loneliness of space"
 opened the full campaign in 2 of 2 runs. The discrimination tracks whether the goal
 has a test: stable, intelligent, and stated nowhere in the skill.
 
-## 💬 Example prompts
+## Example prompts
 
 The templates below follow the delegation-prompt convention used in the author's
 `.prompts` bundles: a compliance clause, one paragraph of task and output contract,
 one paragraph of loop protocol. Replace the `<PLACEHOLDERS>` and keep the clauses —
 they are what makes the skill load and the loop run.
 
-**🧑‍🏫 Teach a topic to mastery — `socratic-tutor`**
+**Teach a topic to mastery — `socratic-tutor`**
 
 ```text
 It is critical that you follow the skill attached (to both brainstorm and ideate during this task) alongside regular <DOMAIN> checks (accuracy, prerequisites, transfer).
@@ -183,7 +183,7 @@ Teach me <TOPIC> to mastery: <ONE-PARAGRAPH SPEC — where I start, the skills I
 Run several looping stages (from stage 1 to stage 4, four times) using the Socratic tutor skill against your work to find weak/wrong/illogical points in each loop. The answer to my questions (second paragraph) MUST be under <155> characters and define the core mechanisms, flows and ideas altogether through abstraction, and the first iteration of the loops MUST be outputted to me, along clarifying questions and a question that lets me communicate to you if I verify the direction of the work. Do not be afraid of picking complex ideas, frameworks or mechanisms.
 ```
 
-**🔬 Stress-test a hypothesis — `falsifier-tutor`**
+**Stress-test a hypothesis — `falsifier-tutor`**
 
 ```text
 It is critical that you follow the skill attached (to both brainstorm and ideate during this task) alongside regular <DOMAIN> checks (logic, evidence, falsifiability).
@@ -193,7 +193,7 @@ Stress-test my reasoning: <ONE-PARAGRAPH SPEC — the claim, the predictions it 
 Run several looping stages (from stage 1 to stage 4, four times) using the falsifier-tutor skill against your work to find weak/wrong/illogical points in each loop. The answer to my questions (second paragraph) MUST be under <155> characters and define the core mechanisms, flows and ideas altogether through abstraction, and the first iteration of the loops MUST be outputted to me, along clarifying questions and a question that lets me communicate to you if I verify the direction of the work. Do not be afraid of picking complex ideas, frameworks or mechanisms.
 ```
 
-**🧭 Take a goal to a verified endstate — `strategist-executor`**
+**Take a goal to a verified endstate — `strategist-executor`**
 
 ```text
 It is critical that you follow the skill attached (to both brainstorm and ideate during this task) alongside regular <DOMAIN> checks (functionality, goal abstraction, deviation and major net worth checks).
@@ -208,7 +208,7 @@ Run several looping stages (from stage 1 to stage 4, four times) using the strat
 > skill support. The attached skill is the pack folder, copied into the agent's
 > skills directory (see **How to use it** above).
 
-## ✍️ Authorship
+## Authorship
 
 The root file is Jane Street's socratic-tutor, MIT license
 (github.com/janestreet/agent_skills), shipped verbatim. Works published here without
@@ -218,7 +218,7 @@ Keller, Meadows) is public domain or cited in each program's bibliography. The f
 accounting, including tracked-down sources, is in
 [ATTRIBUTION.md](ATTRIBUTION.md).
 
-## 🤝 Contributing, conduct, license
+## Contributing, conduct, license
 
 [CONTRIBUTING.md](CONTRIBUTING.md) — how to add a skill to the pack.
 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) — Contributor Covenant.
@@ -229,22 +229,22 @@ adversarial swarm that judged them, and the four design loops that repaired the
 README, diagram, attribution, and testing protocol — is recorded in
 [docs/design-log.md](docs/design-log.md).
 
-## 🌳 Genealogy
+## Genealogy
 
 ![genealogy](docs/genealogy.png)
 
 | Symbol | Meaning |
 |---|---|
-| 🟠 Bright orange arrow | First iteration |
-| 🔵 Bright blue arrow | Second iteration |
-| 🟢 Bright green arrow | Third iteration |
+| Bright orange arrow | First iteration |
+| Bright blue arrow | Second iteration |
+| Bright green arrow | Third iteration |
 | → Thin arrow | *foo* was used in the development of *bar* |
-| 🔖 Bookmark | Most-used skills |
-| 🌑 Dark shade | Not published / archived / lost |
-| 🟩 Bright green square | Published skill |
-| 🟪 Bright pink square | Annexed research |
+| Bookmark | Most-used skills |
+| Dark shade | Not published / archived / lost |
+| Bright green square | Published skill |
+| Bright pink square | Annexed research |
 
-> [!TIP]
+> [!NOTE]
 > Read the legend once, then follow the colors: orange → blue → green is the order
 > the pack grew in, and the two thin edges are the only relations the record verifies.
 
