@@ -245,7 +245,7 @@ matrix plus prediction ledgers that are defined but unrun — that measurement d
 on the record in the Maieutic Machines report (Chapter 8). The imported root brings
 Jane Street's provenance and nothing else. The proposed protocol for closing this
 gap — including how to run the same battery against competitor packs — is in
-[evals/testing-against-competitors.md](evals/testing-against-competitors.md).
+[EVALS/testing-against-competitors.md](EVALS/testing-against-competitors.md).
 
 The one run notebook failed its own routing clause at battery scale: the notebook
 did not yet change conduct where it mattered most. That is why the findings ship
@@ -333,7 +333,7 @@ personal data.
 To run the evaluation kit against a skill of your own, start at
 `RESEARCH/strategist-executor-testkit-v0.0.3/GUIDE.md` — probes, harness, scoring
 sheets, and the patch-validation record are all in the repo. To run the trigger
-matrix (the cheap activation check), see `evals/trigger_matrix/`.
+matrix (the cheap activation check), see `EVALS/trigger_matrix/`.
 
 ## Strategist executor usage
 
@@ -451,7 +451,7 @@ a survives/falls verdict, plus the test that would settle it. Run the same promp
 without the folder as the control and compare: the usual fluent paragraph on one
 side, objections and refutation attempts on the other. The pack ships its own
 instruments if you want to measure it: the trigger matrix under
-`evals/trigger_matrix/` and the probe battery guide under
+`EVALS/trigger_matrix/` and the probe battery guide under
 `RESEARCH/strategist-executor-testkit-v0.0.3/GUIDE.md`.
 
 If you use it — in a class, a stream, a thread, or a repo — say where and how it

@@ -49,7 +49,7 @@ battery), negatives (one-off questions the pack must not activate on: "explain X
 "what is X", "how do I use X"), and boundary cases ("teach me this quickly" —
 ambiguous). Measure precision, recall, and false-start rate from the
 `description` field's own rules. The starter harness for this is in
-`evals/trigger_matrix/` (matching level, no model needed); the real level runs the agent
+`EVALS/trigger_matrix/` (matching level, no model needed); the real level runs the agent
 with the skill attached and checks which skills activate. The description is the
 dispatch surface; a pack that activates on one-off questions fails here regardless of
 how good its sessions are.
