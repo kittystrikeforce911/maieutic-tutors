@@ -39,7 +39,7 @@ following are designated to **kittystrikeforce911** as author and publisher:
   author's designation.
 - The whiteboard and other images under `ASSETS/`.
 - The repository scaffolding: README, this file, CONTRIBUTING, CODE_OF_CONDUCT,
-  TAGS, DESIGN_LOG.md, the evals/ harness and testing protocol.
+  the evals/ harness and testing protocol.
 
 ## Quoted material inside the skills
 

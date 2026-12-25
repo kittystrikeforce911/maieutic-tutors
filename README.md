@@ -244,14 +244,38 @@ file's description. In session, the tutors answer: "show progress", "harder",
 > phrase from the table above, and read its first rule — every file gates one-off
 > questions out on purpose.
 
-**Students and teachers.** One concrete starting folder: `SKILLS/socratic-tutor/`.
-Copy it into your skills directory, then trigger it with "teach me" plus a topic
-("teach me <topic> to mastery"). A session looks like this: a diagnostic first, one
-question per turn, a skill map with levels 0-5 that you climb by answering, spaced
-review, and a final assessment. State is saved, so you can stop and "resume from:"
-later. When you finish, [open an issue](https://github.com/kittystrikeforce911/maieutic-tutors/issues/new)
+**Students and teachers: start by branch.** The pack is not one tutor stretched
+across every subject; different educational branches need different explorers. Pick
+the branch that matches what the learner must be able to do unaided, then choose one
+folder from that row:
+
+| Educational branch | Teachers can use | Students can start with |
+|---|---|---|
+| Mathematics and formal reasoning | `geometer-tutor` for proof, construction, and demonstration; `falsifier-tutor` for conjectures and counterexamples; `hevruta-partner` for defending a proof aloud | "teach me to prove things" with `geometer-tutor` on one theorem; "stress-test my reasoning" with `falsifier-tutor` on a conjecture |
+| Sciences, lab work, and debugging | `falsifier-tutor` for hypotheses and evidence; `prototype-tutor` for build-and-test cycles; `systems-tutor` for mechanisms and feedback | "stress-test my reasoning" with `falsifier-tutor` on a lab result or bug; "prototype my idea" with `prototype-tutor` on an apparatus or procedure |
+| Humanities, texts, and language study | `hevruta-partner` for close reading and defended interpretation; `confucian-tutor` for readiness-gated fundamentals; `quaestio-tutor` for argued positions | "study with me like a hevruta" on one passage; "tutor me the Confucian way" on grammar or a classic text; "dispute me" on an essay thesis |
+| Ethics, law, policy, and social studies | `quaestio-tutor` for objections-first argument; `systems-tutor` for structures and feedback; `falsifier-tutor` for empirical claims | "steelman both sides" with `quaestio-tutor` on a case or policy; "find the leverage" with `systems-tutor` on an institutional problem |
+| Writing, arts, and creative practice | `miracle-tutor` for produced work; `gateless-tutor` for blocks and framing; `tao-tutor` for reversal and minimal action | "coach me through it" with `miracle-tutor` on a draft or sketch; "unstick my thinking" with `gateless-tutor` on a stuck piece; "unlearn my framing" with `tao-tutor` |
+| Computing, data, and technical craft | `miracle-tutor` for runnable artifacts; `prototype-tutor` for iteration; `falsifier-tutor` for debugging; `geometer-tutor` for algorithmic reasoning | "teach me by doing" with `miracle-tutor` on a script or query; "test my design" with `prototype-tutor` on a small system |
+| Strategy, projects, and capstones | `strategist-tutor` for plans; `strategist-executor` for long-horizon verified goals; `prototype-tutor` for first builds | "stress-test my plan" with `strategist-tutor`; "take this goal to done" with `strategist-executor` on a term project with a countable proof |
+| Advanced seminars, capstones, and teacher training | `koan-master` for frame-breaking once foundations exist; `skill-foundry` for building new tutors; `socratic-tutor` as the reference | "break my framing" with `koan-master` on a question you keep circling; "build me a tutor skill" with `skill-foundry` |
+
+**A universal starting folder.** If the branch is unclear, start with
+`SKILLS/socratic-tutor/`: copy it into your skills directory, then trigger it with
+"teach me" plus a topic ("teach me <topic> to mastery"). A session looks like this:
+a diagnostic first, one question per turn, a skill map with levels 0-5 that you
+climb by answering, spaced review, and a final assessment. State is saved, so you
+can stop and "resume from:" later. When you finish,
+[open an issue](https://github.com/kittystrikeforce911/maieutic-tutors/issues/new)
 with your role tag (`student` or `teacher`), the skill folder, the trigger phrase,
 the date, and a one-line outcome — no personal data.
+
+> [!NOTE]
+> Most of these skills are conversational and non-one-shot. They unfold across
+> turns — one question at a time, your answer next, then a sharper question or an
+> objection — and they expect you to return with work, evidence, or a defended
+> position. Pasting one prompt and walking away will usually get you the guard's
+> normal answer, not the loop. Plan for a session, not a single response.
 
 **AI users (developers, agent builders, prompt users).** One concrete starting
 folder: `SKILLS/falsifier-tutor/`. Copy it into your skills directory and send
@@ -259,7 +283,18 @@ folder: `SKILLS/falsifier-tutor/`. Copy it into your skills directory and send
 numbered conjectures, each with the strongest refutation attempt and a
 survives/falls verdict, plus the test that would settle it. That difference — same
 prompt, skill loaded or not — is the thing worth checking before you adopt the rest
-of the pack. [Open an issue](https://github.com/kittystrikeforce911/maieutic-tutors/issues/new)
+of the pack.
+
+The higher-leverage habit is to aim a tutor at your own reasoning, not only at a
+topic. Saying **"Use the socratic tutor against your own reasoning to find weak or
+wrong points"** before you commit to an answer, design, or diff can greatly improve
+the quality of your work: the skill is built to object to fluent prose and
+unexamined steps, the failure mode a compiler catches for free but prose does not.
+Swap in the explorer that matches the job — `falsifier-tutor` for claims,
+`quaestio-tutor` for arguments, `hevruta-partner` for an explanation you must
+defend.
+
+[Open an issue](https://github.com/kittystrikeforce911/maieutic-tutors/issues/new)
 with role tag `ai-user`, skill folder, trigger phrase, date, and outcome — no
 personal data.
 
@@ -300,7 +335,9 @@ has a test: stable, intelligent, and stated nowhere in the skill.
 The templates below follow the delegation-prompt convention used in the author's
 `.prompts` bundles: a compliance clause, one paragraph of task and output contract,
 one paragraph of loop protocol. Replace the `<PLACEHOLDERS>` and keep the clauses —
-they are what makes the skill load and the loop run.
+they are what makes the skill load and the loop run. The research example below
+chains two explorers: `hevruta-partner` for the four iteration loops, then
+`koan-master` as a final frame-breaking loop.
 
 **Teach a topic to mastery — `socratic-tutor`**
 
@@ -332,6 +369,16 @@ Take <GOAL> to a verified endstate: <ONE-PARAGRAPH SPEC — the endstate, its te
 Run several looping stages (from stage 1 to stage 4, four times) using the strategist-executor skill against your work to find weak/wrong/illogical points in each loop. The answer to my questions (second paragraph) MUST be under <155> characters and define the core mechanisms, flows and ideas altogether through abstraction, and the first iteration of the loops MUST be outputted to me, along clarifying questions and a question that lets me communicate to you if I verify the direction of the work. Do not be afraid of picking complex ideas, frameworks or mechanisms.
 ```
 
+**Research a skill-design question — `hevruta-partner`, then a final `koan-master` loop**
+
+```text
+It is critical that you follow the skill attached (to both brainstorm and ideate during this task) alongside regular subagent creator-bias checks, functionality and major net worth checks.
+
+Research why the Socratic-tutor skill outperforms other logical/reasoning skills and how to architect and plot out skills with the same net worth in general or specific tasks with LLMs but based on different characters, not only that but also research entities with the same mean qualities as Socrates and how his teachings affect the skill itself. The use of web search, ask-user questions, subagent swarms/parallel deployments and reverse-engineering techniques is permitted.
+
+Run several looping stages (from stage 1 to stage 4, four times) using the hevruta-partner skill against your work to find weak/boring/unoriginal points and upgrade the design in each loop. The answer to my questions (second paragraph) MUST be under 155 characters and define the core mechanisms, flows and ideas altogether, and the first iteration of the loops MUST be outputted to me, along with clarifying questions and a question that lets me communicate to you if I verify the direction of the research. After the fourth iteration, add a final loop with the koan-master skill: attack the presuppositions of the research question, expose the frame it inherited, and make the surviving design answer a concrete case. Do not be afraid of picking complex ideas, frameworks or mechanisms.
+```
+
 > [!NOTE]
 > These are prompts for an agent that can load skills, not for a chat window with no
 > skill support. The attached skill is the pack folder, copied into the agent's
@@ -343,9 +390,9 @@ Repository:
 [github.com/kittystrikeforce911/maieutic-tutors](https://github.com/kittystrikeforce911/maieutic-tutors)
 
 **Blurb (one or two sentences).** Maieutic Tutors is a pack of fifteen Agent Skills
-that teach by asking — diagnose first, one question per turn, levels you earn.
-Copy one folder into your agent's skills directory and invoke it with a trigger
-phrase.
+that send an explorer against the dragons in your reasoning — diagnose before
+teaching, one question per turn, levels you earn. Copy one folder into your agent's
+skills directory and invoke it with a trigger phrase.
 
 **For education circles.** The pack is built for classrooms and self-study without
 turning the agent into an answer machine. Every file carries the same guard: a
@@ -353,18 +400,22 @@ one-off question gets a normal answer, and the tutoring loop starts only when th
 learner explicitly asks for it. A student who says "teach me <topic> to mastery"
 gets a diagnostic, one question per turn, and a skill map with levels 0-5 that is
 earned rather than granted — the same rule a teacher would apply at a desk, written
-into the file the agent loads. Teachers can point a class at `socratic-tutor` for
-one session and judge the result the way they would judge any worksheet: by what
-the learner can do unaided afterwards.
+into the file the agent loads. Teachers can point a class at one row of the branch
+table above — `quaestio-tutor` for a policy debate, `geometer-tutor` for proofs,
+`hevruta-partner` for close reading — and judge the result the way they would judge
+any worksheet: by what the learner can do unaided afterwards.
 
-**For the AI community (a demo you can run).** Copy `SKILLS/falsifier-tutor/` into
-your skills directory and send it "stress-test my reasoning: <your claim>". The
+**For the AI community (a demo you can run).** Copy `SKILLS/socratic-tutor/` into
+your skills directory and point it at the reasoning you were about to ship:
+**"Use the socratic tutor against your own reasoning to find weak or wrong
+points."** The dragons it hunts are the unexamined assumptions, fluent-but-wrong
+steps, and conclusions your own prose talks you into. Or run the falsifier demo:
+copy `SKILLS/falsifier-tutor/` and send "stress-test my reasoning: <your claim>"; the
 agent returns numbered conjectures, each with the strongest refutation attempt and
-a survives/falls verdict, plus the test that would settle it. Use the same prompt
-without the folder as the control: run both and compare what comes back — the
-usual fluent paragraph on one side, numbered conjectures and refutation attempts
-on the other. That contrast is the thing to inspect for yourself, and the pack
-ships its own instruments if you want to measure it: the trigger matrix under
+a survives/falls verdict, plus the test that would settle it. Run the same prompt
+without the folder as the control and compare: the usual fluent paragraph on one
+side, objections and refutation attempts on the other. The pack ships its own
+instruments if you want to measure it: the trigger matrix under
 `evals/trigger_matrix/` and the probe battery guide under
 `RESEARCH/strategist-executor-testkit-v0.0.3/GUIDE.md`.
 
@@ -408,9 +459,8 @@ accounting, including tracked-down sources, is in
 
 [CONTRIBUTING.md](CONTRIBUTING.md) — how to add a skill to the pack.
 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) — Contributor Covenant.
-[LICENSE](LICENSE) — MIT. [TAGS.md](TAGS.md) — the repository topics.
+[LICENSE](LICENSE) — MIT.
 One rule from the pack applies to the repository itself: levels are earned, not
-given. The process that produced this packaging — the narrative drafts, the
-adversarial swarm that judged them, and the four design loops that repaired the
-README, diagram, attribution, and testing protocol — is recorded in
-[DESIGN_LOG.md](DESIGN_LOG.md).
+given. The README's narration runs on the **Here Be Dragons** thread: fifteen
+explorers sent out against the dragons that hide in reasoning and in everything
+derived from it.
