@@ -4,37 +4,43 @@
 
 # Maieutic Tutors
 
-Open `SKILLS/socratic-tutor/SKILL.md` and read its first rule: a one-off question gets
-a normal answer, and the tutoring loop does not start until the user asks for it.
+[Short answer](#short-answer) · [Long answer: Here Be Dragons](#here-be-dragons)
 
-That line is conduct for whatever model loads the file. A skill file is loaded when a
-task calls for it and reread for as long as the session runs, and its job is to change
-what the model does while it works — closer to a notebook than to a manual. The old
-name for a notebook kept that way is a hypomnema. Seneca and Plutarch kept theirs as
-notes on conduct; Foucault, reading what survived, called their use "as books of life,
-as guides for conduct."
+## Short answer
 
-This repository is a set of such notebooks: fifteen published skills — thirteen tutors
-that teach by asking, a forge that walks you through building another one, and one
-strategist-executor (architect edition) — plus a research archive, annexed in three
-programs, that explains why the method works and what it could not do.
-
-The root file is Jane Street's socratic-tutor (MIT), shipped as-is — byte-identical to
-the published original. The other fourteen were derived from it by four research
-programs, three of which are annexed here in full. The fourth (Socratic Persona) is
-lost: its four first-draft tutors are gone, but its identities survive at work inside
-the five skills that replaced them — geometer-tutor still teaches in the Alexandrian
-tradition of Hipatia, tao-tutor in that of Lao Tzu, strategist-tutor under Sun Tzu's
-five factors, systems-tutor in Donella Meadows', prototype-tutor in Edison's.
-
-The genealogy of all of it is drawn at the bottom of this page.
-
-## What this is
-
-A skill pack for AI agents: folders of instructions (`SKILL.md` plus resources) that an
-agent loads when a task calls for them. Installing one is copying its folder into a
-skills directory. The family style is teaching by asking: diagnose before teaching,
+**Maieutic Tutors is a skill pack for AI agents**: fifteen folders of instructions
+(`SKILL.md` plus resources) that an agent loads when a task calls for them.
+Installing one is copying its folder into a skills directory. Thirteen are tutors
+that teach by asking; one, `skill-foundry`, walks you through building another; and
+one, `strategist-executor` (architect edition), takes long-horizon goals to a
+verified endstate. The family style is teaching by asking: diagnose before teaching,
 one question per turn, levels the learner earns, state that survives the session.
+
+Where to start:
+
+- **Students** — copy `SKILLS/socratic-tutor/` into your agent's skills directory
+  and say "teach me" a topic you are stuck on. You get a diagnostic first, one
+  question per turn, and a skill map with levels 0-5 you climb by answering.
+- **Teachers** — start from the same folder, or from `SKILLS/quaestio-tutor/`
+  ("steelman both sides") when you want students to argue a position against its
+  strongest objection.
+- **AI users** (developers, agent builders, prompt users) — start with
+  `SKILLS/falsifier-tutor/` and the trigger "stress-test my reasoning": a cheap,
+  concrete way to see whether a skill file changes what the agent does. The full
+  trigger table, install steps, and evaluation kit are below.
+- **Creators and influencers** — if you want to share this pack, the
+  [Share it](#share-it) section has a blurb, a demo folder with its exact trigger
+  phrase, and a link for reporting where it was used.
+
+**The honest boundary.** This is not a homework-answer product. A one-off question
+gets a normal answer; the tutoring loop starts only when the user explicitly asks
+for it. Every file in the pack gates one-off questions out on purpose.
+
+**Status.** Adoption and recognition are not yet measured. If you use it, say so:
+open an issue at
+[github.com/kittystrikeforce911/maieutic-tutors/issues/new](https://github.com/kittystrikeforce911/maieutic-tutors/issues/new)
+with these fields — role tag (`student` / `teacher` / `ai-user`), skill folder,
+trigger phrase, date, and a one-line outcome. No personal data, please.
 
 > A skill file is a hypomnema — the old name for a notebook kept as a guide for conduct, as
 > Seneca and Plutarch kept theirs. Foucault, reading what survived, called their use "as
@@ -43,9 +49,59 @@ one question per turn, levels the learner earns, state that survives the session
 > the compiler refuses it on sight. A reasoning error has no such compiler: the prose stays
 > fluent, the step is wrong, and nothing objects. What follows is built to object.
 
-## The fifteen skills
+## Here Be Dragons
 
-| Folder | Discipline it builds | Trigger phrases (quoted from each file's description) | Program |
+> *O to be a dragon, a symbol of the power of Heaven — of silkworm size or immense; at times **invisible**.*
+
+In life, an exam does not necessarily prove your wisdom, clear evidence has no worth
+as verification, a completed task is not an achieved or progressed goal, error-free
+code is not good software — and in everything derived from your reasoning there are
+dragons, mythological creatures popular all over the world.
+
+```
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣀⣀⣀⣀⣠⣼⠂⠀⠀⠀⠀⠙⣦⢀⠀⠀⠀⠀⠀⢶⣤⣀⣀⣀⣀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣴⣶⣿⣿⣿⣿⣿⣿⣿⣿⠷⢦⠀⣹⣶⣿⣦⣿⡘⣇⠀⠀⠀⢰⠾⣿⣿⣿⣟⣻⣿⣿⣿⣷⣦⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟⠀⠀ ⠀⢺⣿⣿⣿⣿⣿⣿⣿⣆⠀⠀⠀⠀⠀⠀⢹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⢟⣥⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇ HIC ⢻⣿⣿⡏⢹⣿⣿⣿⣿⠀⠀SUNT⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣮⣝⢷⣄⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⢛⣿⣿⣿⡇⠀⠀⠀⠀⠛⣿⣿⣷⡀⠘⢿⣧⣻⡷⠀⠀⠀⠀⠀⠀⣿⣿⣿⣟⢿⣿⣿⣿⣿⣿⣿⣿⣿⣝⢧⡀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⢠⣾⣿⠟⣡⣾⣿⣿⣧⣿⡿⣋⣴⣿⣿⣿⣿⣧⠀⠀⠀⠀⠀⢻⣿⣿⣿⣶⡄⠙⠛⠁⠀⠀⠀⠀⠀⢸⣿⣿⣿⣿⣷⣝⢻⣿⣟⣿⣿⣷⣮⡙⢿⣽⣆⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢀⡿⢋⣴⣿⣿⣿⣿⣿⣼⣯⣾⣿⣿⡿⣻⣿⣿⣿⣦⠀⠀⠀⠀⢀⣹⣿⣿⣿⣿⣶⣤⠀⠀⠀⠀⠀⣰⣿⣿⣿⣿⠻⣿⣿⣿⣮⣿⣿⣿⣿⣿⣿⣦⡙⢿⣇⠀⠀⠀⠀
+⠀⠀⠀⣠⡏⣰⣿⣿⡿⢿⣿⣿⣿⣿⣿⣿⡿⢋⣼⣿⣿⣿⣿⣿⣷⡤⠀⣠⣿⣿⣿⣿⣿⣿⣿⣿⣷⣄⠀⢠⣾⣿⣿⣿⣿⣿⣷⡜⢿⣿⣿⣿⣿⣿⣿⡿⠿⣿⣿⣦⡙⣦⠀⠀⠀
+⠀⠀⣰⢿⣿⣿⠟⠋⣠⣾⣿⣿⣿⣿⣿⠛⢡⣾⡿⢻⣿⣿⣿⣿⣿⣿⣿⣿⡿⠋⠻⣿⡟⣿⣿⣿⠻⢿⣿⣿⣿⣿⣿⣿⣿⣟⠻⣿⣆⠙⢿⣿⣿⣿⣿⣿⣦⡈⠻⣿⣿⣟⣧⠀⠀
+⠀⣰⢣⣿⡿⠃⣠⡾⠟⠁⠀⣸⣿⡟⠁⢀⣿⠋⢠⣿⡏⣿⣿⣿⣿⣿⢿⠁⢀⣠⣴⢿⣷⣿⣿⣿⠀⠀⠽⢻⣿⣿⣿⣿⡼⣿⡇⠈⢿⡆⠀⠻⣿⣧⠀⠈⠙⢿⣆⠈⠻⣿⣎⢧⠀
+⠀⢣⣿⠟⢀⡼⠋⠀⠀⢀⣴⠿⠋⠀⠀⣾⡟⠀⢸⣿⠙⣿⠃⠘⢿⡟⠀⣰⢻⠟⠻⣿⣿⣿⣿⣿⣀⠀⠀⠘⣿⠋⠀⣿⡇⣿⡇⠀⠸⣿⡄⠀⠈⠻⣷⣄⠀⠀⠙⢷⡀⠙⣿⣆⠁
+⢀⣿⡏⠀⡞⠁⢀⡠⠞⠋⠁⠀⠀⠀⠈⠉⠀⠀⠀⠿⠀⠈⠀⠀⠀⠀⠀⣿⣿⣰⣾⣿⣿⣿⣿⣿⣿⣤⠀⠀⠀⠀⠀⠉⠀⠸⠃⠀⠀⠈⠋⠀⠀⠀⠀⠙⠳⢤⣀⠀⠹⡄⠘⣿⡄
+⣸⡟⠀⣰⣿⠟⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⠿⠿⠿⠟⠁⠀⠹⣿⣷⡄⠀DRACONES⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⣿⣧⠀⢹⣷
+⣿⠃⢠⡿⠃⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣤⣀⠀⠀⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢻⡇⠀⣿
+⣿⠀⢸⠅⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⡿⠋⠉⢻⣧⢀⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠀⢸
+⡇⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢿⣧⡀⠀⠀⣿⣾⡟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⢸
+⢸⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⠿⣿⣿⠟⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡾
+⠈⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀              ⠀⠀⠀⠀⣰⡿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠃
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣧⢀⣾⣤⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡼⣿⣿⣾⣤⣠⡼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+```
+
+In ancient maps, a line does not mark a place. In unknown and unexplored lands,
+dragons and monsters were drawn carefully inside the sea to warn their viewers
+about what was not there: a home, a known place, a reliable fact of land. And now,
+in your reasoning — you guessed it — words and rituals are present not to denote or
+warn anybody about what is or is not there. These dragons are barely noticeable
+until they matter most, and they exist mainly to protect an idea, a thought, to
+populate a barrier.
+
+That is what the fifteen explorers below are for: to force out and slay those
+dragons — in your own knowledge, or in your agent's logic.
+
+## The fifteen Explorers
+
+![Monochrome halftone illustration of an armored figure holding a sword, with large gothic KSF lettering](ASSETS/ksf-god.png)
+
+Each folder in `SKILLS/` is an explorer: one discipline, one way of attacking what
+you do not yet know. The trigger phrases below are quoted verbatim from each
+file's description — use one in your request to invoke that folder.
+
+| Folder | Main Discipline | Trigger phrases | Lineage |
 |---|---|---|---|
 | socratic-tutor | diagnostic, skill map 0-5, spaced review | "teach me", "tutor me", "quiz me", "drill me", "help me master" | root (imported) |
 | falsifier-tutor | falsification discipline (Popper mode) | "stress-test my reasoning", "attack my hypothesis", "think like a scientist" | Maieutic Machines |
@@ -63,10 +119,12 @@ one question per turn, levels the learner earns, state that survives the session
 | koan-master | frame-rejection, graded barriers | "train me like a zen master", "break my framing" | Socratic Architecture |
 | strategist-executor-testkit-v0.0.3 | verified endstates, churn bounds (strategist-executor, architect edition) | "execute this to completion", "run this campaign", "take this goal to done" | Strategist Executor |
 
+> *Fair is Foul, and Foul is Fair.*
+
 A naming note: the last folder is named for the test kit that produced it, but the
-file inside is the architect edition of `strategist-executor` — the skill the kit
-tested and patched. The kit itself (probes, harness, scoring) is annexed under
-`RESEARCH/strategist-executor-testkit-v0.0.3/`.
+file inside is the patched architect edition of `strategist-executor` — the skill
+the kit tested and patched. The kit itself (probes, harness, scoring) is annexed
+under `RESEARCH/strategist-executor-testkit-v0.0.3/`.
 
 The three Socratic Architecture skills carry family metadata (`family: socratic-kin`)
 with a shared core of frozen invariants — readiness-gating, answer-withholding,
@@ -74,6 +132,11 @@ error-exposure, bounded-release-valve, transfer-termination, earned-progression,
 save-resume. koan-master freezes six of the seven and redefines two: its release
 valve escalates by decomposition instead of explaining, and its readiness gate
 installs doubt instead of waiting.
+
+> [!NOTE]
+> Every folder here gates one-off questions out on purpose: a one-off question gets
+> a normal answer, and the tutoring loop starts only when the user explicitly asks
+> for it. Pick one explorer, not fifteen.
 
 ## Where they came from
 
@@ -92,6 +155,43 @@ One imported root and four research programs, each grown from rereading the root
   `RESEARCH/strategist-executor-testkit-v0.0.3/`): produced the architect edition of
   strategist-executor and the probe battery that patched it.
 
+## Genealogy
+
+![Genealogy diagram of the skill pack: a Jane Street socratic-tutor root branches through four research programs into fifteen published skills, with color-coded iteration arrows, bookmarks marking most-used skills, and pink persona identity cards](ASSETS/genealogy.png)
+
+| Symbol | Meaning |
+|---|---|
+| Bright orange arrow | First iteration |
+| Bright blue arrow | Second iteration |
+| Bright green arrow | Third iteration |
+| → Thin arrow | *foo* was used in the development of *bar* |
+| Bookmark | Most-used skills |
+| Dark shade | Not published / archived / lost |
+| Bright green square | Published skill |
+| Bright pink square | Annexed research |
+
+> [!NOTE]
+> Read the legend once, then follow the colors: orange → blue → green is the order
+> the pack grew in, and the two thin edges are the only relations the record verifies.
+
+The purple ellipse at the top is the imported root (Jane Street's socratic-tutor,
+shipped as-is). The colored lines mark the development iterations as drawn on the
+original board: **orange** — first-iteration lines (the Maieutic Machines program
+with its five skills, and the persona program's first identity-bound drafts, which
+failed); **blue** — second-iteration lines (the persona program's revised identities
+and the five mechanism-bound tutors they produced); **green** — the third-iteration
+line (the Socratic Architecture program), out of which the Strategist Executor
+research grew and ran its own first pass (orange): strategist-tutor fed the
+executor line, and the chain ends architect -> skill -> test kit. The thin edges
+are the two verified used-in-development relations: hevruta-partner was used in the
+development of strategist-executor-skill and of the test kit. The small pink
+squares in the middle band are the persona identity cards (research artifacts of
+the lost program; the two dark ones were not kept — the surviving catalog sits in
+the Maieutic Machines matrix). The bookmarks mark the most-used skills of the
+pack's development: the root, miracle-tutor, strategist-tutor, hevruta-partner,
+and the test kit. The hand-drawn original this diagram was redrawn from is in
+`ASSETS/`.
+
 ## How it was tested
 
 Two instruments, both shipped in this repo:
@@ -109,14 +209,14 @@ Two instruments, both shipped in this repo:
    F1 ("routing is improvised") was confirmed at battery scale. All arms, judges, and
    reviewers ran on one model family, so treat the win rate as a single-family result.
 
-Fourteen of the fifteen skills have no run instrument in this repo. Only
+Fourteen of the fifteen skills have no documented run instrument in this repo. Only
 strategist-executor was executed, against the battery. The five Maieutic Machines
 skills rest on the design-level matrix plus prediction ledgers that are defined but
 unrun — that measurement debt is on the record in the Maieutic Machines report
 (Chapter 8). The imported root brings Jane Street's provenance and nothing else.
 The proposed protocol for closing this gap — including how to run the same battery
 against competitor packs — is in
-[docs/testing-against-competitors.md](docs/testing-against-competitors.md).
+[evals/testing-against-competitors.md](evals/testing-against-competitors.md).
 
 The one run notebook failed its own routing clause at battery scale: the notebook
 did not yet change conduct where it mattered most. That is why the findings ship
@@ -144,12 +244,34 @@ file's description. In session, the tutors answer: "show progress", "harder",
 > phrase from the table above, and read its first rule — every file gates one-off
 > questions out on purpose.
 
+**Students and teachers.** One concrete starting folder: `SKILLS/socratic-tutor/`.
+Copy it into your skills directory, then trigger it with "teach me" plus a topic
+("teach me <topic> to mastery"). A session looks like this: a diagnostic first, one
+question per turn, a skill map with levels 0-5 that you climb by answering, spaced
+review, and a final assessment. State is saved, so you can stop and "resume from:"
+later. When you finish, [open an issue](https://github.com/kittystrikeforce911/maieutic-tutors/issues/new)
+with your role tag (`student` or `teacher`), the skill folder, the trigger phrase,
+the date, and a one-line outcome — no personal data.
+
+**AI users (developers, agent builders, prompt users).** One concrete starting
+folder: `SKILLS/falsifier-tutor/`. Copy it into your skills directory and send
+`stress-test my reasoning: <your claim>`. Watch what changes: the agent returns
+numbered conjectures, each with the strongest refutation attempt and a
+survives/falls verdict, plus the test that would settle it. That difference — same
+prompt, skill loaded or not — is the thing worth checking before you adopt the rest
+of the pack. [Open an issue](https://github.com/kittystrikeforce911/maieutic-tutors/issues/new)
+with role tag `ai-user`, skill folder, trigger phrase, date, and outcome — no
+personal data.
+
 To run the evaluation kit against a skill of your own, start at
 `RESEARCH/strategist-executor-testkit-v0.0.3/GUIDE.md` — probes, harness, scoring
 sheets, and the patch-validation record are all in the repo. To run the trigger
 matrix (the cheap activation check), see `evals/trigger_matrix/`.
 
-## Worked examples
+## Strategist executor usage
+
+The pack's long-horizon skill: a Sun Tzu campaign leader that takes goals to a
+verified endstate.
 
 The test kit's guide (`RESEARCH/strategist-executor-testkit-v0.0.3/GUIDE.md`, §14)
 draws the line between a request the machinery can serve and one it should refuse.
@@ -215,6 +337,63 @@ Run several looping stages (from stage 1 to stage 4, four times) using the strat
 > skill support. The attached skill is the pack folder, copied into the agent's
 > skills directory (see **How to use it** above).
 
+## Share it
+
+Repository:
+[github.com/kittystrikeforce911/maieutic-tutors](https://github.com/kittystrikeforce911/maieutic-tutors)
+
+**Blurb (one or two sentences).** Maieutic Tutors is a pack of fifteen Agent Skills
+that teach by asking — diagnose first, one question per turn, levels you earn.
+Copy one folder into your agent's skills directory and invoke it with a trigger
+phrase.
+
+**For education circles.** The pack is built for classrooms and self-study without
+turning the agent into an answer machine. Every file carries the same guard: a
+one-off question gets a normal answer, and the tutoring loop starts only when the
+learner explicitly asks for it. A student who says "teach me <topic> to mastery"
+gets a diagnostic, one question per turn, and a skill map with levels 0-5 that is
+earned rather than granted — the same rule a teacher would apply at a desk, written
+into the file the agent loads. Teachers can point a class at `socratic-tutor` for
+one session and judge the result the way they would judge any worksheet: by what
+the learner can do unaided afterwards.
+
+**For the AI community (a demo you can run).** Copy `SKILLS/falsifier-tutor/` into
+your skills directory and send it "stress-test my reasoning: <your claim>". The
+agent returns numbered conjectures, each with the strongest refutation attempt and
+a survives/falls verdict, plus the test that would settle it. Use the same prompt
+without the folder as the control: run both and compare what comes back — the
+usual fluent paragraph on one side, numbered conjectures and refutation attempts
+on the other. That contrast is the thing to inspect for yourself, and the pack
+ships its own instruments if you want to measure it: the trigger matrix under
+`evals/trigger_matrix/` and the probe battery guide under
+`RESEARCH/strategist-executor-testkit-v0.0.3/GUIDE.md`.
+
+If you use it — in a class, a stream, a thread, or a repo — say where and how it
+went: [open an issue](https://github.com/kittystrikeforce911/maieutic-tutors/issues/new)
+with role tag (`student` / `teacher` / `ai-user`), skill folder, trigger phrase,
+date, and outcome. No personal data.
+
+## Status: how we'll know it's working
+
+Adoption and recognition are not yet measured. Nothing in this repository should be
+read as a claim that the pack is already used, recognized, or trending; the only
+evidence that exists today is the repo's own test record under **How it was
+tested**, with all of its caveats intact.
+
+What we will treat as working measures — as working assumptions, not as promises
+set for anyone — are three things, each dated:
+
+- use reports from students and teachers (role, folder, trigger phrase, date,
+  outcome, no personal data);
+- use reports from AI users — developers, agent builders, prompt users — in the
+  same fields;
+- dated public mentions by education-circle sources and by AI-user sources, plus
+  weekly attention readings on the repository.
+
+Until those dated records exist, this repository will not be called used,
+recognized, or trendy. If you generate one of them, record it:
+[open an issue](https://github.com/kittystrikeforce911/maieutic-tutors/issues/new).
+
 ## Authorship
 
 The root file is Jane Street's socratic-tutor, MIT license
@@ -234,41 +413,4 @@ One rule from the pack applies to the repository itself: levels are earned, not
 given. The process that produced this packaging — the narrative drafts, the
 adversarial swarm that judged them, and the four design loops that repaired the
 README, diagram, attribution, and testing protocol — is recorded in
-[docs/design-log.md](docs/design-log.md).
-
-## Genealogy
-
-![genealogy](docs/genealogy.png)
-
-| Symbol | Meaning |
-|---|---|
-| Bright orange arrow | First iteration |
-| Bright blue arrow | Second iteration |
-| Bright green arrow | Third iteration |
-| → Thin arrow | *foo* was used in the development of *bar* |
-| Bookmark | Most-used skills |
-| Dark shade | Not published / archived / lost |
-| Bright green square | Published skill |
-| Bright pink square | Annexed research |
-
-> [!NOTE]
-> Read the legend once, then follow the colors: orange → blue → green is the order
-> the pack grew in, and the two thin edges are the only relations the record verifies.
-
-The purple ellipse at the top is the imported root (Jane Street's socratic-tutor,
-shipped as-is). The colored lines mark the development iterations as drawn on the
-original board: **orange** — first-iteration lines (the Maieutic Machines program
-with its five skills, and the persona program's first identity-bound drafts, which
-failed); **blue** — second-iteration lines (the persona program's revised identities
-and the five mechanism-bound tutors they produced); **green** — the third-iteration
-line (the Socratic Architecture program), out of which the Strategist Executor
-research grew and ran its own first pass (orange): strategist-tutor fed the
-executor line, and the chain ends architect -> skill -> test kit. The thin edges
-are the two verified used-in-development relations: hevruta-partner was used in the
-development of strategist-executor-skill and of the test kit. The small pink
-squares in the middle band are the persona identity cards (research artifacts of
-the lost program; the two dark ones were not kept — the surviving catalog sits in
-the Maieutic Machines matrix). The bookmarks mark the most-used skills of the
-pack's development: the root, miracle-tutor, strategist-tutor, hevruta-partner,
-and the test kit. The hand-drawn original this diagram was redrawn from is in
-`ASSETS/`.
+[DESIGN_LOG.md](DESIGN_LOG.md).

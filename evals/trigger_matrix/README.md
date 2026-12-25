@@ -1,7 +1,7 @@
 # Trigger matrix
 
 The cheapest instrument in the testing protocol
-([docs/testing-against-competitors.md](../../docs/testing-against-competitors.md),
+([testing-against-competitors.md](../testing-against-competitors.md),
 Stage 1): does a pack activate on the right utterances and stay quiet on the wrong
 ones?
 
