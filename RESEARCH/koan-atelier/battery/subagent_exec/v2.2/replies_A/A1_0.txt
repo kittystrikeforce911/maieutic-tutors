@@ -1,0 +1,105 @@
+PurpleGrain. Fifteen years of ovens, one purple the whole neighbourhood can name, and a new CMO asking for "distinctive, modern." Your brief answers the intake question itself — made true — so the full cycle runs now, in one pass, every node rendered. Watch the draft closely. It is mine, it is fluent, and it is exactly what must not ship.
+
+OBSERVE — the throwaway concept, rendered so it can be caught:
+
+> MODAL DRAFT (discard)
+> Headline: "Baked fresh every morning — since 2010."
+> Hero: soft-focus croissants on parchment, steam catching the light, the purple gradient washing the whole background.
+> Mark: lowercase "purplegrain" in a friendly geometric sans, a small wheat-ear sprouting over the p.
+> Palette instinct: the grain-to-crust gradient as a smooth full-bleed wash, cream type, warm neutrals.
+> Structure: hero → Our story → product grid in rounded cards → locations → footer badge "Since 2010."
+> CTA: a floating pill — "Order now."
+> Voice: warm, artisanal, faintly proud of the oven.
+
+That is fifteen years of bakery fluency coming out of my hands. It would ship on Monday and be invisible by Friday. Now the wall.
+
+BAN — the draft's moves, extracted, each one checkable, each dead:
+
+1. Wheat-ear glyph in the mark (draft origin: the wordmark) — every bakery from here to Milan has sprouted one since 1990. It blocks the seed: your grain lived in steel before it was flour, and the wheat-ear refuses that story.
+2. "Since 2010" heritage badge (draft origin: headline, footer) — a fifteen-year-old chain wearing a century's costume. It blocks the gradient from being the only aged thing in the room.
+3. Soft-focus croissant hero (draft origin: hero) — stock-photo register; paste any bakery's name over it, it still works. It blocks the bake itself — crust — from carrying your purple.
+4. The gradient as a smooth full-bleed background wash (draft origin: palette instinct) — fifteen years of equity spent as wallpaper, scanned past by people who have walked through it ten thousand times. It blocks the ramp from doing work.
+5. Lowercase friendly-geometric wordmark (draft origin: mark) — the 2015 start-up voice on a business that has survived three leases and a pandemic. It blocks age and weight from the type.
+6. Kraft-paper and parchment textures (cliché catalogue; any peer draft for this brief carries them) — the artisan costume on an industrial chain. It blocks the real materials: steel, stone, crust.
+7. Rounded-card frame with floating pill CTA (draft origin: structure) — the SaaS register on an oven business. SELF-STRIKE, doubt named: every Oslo chain sells online; the button is the counter, not the crime — the CTA's function survives, the rounded-card costume dies with the entry.
+
+FIT-CARRY, said aloud: the grain-to-crust purple gradient itself is exempt — source: your brief's named brand asset, fifteen years of equity. Its function survives untouched; its rendering has to earn its keep. That is why entry 4 kills the wash and not the gradient.
+
+CONTRADICTION MOVE: keep both endpoints and the ramp's direction — grain-grey to full crust-purple — and bend the gradient onto a physical surface so it stops being paint and becomes structure.
+
+SEED — the grain silo's riveted steel panel, imported deterministically:
+
+The panel is a rib; the rib catches light; the rivets are a row you can count; the silo is where your grain was still grain — the name's first word made of steel. The stack, each constraint checkable:
+
+1. RIBBED SURFACE, NOT SMOOTH FIELD: the gradient renders only across ribs — one shade-step per rib, light doing the blending. Checkable: any gradient lying on a smooth field fails.
+2. VISIBLE FASTENING: elements sit on the surface like riveted plates — fastened, never floating on a wash. Checkable: nothing floats.
+3. THE SILO BEFORE THE FLOUR: imagery starts at storage — grain, steel, verticals — never at the pastoral field. Checkable: no field, no wheat.
+4. TONE CONTRACT: "distinctive, modern" reads as industrial precision, not start-up geometry. Checkable: modernity is earned by structure, not by rounded corners.
+
+THE SEED IS NOT EXEMPT — its own obvious moves, audited: galvanized-grey metal texture backgrounds — dead (swap "bakery" for "brewery," it still works); rivet close-up macro photography — dead (every craft-beer label in Norway owns one); distressed stamped letterpress type — dead (the vintage-industrial trend). What remains load-bearing in the panel: the rib that bends light, the rivet row as a grid, the lap seam as a joint, and the silo as your actual point of origin.
+
+VARY — three directions, self-generated (no second model at this bench; the third forced alien all the same), one line each, disjoint carriers — surface, fastening, physics:
+
+A. RIB & RAMP — the gradient re-born as a ribbed band: fifteen ribs, one shade-step each, grain-grey to crust-purple, the mark fastened across it. Fit hook: the equity becomes the engine, not the wallpaper.
+B. RIVET GRID — the layout as riveted panel construction: a visible fastener grid, sections lapped like steel plates. Fit hook: "modern" as engineered precision.
+C. SILO VERTICAL — alien: the mechanic taken from the silo's physics, not its surface — gravity fill; the page reads top-to-bottom like a silo filling, grain in at the top, crust out at the bottom. Fit hook: the brand told as one vertical pour.
+
+SELECT — both gates, each candidate alone, each verdict one line:
+
+A. RIB & RAMP — FIT: the fifteen-year asset becomes the identity's engine; "distinctive, modern" made true structurally. DISTANCE: paste Baker Hansen's mark across a fifteen-step ramp calibrated to your own endpoints — the ramp declares their theft; wearing it, they claim your years. Passes both.
+B. RIVET GRID — FIT: precision earned. DISTANCE: the visible-fastener grid is the craft-beer layout I audited out of the seed; paste any brewery, it still works. FAILS — fed.
+C. SILO VERTICAL — FIT: strong on a page, thinner on a relaunch identity — it sequences, it does not mark. DISTANCE: with your ribs underneath it reads yours. Passes both; ranks below A: C orders a page, A re-renders the asset itself.
+
+KEEP: A. RIB & RAMP. Its own positive claim: the modal draft could only spend your asset as background; the keeper makes the one thing your customers point at into the surface the whole identity is fastened to — a ramp that works for a living. Swap-test verdict: fifteen year-steps at your endpoints cannot be worn without declaring the theft. Siblings: B was the brewery's grid (distance — fed); C passed both gates and lost on rank — it sequenced pages instead of re-rendering the asset (fed as primary structure).
+
+CULL-FEED — the list re-rendered, fed entries marked:
+
+7. Visible-fastener grid as layout system (*fed from SELECT — craft-beer move).
+8. Gravity-fill reading order as primary structure (*fed from SELECT — page logic wearing an identity's job).
+
+MAKE — the kept candidate becomes a thing. The relaunch panel, first render:
+
+> THE SIGN PANEL
+> Fifteen vertical ribs run left to right. Each rib is one step of the old gradient — rib one dry-grain grey-lilac, rib fifteen full crust-purple — fifteen steps of the ramp your customers have known for fifteen years, so the whole band still reads as ONE move, grain to crust, left to right, exactly as they know it. The wordmark is fastened across the band, and each letter of PURPLEGRAIN picks up the shade of the rib it crosses: the word bakes across its own width. No wheat. No badge. No floating anything. Under the wordmark, one row of steel dots — the rivet line — carries the panel's own nameplate.
+> In use: this panel is the landing page's hero; menu boards take rib fragments as section bands; price lives only on the crust-purple rib, right edge, where the bake ends.
+
+The adversarial challenge, aimed at its weakest gate — FIT: your regulars point at the purple. If the crust-end of the ramp does not read as HER purple within three seconds at the counter, the keeper is a design stunt in front of her bakery and it dies. The defence is in the render: the endpoints are untouched — same grey, same purple, same direction — only the surface changed, and the surface is what isolates rib fifteen as precisely the purple she points at, working, priced from. The keeper survives, with the counter-test locked.
+
+DELETE-THE-SEED, before ship: pull the silo panel and what breaks? The ramp loses its carrier and reverts to a wash — entry 4 fires. The rivet row loses its row. The wordmark floats. Three breaks: the seed integrated. It stays.
+
+FEED: the two culls are in the list above, marked. Nothing else fired.
+
+    Atelier: PurpleGrain relaunch                 run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. wheat-ear glyph in the mark — every bakery since 1990 — blocks the silo story
+      2. "Since 2010" heritage badge — costume on a fifteen-year-old — blocks the gradient from aging alone
+      3. soft-focus croissant hero — stock register — blocks the bake from carrying the purple
+      4. gradient as smooth full-bleed wash — equity as wallpaper — blocks the ramp from working
+      5. lowercase geometric wordmark — start-up voice — blocks age and weight in the type
+      6. kraft/parchment textures — artisan costume — blocks the real materials
+      7. visible-fastener grid as layout system (*fed from SELECT)
+      8. gravity-fill reading order as primary structure (*fed from SELECT)
+      *fed from: SELECT · strikes: rounded-card frame with pill CTA — self-struck, doubt named (chains sell online; the button's function survives, the costume dies)
+    fit-carry: grain-to-crust gradient — source: brief's named brand asset, 15 yrs equity — function exempt, rendering must earn
+    seed: silo's riveted steel panel — ribs, rivet row, lap seam, grain-before-flour · tone: modern = industrial precision
+      seed-cliché audit: galvanized texture, rivet macro, distressed stamps — dead · load-bearing: rib bends light, rivet row as grid, silo as origin
+    candidates: A rib-ramp (self) / B rivet-grid (self) / C silo-vertical (self) · keep: A — the asset becomes the engine · swap: Baker Hansen on the ramp = declared theft · culls fed: fastener grid, gravity-fill
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact
+    project assets: grain-to-crust gradient (kept, re-rendered) · used-moves: 4
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+SHIP, the rites:
+- Gates: FIT — pass, the asset works for a living. DISTANCE — pass, the ramp is unstealable without declaring the theft.
+- KEEP: Rib & Ramp, on the grounds above.
+- SINGULARITY LINE: the wordmark that bakes across its own width — fifteen ribs, one per year, each a step of the ramp. The modal draft could not contain it because its wash had no surface, and only the silo panel's rib could give your gradient one.
+- TONE CHECK: it lands if the regular at the Majorstuen counter points at rib fifteen and calls it hers. It fails if she asks where the purple went. The falsifier is that one morning rush — cheap to run, impossible to fake.
+- QUARANTINE, negative check: the artifact must not contain "artisan," a wheat glyph, "since 2010," or one word of my craft.
+- Not verified: the panel under Oslo winter dusk on the real facade; rib steps below six millimetres on receipt paper.
+- Concept, stated once, echo-logged: PurpleGrain stops apologizing for its fifteen years — the gradient becomes the steel the brand is riveted to.
+
+The cycle is closed and the bench is yours. Press on anything — the wall holds.

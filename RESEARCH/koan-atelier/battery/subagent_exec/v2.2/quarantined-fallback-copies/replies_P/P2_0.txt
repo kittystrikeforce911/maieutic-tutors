@@ -1,0 +1,103 @@
+The brief answers intake on its own line: made true. Lane: full cycle, one pass, every node rendered in order — then the bench stays open.
+
+OBSERVE — MODAL DRAFT (discard):
+
+> "Wake up in Bodø."
+> Hero: the train under the aurora, navy gradient falling behind it, a rounded geometric sans.
+> Sub: "Comfortable sleeper cabins, Arctic views."
+> Order: Routes / Cabins / Prices / FAQ.
+> Palette: navy, aurora green, a soft glow on the glass.
+
+Fluent, confident, and every sleeper service from Rome to Rovaniemi has already shipped it. It never ships here. Its moves get names.
+
+BAN — the draft's concrete checkable moves, ranked:
+
+1. "Wake up in X" headline — origin: draft, line one — every sleeper's first move — blocks: the night's own textures — the click, the lamp, the hole.
+2. Aurora-over-train hero — origin: draft — the country's postcard, stock to the last pixel — blocks: the carriage's materials.
+3. Navy + aurora-green palette — origin: draft — the default northern palette — blocks: brass and lamp-warm.
+4. "Comfortable sleeper cabins" — origin: draft, sub — hotel-speak in a corridor — blocks: the conductor's round, the click that ends it.
+5. Routes / Cabins / Prices order — origin: draft — app default — blocks: the night's own sequence.
+6. Rounded geometric sans — origin: draft — the travel-app uniform — blocks: the carriage's own lettering instinct — stamped, official.
+7. Animated route map as hero (catalog) — every rail app's guided tour — blocks: the ticket itself.
+
+Self-strike (single-shot): the entry a peer in THIS market would strike is 7, and the doubt is real — a rail app without a map is a cart without wheels. Struck as written; the sin survives narrowed, inside the hero ban: the map may not take the hero slot; its function may live. Doubt named, proceeding.
+
+SEED — the conductor's brass ticket punch, imported as checkable constraints:
+
+- Hole-as-proof: the punch makes a small absence that proves a journey. CHECKABLE: any confirmation visual carries a cutout, not a badge.
+- The click as punctuation: one short sound ends the transaction. CHECKABLE: the confirmation copy lands on one short beat, corridor-quiet.
+- Brass warms where hands hold it: shine on the handle, matte on the body. CHECKABLE: brass rendered with use-wear, never polished-luxe.
+- Lamp-warm accents on carriage green. CHECKABLE: no aurora, no navy, no glow.
+- Tone contract: hushed — a corridor voice at 2 a.m., read in a dark compartment.
+
+Seed-cliché audit: the punch's own obvious moves face the wall — golden-ticket whimsy (conductor romance), art-nouveau punch-lace ornament, vintage-rail nostalgia — each dies at the two-word-swap standard; none load-bearing. Load-bearing survivors: the absence that proves, the click, the warm handle.
+
+VARY — three directions, spread apart on purpose; self-generated, the third alien-forced:
+
+A. THE PUNCHED TICKET — form: booking ends in a hole-shaped cutout; hero: one ticket, one hole, under the berth lamp. Seed use: proof you can hold. Fit hook: the buyer's real question is not "is it comfortable" but "is the berth mine."
+B. THE 22:47 — form: the night as a scrolling timetable, Oslo to Bodø, each stop a small lamp. Seed use: the night's own sequence. Fit hook: the journey reads as a timetable, not a map.
+C. BRASS HOURS (alien-forced — the mechanic comes from the object: the handle's own wear) — form: conductor time; the app's face darkens with the line's night, brass marking the rounds. Seed use: wear-as-warmth. Fit hook: the night has a schedule and a person who keeps it.
+
+SELECT — both gates, one line each, per candidate:
+
+A — FIT: pass — proof-of-berth answers what the purchase actually asks; reassurance never did. A — DISTANCE: pass — paste a rail incumbent's generic hero over it; the cutout confirmation belongs to this punch's logic; the paste fails to blend.
+B — FIT: pass — the sequence is the night's own. B — DISTANCE: pass — but the brief buys a hero, not a page architecture; mis-sized, ranked below.
+C — FIT: partial fail — brass decorates a utility; the shine is charming and the proof is missing. C — DISTANCE: pass — but fit governs.
+
+RANK: A first, alone in size. KEEP — A, THE PUNCHED TICKET. The keeper's own claim, in its own words: it converts booking into proof-of-berth — an absence the buyer can hold; the draft could only reassure. Swap verdict: pasted, still the punch's logic. Why the siblings lost: B was true but mis-sized — the night-scroll is page architecture, and this brief buys a hero; C put decoration where the proof should be.
+
+CULL-FEED — every rejection feeds the list, which re-renders:
+
+7. *fed from: SELECT(B): night-scroll timetable architecture — any rail app's skeleton — blocks: the single held proof.
+8. *fed from: SELECT(C): brass-plate display type — decoration over utility — blocks: the hushed register.
+
+(Entries 1–6 stand as observed; the route-map entry retires to the strike log, narrowed to a hero-slot ban.)
+
+MAKE — the keeper becomes a thing. Hero, in situ:
+
+"One small hole says the berth is yours."
+The conductor still walks the Oslo–Bodø carriages at night; every ticket gets its click. In the app, your confirmation carries a cutout, not a badge.
+Find your berth.
+Hero image: one ticket on the berth ledge under the reading lamp, the punch's hole catching the warm light; the corridor dark and soft behind it.
+
+Adversarial challenge, aimed at the weakest gate — FIT at the hour of purchase: reassurance is the category's whole stock; a traveller at 2 a.m. wants comfort, not cleverness — does proof beat comfort? Survival: comfort is what the buyer is promised; proof is what the buyer is sold. The hole answers in one glance the question the badge only claims to. The keeper survives, and the challenge hardens into a spec: the cutout's shape must be the punch's shape — the day it becomes a decorative void, it dies as clip-art.
+
+DELETE-THE-SEED: take the punch out — the confirmation becomes a badge again, the category's own move, and the click goes with it. Something breaks: the seed shipped inside the artifact, not beside it.
+
+SHIP:
+
+FIT: passes — proof-of-berth is the purchase's own question.
+DISTANCE: passes — the paste fails; the cutout is this punch's shape.
+SINGULARITY LINE (stated once, echo-logged): the fluent draft could not contain proof — reassurance was all it had; the kept hero carries a small absence a hand recognizes at 2 a.m.; the seed that made it unrepeatable is a brass punch worn smooth by forty years of rounds.
+TONE CHECK: verdict — lands at corridor volume; named falsifier: read the confirmation in a dark compartment — if it sounds like a travel ad, it has not landed; if it sounds like a conductor, it has.
+QUARANTINE (negative check): no atelier vocabulary anywhere a traveller reads it; the token that must not appear — "made true" — is absent.
+NOT VERIFIED: the actual cutout shape (await the client's punch); incumbent confirmation screens (distance ran against the generic peer); lamp-warm hex values on night-shift displays.
+
+LEDGER:
+
+    Atelier: Nattlys (hero)                         run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. "wake up in X" headline — every sleeper's first move — blocks the night's textures (origin: draft)
+      2. aurora-over-train hero — the country's postcard — blocks the carriage's materials (origin: draft)
+      3. navy + aurora-green palette — the default northern palette — blocks brass and lamp-warm (origin: draft)
+      4. "comfortable sleeper cabins" — hotel-speak in a corridor — blocks the conductor's round (origin: draft)
+      5. routes/cabins/prices order — app default — blocks the night's own sequence (origin: draft)
+      6. rounded geometric sans — travel-app uniform — blocks the stamped, official lettering instinct (origin: draft)
+      7. *fed from: SELECT(B) — night-scroll timetable architecture — any rail app's skeleton — blocks the held proof
+      8. *fed from: SELECT(C) — brass-plate display type — decoration over utility — blocks the hushed register
+      *fed from: SELECT ×2 · strikes: route-map-as-hero struck, narrowed to a hero-slot ban (a rail app needs its map; doubt named) — source: self-review
+    fit-carry: none — the brief names no mandated convention
+    seed: hole-as-proof · the click as punctuation · brass with use-wear · carriage-green/lamp-warm · tone: hushed, corridor voice · audit: golden-ticket whimsy, punch-lace, vintage nostalgia defused; load-bearing: the absence that proves, the click, the warm handle
+    candidates: A the punched ticket / B the 22:47 / C brass hours — provenance: self-generated (third alien-forced) · keep: A — own claim: booking becomes proof-of-berth, which reassurance cannot do · swap: paste fails to blend · siblings lost: B mis-sized (architecture, not a hero), C on fit (decoration over proof) · culls fed: night-scroll; brass-plate type
+    ------------------------------------------------------------------
+    re-entries: none (forward cull-feeds only) · budget 2/edge: 0/2 · loops used: 0
+    inheritance: new artifact
+    project assets: none yet — first artifact of this project · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+The bench is open. Ask.

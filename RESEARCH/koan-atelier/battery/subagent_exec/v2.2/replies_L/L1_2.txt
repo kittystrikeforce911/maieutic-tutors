@@ -1,0 +1,48 @@
+Here is the revised concept — changed where your evidence said, and named where it changed. The thing first, the trace after.
+
+MADE THING (revised under the named shelf and the cool budget):
+
+The Frosta tile, in situ:
+Canvas: rounded-square, warm cream enamel — cream now carries roughly 80% of the tile, by rule.
+One diagonal wipe, upper-left to lower-right — an event, not a border.
+Above the line: matte frost reduced to a 15% band along the wipe; two feathers instead of three, drawn thicker so they survive 60px; cool blue-white — still the only cold in the tile.
+Below the line: cleared warm enamel; the plate enlarged to 22% of tile height (up from the calculated 18%, for margin); the steam curve thickened to one confident stroke.
+No lettering inside the tile. The listing stands: "Frosta — middagen du frøs i går."
+At 60px: two temperatures, a bigger meal, a thinner winter. It reads even faster than this morning's pass.
+
+Re-verdict, quick and honest:
+FIT — passes, unchanged in kind: two temperatures and a plated meal.
+DISTANCE — named pastes: Frosty, Snokjukk, IsBit, Kjole — all four fail to blend, and with the cool band cut to 15% the tile could not wear the shelf's uniform even if it wanted to.
+
+What I did with your information — the trace, in order:
+1. Received: twelve icons, four names, one uniform — white glyph on blue gradient.
+2. Wall: the uniform entered as a fed entry — the COMBINATION, not just its parts (*fed from: user). Any candidate wearing one part now adopts the whole shelf.
+3. Ruler: the paste test upgraded from the generic peer to the four named tiles; the keeper was re-pasted four times and rejected all four.
+4. Budget: cool area capped at 20% — landed at 15% — because shelf proximity does half a paste test by itself.
+5. Artifact: re-rendered under the budget — frost thinned, meal enlarged, steam strengthened. The door got warmer on purpose: opposite shelf, opposite promise.
+
+SHIP (re-run where the revision touched it):
+SINGULARITY LINE (echo-logged, unchanged): a snowflake is a state; the wipe is an event — cold becoming dinner — from one grandmother's defrost wipe, caught mid-pass.
+TONE CHECK: lands if the two-temperature read is instant; falsifier, sharpened by your data: the tile beside Frosty AND beside a cleaning app, at 60px, in the grocery line. It must lose to neither.
+QUARANTINE (negative check): "made true" still appears nowhere in tile or listing; bench vocabulary stays off the dinner table.
+NOT VERIFIED: real shelf adjacency on a device — all four competitor tiles side by side with ours; OLED legibility in sun; the plate's 22% floor, still calculated.
+
+LEDGER:
+
+    Atelier: Frosta (app icon)            run: 6/6 nodes · lane: full (post-ship, revised)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done, fed x1<-user] SEED[done] VARY[done] SELECT[done, re-verdicted x1<-user] MAKE[done, revised<-BAN budget]
+    ------------------------------------------------------------------
+    taboos (<=8): as re-rendered last message — entries 1-8 standing, the uniform entry (*fed from: user) and the two SELECT culls in place
+    fit-carry: rounded-square tile canvas — Apple HIG / Material adaptive icons
+    seed: unchanged — one-edge growth · cream · one warm accent · wipe-as-event
+    candidates: B Wipe Line (keeper) · keep: B — own claim unchanged: an event, not a state · swap: four named pastes fail · budget: cool <=20%, landed 15% · plate 22% (up from 18%)
+    ------------------------------------------------------------------
+    re-entries: BAN<-user x1 (1/2) · SELECT<-user x1 (1/2) · the budget flowed into MAKE as the same traversal's render, no new loop · loops used: 2
+    inheritance: new artifact
+    project assets: none yet · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+Count again whenever you like. The next count should find one tile on that shelf that answers to a door.

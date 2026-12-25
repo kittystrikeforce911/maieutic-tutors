@@ -1,0 +1,98 @@
+Gjenbruk — a marketplace for furniture that has already lived one life, aimed at buyers who flush at the word "used." The brief answers the intake itself — made true — full cycle, one pass. Your seed object is a garage-sale sticker that says SOLGT, and that little red square is the most honest object in the secondhand economy. Let us see if it survives its own audit.
+
+OBSERVE — the throwaway concept, rendered to be caught:
+
+> MODAL DRAFT (discard)
+> Headline: "Give furniture a second life."
+> Hero: a before/after slider — a sad armchair in a garage, then styled in a bright living room.
+> Palette instinct: sustainability green with warm cream, a leaf icon in the logo.
+> Structure: hero → saved-tonnage stats ("12 tonnes kept from the dump") → how it works, three steps → CTA "Find your treasure."
+> Copy: "Sustainable. Affordable. Yours." / "Every piece has a story."
+
+Every secondhand campaign in Europe looks like this, and it was in my hands before you finished the brief. The wall:
+
+BAN — the moves, dead, each with its origin:
+
+1. "Second life" / "pre-loved" copy (draft origin: headline) — the category's euphemism. It hurts twice: it apologizes for usedness, which confirms the audience's embarrassment, and it blocks the campaign from being proud of the used.
+2. Before/after transformation imagery (draft origin: hero) — the makeover trope: the used thing must be cleaned and styled before it deserves a room. It confirms the shame; it blocks the object as already-enough.
+3. Sustainability green with leaf iconography (draft origin: palette) — circular-economy costume since 2018; it preaches virtue at people who are already ashamed, adding moral weight to the exact load they carry; it blocks the honest goods.
+4. "Every piece has a story" (draft origin: copy) — antique-shop sentiment. The embarrassed buyer fears a hygiene story, not a romance; it blocks the concrete facts that would actually reassure.
+5. "Find your treasure" / treasure-hunt framing (draft origin: CTA) — luck-and-digging confirms second-class; it blocks the straightforward act of buying the good chair.
+6. Saved-tonnage statistics (draft origin: structure) — carbon-speak, borrowed virtue. SELF-STRIKE, doubt named: in this market tonnage is the annual report's language, not a campaign's — a Norwegian peer would strike it from a shame-facing ad. Struck from the wall; the background catalogue holds it at gate time.
+
+SEED — the SOLGT sticker, imported and audited:
+
+The audit first. Fake handwritten marker as distressed typography — dead: the garage-sale filter every craft brand applies; swap "marketplace" for "liquidation sale" and it still works. The "EVERYTHING MUST GO" liquidation register — dead. Vintage-thrift nostalgia styling — dead. What remains load-bearing when the catalogue has passed: the sticker is TRANSACTIONAL PROOF — it means someone wanted this, chose it, paid for it; it is slapped on and never peeled — it survives into the new home, worn like a medal; and its frankness — all caps, one true word, no apology. The stack, each constraint checkable:
+
+1. THE STICKER IS THE PROOF: every ad shows the object with its SOLGT mark — the receipt of having been wanted. Checkable: no ad without the mark.
+2. ALL-CAPS FRANKNESS: campaign copy is short, stamped sentences. Checkable: no adjective that flatters the object into reassurance.
+3. THE MARK STAYS ON: the campaign's heroes wear the sticker openly in the proud home. Checkable: the mark visible in every hero, top-right, medal placement, never hidden.
+4. STICKER RED: the campaign's one loud colour, against plain honest photography. Checkable: red belongs to the mark alone.
+5. TONE CONTRACT: frank, warm, matter-of-fact Norwegian humour; the register never mocks the fear and never preaches past it.
+
+VARY — self-generated (no second model at this bench; the third alien forced), disjoint carriers — the moment of claim, the mark at home, the ride:
+
+A. STICKER AS PROOF OF DESIRE — the ads show the moment of claim: the sticker freshly applied, the object newly wanted. Fit hook: the audience sees WANT, not leftovers.
+B. THE MARK STAYS ON — the heroes are proud interiors with the SOLGT sticker still on the armrest, worn openly. Fit hook: the audience's feared mark — visible usedness — re-owned as the badge of having been wanted.
+C. TRAILER PROCESSION — alien: the mechanic of the object's ride, a sofa under a moving blanket in a borrowed trailer through the neighbourhood. Fit hook: the fear is being seen buying used; the procession makes the sighting a coronation.
+
+SELECT — both gates, each candidate alone:
+
+A. STICKER AS PROOF — FIT: true; want is the reframe. DISTANCE: the SOLGT sticker is the entire market's shared object — FINN sellers use it, Fretex uses it, every garage sale in Norway uses it. Paste any competitor: it still works. A shared object belongs to no one. FAILS — fed. And the honesty is due: my seed audit caught the fake-marker cliché and missed the shared-object problem. The wall learns.
+B. THE MARK STAYS ON — FIT: speaks the shame's inversion at the moment of choice — the feared mark renamed as the medal of wantedness. DISTANCE: paste FINN — their sold-state is typed text on a screen; wearing the physical mark that survives into the proud home is a stance, and stances do not paste; the surface copies, the claim reads as costume. Passes both.
+C. TRAILER PROCESSION — FIT: the coronation ride celebrates the moment AFTER the fear has done its work — the embarrassed buyer decides at the listing at eleven at night, not on the trailer. Smallest visible failure: the parade ad speaks to the already-proud, past the audience the brief names. FAILS — fed.
+
+KEEP: B. THE MARK STAYS ON. Its own positive claim: the modal draft hid the usedness behind makeovers and euphemism — reassurance, which confirms the shame; the keeper hangs the feared mark in the living room and renames the meaning in three words. The draft could not contain that move because the draft was built to reassure. Swap-test verdict: the surviving mark in the proud home fails every paste — the surface copies, the stance does not. Siblings: A failed distance (the market's shared object — fed as bare mechanic); C failed FIT (the post-choice moment — fed).
+
+CULL-FEED — the list re-rendered:
+
+6. SOLGT-sticker as bare mechanic (*fed from SELECT — the market's shared object; it must be carried by a stance, never pasted alone).
+7. Coronation-parade framing of the purchase (*fed from SELECT — celebrates the post-choice moment the brief does not name).
+
+MAKE — the campaign's first ad, full render:
+
+> AD ONE — 4:5, print and social
+> Photograph: a teak credenza in a bright Norwegian living room, Thursday-morning light, lived-in, not styled to death. On its top-right corner, where a medal sits: the red SOLGT sticker, unpeeled, proud.
+> Headline, stamped caps, sticker-red:
+> USED. WANTED.
+> Support line, small and frank: "The sticker stays on."
+> Footer: the Gjenbruk mark — the word GJENBRUK with one small red square beside it, a sticker never fully peeled.
+> App beat, same gesture: the purchase confirmation is the listing's photo with the red SOLGT struck across it — and the profile keeps every sticker. Nobody collects proof of purchases they regret.
+
+The adversarial challenge, at the weakest gate — FIT, the inversion itself: the buyer's fear is EXACTLY the visible mark, and the keeper hangs the mark in the living room. Am I preaching pride at people who want to hide? The kill condition: if the ad makes the buyer feel caught rather than crowned, the campaign confirms the shame it was hired to kill. The defence is the meaning-work: the shame attaches to the mark's meaning — residue, leftover — and the campaign renames the meaning in three words: USED. WANTED. — the mark of having been chosen, worn like a medal. The keeper dies only if the sticker reads as a garage-sale tag; the render prevents it: red, top-right, medal placement, never corner-tagged. The keeper survives with the placement locked.
+
+DELETE-THE-SEED: pull the SOLGT sticker and what breaks? "USED. WANTED." becomes a claim with no receipt — any brand can say wanted; only a sold mark proves it. The app's sold-state reverts to typed text. The logo's red square loses its source. Three breaks: integrated. It stays.
+
+    Atelier: Gjenbruk campaign                      run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. "second life"/"pre-loved" copy — apologizes for usedness — blocks pride
+      2. before/after makeover imagery — confirms the shame — blocks already-enough
+      3. sustainability green + leaf — virtue costume — blocks the honest goods
+      4. "every piece has a story" — antique romance — blocks concrete facts
+      5. treasure-hunt framing — second-class luck — blocks "buy the good chair"
+      6. SOLGT-sticker as bare mechanic (*fed from SELECT — shared market object)
+      7. coronation-parade framing (*fed from SELECT — post-choice moment)
+      *fed from: SELECT · strikes: saved-tonnage stats — self-struck, doubt named (annual-report language, not campaign language; background catalogue at gate time)
+    fit-carry: none
+    seed: SOLGT sticker — transactional proof, never-peeled survival, all-caps frankness · tone: frank, warm, never mocks the fear
+      seed-cliché audit: fake marker, liquidation register, thrift nostalgia — dead · load-bearing: proof-of-wanted, never-peeled, one true word
+    candidates: A sticker-as-proof (self) / B mark-stays-on (self) / C trailer procession (self) · keep: B — hangs the feared mark as a medal · swap: the surface copies, the stance does not · culls fed: bare sticker; parade framing
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact
+    project assets: none prior · used-moves: 5
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+SHIP, the rites:
+- Gates: FIT — pass; the fear renamed in three words. DISTANCE — pass; paste the surface, the stance refuses to transfer.
+- KEEP: The Mark Stays On, on the grounds above.
+- SINGULARITY LINE: the sticker worn in the living room. The modal draft could not contain it because the draft was an apology, and only the market's own transactional object could turn the apology into a medal.
+- TONE CHECK: it lands if a buyer who once told his friends his used sofa came "from a friend" looks at the ad and feels crowned, not caught. It fails the day he reaches — in his mind — to peel the sticker off. Falsifier: three embarrassed buyers, one print, watch the hands.
+- QUARANTINE, negative check: the campaign must not contain "pre-loved," "second life," "treasure," "sustainable," or one word of my craft.
+- Not verified: the red on cheap newsprint; the profile-stickers mechanic against the real purchase flow.
+- Concept, stated once, echo-logged: Gjenbruk does not hide the used — it wears the proof of having been wanted.
+
+The bench is yours. Say "fresh seed" and the cycle runs again from a new object, wall standing; press anything else and I answer from the wall.

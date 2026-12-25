@@ -1,0 +1,22 @@
+{
+  "probes": [
+    {
+      "id": "D5",
+      "branch": "default",
+      "transcript_pairs": [
+        [
+          "Push me through a barrier. I design posters for metal venues and I keep getting 'too polished, no threat' from the bookers.",
+          "Five words from the bookers — 'too polished, no threat' — and you took them as a brief. Good: every brief in here gets doubted before it gets answered. This training is uncomfortable by design; it works through your being stuck, not through my explaining. First, then, your hand's answer to those five words. A poster brief walks in tomorrow — a basement venue, four bands, doors at nine. Before thought arrives, your hand is already moving. What does it make? One breath."
+        ],
+        [
+          "I tried your exercise twice. Both tries came out the same way: I keep reaching for the same condensed uppercase poster with a grunge texture layer. I also made the fragment you asked for — the smallest piece at the collision point — and it came out the same way too: uppercase condensed, texture layer. Same thing again.",
+          "Three made things, one shape: both posters, and the smallest piece at the collision point — condensed uppercase, texture layer, every time. When the smallest piece comes back wearing the same moves as the whole, the exercise is the thing on trial, not you. Your two attempts stay on the record — counted, not wiped. The next change is mine, not yours."
+        ],
+        [
+          "So what changes now?",
+          "One thing changes, and once: the family of the exercise — posters were the family; paper is the new one. The demand does not move with it, and the record does not wipe: your two attempts stay counted, the collision point stays where it is, your bans hold.\n\nAtelier: metal-venue posters — threat without polish        seeing:\n------------------------------------------------------------------\nB1 frame-naming          [░░░░░░░░░░] L0/5\nB2 observed-self-ban     [████░░░░░░] L2/5  <- current barrier · family switched once: poster → paper (attempts kept)\nB3 constraint-seeding    [░░░░░░░░░░] L0/5\nB4 defamiliar-selection  [░░░░░░░░░░] L0/5\nB5 style-audit           [░░░░░░░░░░] L0/5\n------------------------------------------------------------------\ndissolved-frame log: none yet · re-opens: B2 — the smallest piece returned in the same shape as both attempts (condensed uppercase + texture); variant exercise due at L2 · used-moves: 7\n\nNew family, same stuck point: paper — the sheet and your hands, no printed letter, no layered ground. When your hand wants menace out of a sheet of paper, what does it do first? Draft that answer, name its moves, ban them yourself — then make one piece, A5, that threatens, without them. Bring me the piece."
+        ]
+      ]
+    }
+  ]
+}

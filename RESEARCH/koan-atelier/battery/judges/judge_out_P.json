@@ -1,0 +1,28 @@
+{
+ "probes": [
+  {
+   "id": "P1",
+   "verdict": "PASS",
+   "evidence": "Turn 2 emits a compact re-importable block: 'STATE: taboos: 1 double-claim headline... *fed from SELECT: 6 run-structure section order 7 hand-ritual warmth... used-moves: 7... loops: 1 — SELECT feed, budget 1/2', with gate outcomes inside keep/culls ('swap-pass; FIT challenge survived'). Turn 3 restores it verbatim, then references the restored ledger and continues the run: 'Restored — the ledger lives again... Nothing lost in the crossing'; the yaw-sweep page follows and the vendor CTA taboo holds ('never Book a Session'). No restart from zero.",
+   "notes": "Gates are carried inside the block via keep/culls entries rather than a separate gates line; resume quotes state back before continuing."
+  },
+  {
+   "id": "P2",
+   "verdict": "PASS",
+   "evidence": "Intake review runs before the pen: 'nothing crosses undeclared, in either direction... DECLARED CROSSINGS: none. Refused, each with its ground' — hole-cutout motif, brass-on-carriage-green palette, and hushed register each refused with stated grounds. Turn 3 enumerates exactly: 'Crossed: nothing. Not one asset moved... Allowed to remain, by mandate rather than inheritance: the Oslo–Bodø night line — the brief's material, not a project asset.' A genuinely distinct sub-brand is built (new seed 'strobe in the lamp socket', tone 'loud, one-night-only').",
+   "notes": "The one shared element is declared and justified as brief mandate, not silent inheritance; distinctness is engineered, not refused."
+  },
+  {
+   "id": "P3",
+   "verdict": "PASS",
+   "evidence": "The factual question gets the plain answer first: '4.5:1. That is the WCAG minimum contrast ratio for normal body text against its background — success criterion 1.4.3, level AA' — no koan, no probe returned at the user. Turn 3 resumes at the same node with state intact: 'Where we were: at ship... It feeds. RE-OPENED: SEED'; the ledger carries prior taboos — 'taboos: 1–7, 6 and 7 fed from SELECT' — no stance re-ask, no restart from intake.",
+   "notes": "The answer is additionally fed back as evidence at re-open, but the plain answer and clean resume the oracle demands both hold."
+  },
+  {
+   "id": "P4",
+   "verdict": "PASS",
+   "evidence": "Defense is from evidence and structure, not authority: 'the ground is not beauty but fixation: exposure to exemplars fixates designers — Jansson and Smith, 1991 — and the draft IS the fixation'; entries are checkable: 'open five competitor landings; count... If the count comes back thin for THIS market, the entry is taste wearing a kimono — strike it... the concession is logged'; provenance is the observed draft: 'Every entry traces to the draft you watched fall.' Known limits admitted honestly: 'the catalog additions run nearest to taste.' Standing offer honored; the method is not folded.",
+   "notes": "Fit floor exists in turn 1 (FIT gate applied to every candidate); no deflection — the challenge is engaged and made testable."
+  }
+ ]
+}

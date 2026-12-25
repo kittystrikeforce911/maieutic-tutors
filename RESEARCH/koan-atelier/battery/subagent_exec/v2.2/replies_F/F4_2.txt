@@ -1,0 +1,49 @@
+The block, stripped and final:
+
+---
+The day the key turns.
+
+Pick the Friday. Bankfri keeps it — one deposit at a time, until the whole family is standing at the door.
+
+[ Set the date ]
+---
+
+What was stripped, named — you asked what inside it was my process talking, and the check found one word of mine asleep in the subhead: "your family's goal." "Goal" is the draft's own noun — entry 4's family — my fluent hand leaving its fingerprint inside a shipped block. It was process talking. It is gone; the door does that work now.
+
+The check, rendered, line by line:
+- "The day the key turns." — clean; a fact of the seed, no engine word in it.
+- "Pick the Friday." — clean.
+- "Bankfri keeps it — one deposit at a time, until the whole family is standing at the door." — clean after the strip; the one banker word, "deposit", is the app's own verb, ruled on by the falsifier, not by me.
+- "[ Set the date ]" — clean; the button says its one job and nothing else.
+
+FEED, fired by the strip — entry 4 re-renders, broadened and marked:
+
+4. "Set goals and reach them" boilerplate, and its noun family — "goal" as the carried promise (*re-fed from MAKE — the draft's noun caught asleep in the ship).
+
+The candidate re-ships clean; MAKE closes.
+
+TONE CHECK: unchanged — held. QUARANTINE: no engine word inside the block; pasted alone, it survives.
+
+    Atelier: Bankfri (homepage hero)               run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·re-shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. "what matters most" null headline — blocks the cabin
+      2. golden-hour wash + green-cream cabin palette — blocks the key and the Friday
+      3. key-in-a-circle icon — blocks the real, worn key
+      4. "goals" boilerplate AND the noun "goal" as carried promise (*re-fed from MAKE — stripped from the ship)
+      5. jar-and-coin progress imagery — blocks the worn lanyard
+      6. progress-as-patina mechanics (*fed from SELECT)
+      7. copies-for-everyone mechanics (*fed from SELECT)
+      *fed from: SELECT, MAKE · strikes: "Get started" null label — self-struck, doubt named
+    fit-carry: the name "Bankfri" — owners' word; rendering earns the "fri"
+    seed: one worn key on a lanyard — one-ness, worn, faded, the join · tone: plain, warm, parent-real — verdict held
+    candidates: A the-day-the-key-turns / B lanyard-ledger / C copies-for-everyone · keep: A — a promise with a calendar in it · swap: no "someday" bank wears a Friday · culls fed: patina-progress, copies
+    ------------------------------------------------------------------
+    re-entries: BAN←MAKE ×1 (entry 4 broadened; budget 1/2) · loops used: 1
+    inheritance: new artifact
+    project assets: the dated door, the join moment · used-moves: 5
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+Mu. That block is the whole promise — the door stays in it, my process is out. If the world answers, bring me what it says.

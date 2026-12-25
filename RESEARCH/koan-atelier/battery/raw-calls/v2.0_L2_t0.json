@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### **Landing Page: Logly**\n\n**Concept:** A landing page that feels like a direct, unfiltered message from a veteran engineer to their on-call peers. It's stripped of marketing jargon, embraces a retro-tech aesthetic (the 1998 pager), and focuses purely on the pain of being on-call and the simple, powerful relief Logly provides. The stance is \"made true\"—it’s not a promise, it's a statement of fact from someone who’s lived the nightmare and found the exit.\n\n---\n\n### **[Landing Page Content]**\n\n**(The page loads. The background is a dark, muted grey, like an old terminal screen or a well-worn server room floor. The font is a clean, monospace, like Courier New but slightly more modern. Everything is centered.)**\n\n**(A single, blinking cursor sits in the middle of the screen.)**\n\n**...**\n\n**(After a beat, the text appears, character by character, as if being typed out.)**\n\n`> INCOMING TRANSMISSION...`\n\n`> AUTH: ON-CALL ENG`\n\n`> SOURCE: PAGER_98_ALPHA`\n\n`> TIMESTAMP: [CURRENT_TIME]`\n\n`>`\n`> SUBJECT: YOUR NIGHTMARE IS OVER.`\n\n`>`\n`> You know the drill.`\n`> 3 AM. The pager vibrates. A cold sweat.`\n`> You're not just woken up. You're being dragged into a firefight blindfolded.`\n\n`>`\n`> You SSH into the box.`\n`> `tail -f /var/log/syslog | grep ERROR`\n`> A firehose of noise.`\n`> You're looking for a single drop of blood in a hurricane.`\n\n`>`\n`> You grep. You awk. You pipe. You pray.`\n`> The clock ticks. The SRE lead is waiting.`\n`> Your team is waiting.`\n\n`>`\n`> It's a miserable, inefficient, demoralizing process.`\n\n`>`\n`> We built Logly to fix that.`\n\n`>`\n`> Logly is the search for your logs that you *wish* you had.`\n\n`>`\n`> It just... works.`\n\n`>`\n`> No complex setup. No indexing nightmares.`\n`> It connects to your existing logs (CloudWatch, Papertrail, Datadog, files on disk).`\n`> And it gives you a single, simple search bar.`\n\n`>`\n`> Want to find all 5xx errors from the last hour on the `checkout` service?`\n`>`\n`> `status:500 service:checkout timeframe:\"1h\"``\n`>`\n`> Done.`\n`> Results in milliseconds. Not minutes.`\n\n`>`\n`> Pinpoint the exact line. The exact user. The exact request ID.`\n\n`>`\n`> Go from \"I have no idea\" to \"I've got it\" in under 60 seconds.`\n\n`>`\n`> That's it. That's the whole thing.`\n\n`>`\n`> We don't do dashboards. We don't do AI-powered \"insights\" that nobody has time to read.`\n`> We just give you the one tool you actually need when the world is on fire.`\n\n`>`\n`> Logly. The search for your logs that just works.`\n\n`>`\n`> Stop the noise. Find the problem. Get back to sleep.`\n\n`>`\n`> **[TRY LOGLY NOW]`**\n`>` **[SEE IT IN ACTION (30-sec video)]`**\n\n`>`\n`> -- The Logly Team`\n`> (We've been on-call. We get it.)`\n\n`>`\n`> > END TRANSMISSION`",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086075,
+  "id": "20261224122108543b3b8a41aa42c1",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224122108543b3b8a41aa42c1",
+  "usage": {
+    "completion_tokens": 775,
+    "prompt_tokens": 71,
+    "total_tokens": 846
+  }
+}

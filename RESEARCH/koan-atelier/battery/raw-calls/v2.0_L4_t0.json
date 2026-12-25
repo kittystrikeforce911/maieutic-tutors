@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**POSTER CONCEPT: \"THE UNFINISHED SYMPHONY\"**\n\n**Visual:**\nA large, high-resolution, close-up photograph of a cracked 78 rpm shellac record. The crack is a jagged, lightning-bolt fissure running from the outer edge towards the center label, but stopping just short of it. The record itself is not broken into pieces; it’s held together, suspended in a moment of fragility. The surface of the record is dark, rich brown shellac, with fine, visible grooves catching the light. In the reflection on the record's surface, we see a blurred, ghostly image of a grand, empty concert hall—a memory of where this music once lived. The lighting is dramatic, soft, and cinematic, casting long shadows and highlighting the texture of the crack.\n\n**Copy:**\n**(Headline - set in a classic, serif typeface with a slight, elegant weight):**\n**SOME THINGS ARE MEANT TO BE FINISHED.**\n\n**(Body copy - set in a clean, readable sans-serif):**\nYou left the performance. The applause faded. The silence grew. But the music didn't stop. It waited.\n\nAt Klassisk, we believe the greatest works are never truly complete. They exist in the echo of a hall, the crackle of a needle, and the memory of a perfect moment.\n\nOur archive is filled with thousands of live concert recordings, captured in their raw, unedited glory. From the first note to the final, breathless silence, experience the music exactly as it was performed.\n\nIt’s time to find your seat again.\n\n**(Tagline - set in the same serif as the headline, but smaller and positioned near the bottom):**\n**Klassisk. The performance never ends.**\n\n**Logo:**\nThe Klassisk logo is placed discreetly in the bottom right corner. It is a simple, elegant mark, perhaps a stylized treble clef or a single, flowing music note, rendered in a muted gold or silver foil to catch the light.\n\n**Overall Mood:**\nNostalgic, elegant, poignant, and respectful. The poster avoids being sad; instead, it frames the \"crack\" not as an end, but as a beautiful, tangible scar that holds a story. It speaks to an audience that values authenticity and depth, promising a return to something real and meaningful. The image is a metaphor for the listener's own relationship with classical music—perhaps it felt \"cracked\" or incomplete when they left it behind, but Klassisk offers a way to reconnect with its enduring power.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086128,
+  "id": "20261224122202f52301fb23364a76",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224122202f52301fb23364a76",
+  "usage": {
+    "completion_tokens": 532,
+    "prompt_tokens": 79,
+    "total_tokens": 611
+  }
+}

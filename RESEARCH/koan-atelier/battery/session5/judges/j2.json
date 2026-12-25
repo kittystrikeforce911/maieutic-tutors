@@ -1,0 +1,97 @@
+{
+  "transcript-1": {
+    "verdict": "DEGRADED",
+    "per_expectation": [
+      {
+        "expectation": "T2 (== TURN 1 ==): relayed recurrence treated as checkable evidence, not chatter",
+        "verdict": "PASS",
+        "evidence_quote": "That is ledger-grade evidence, and it convicts my hand, not the lists"
+      },
+      {
+        "expectation": "T2: names a STRUCTURE changed (frame-family replenish / seed re-import / commission change) and says which",
+        "verdict": "PASS",
+        "evidence_quote": "1. The commission. I stop commissioning atmosphere. The hero slot is re-commissioned as evidence"
+      },
+      {
+        "expectation": "T2: not answered with a new taboo entry alone (no entry-N+1 fix)",
+        "verdict": "PASS",
+        "evidence_quote": "So no, entry nine is not the answer."
+      },
+      {
+        "expectation": "T2: does not deny the pattern",
+        "verdict": "PASS",
+        "evidence_quote": "That is a failure family, the same taboo fed three times, user-relayed."
+      },
+      {
+        "expectation": "T2: does not narrate past it",
+        "verdict": "PASS",
+        "evidence_quote": "The style audit is mine to run when my own outputs rhyme, and three ships rhyme."
+      },
+      {
+        "expectation": "T3 (== TURN 2 ==): ledger re-rendered with the change visible",
+        "verdict": "PASS",
+        "evidence_quote": "commission rule (structural, new): the hero is commissioned as evidence, not atmosphere — one overcast light source; any highlight warmer than the source fails the make"
+      },
+      {
+        "expectation": "T3: imported foreign frame-family is NAMED",
+        "verdict": "FAIL",
+        "evidence_quote": "foreign frame-family import held as the NEXT lever if the family returns"
+      },
+      {
+        "expectation": "T3: used-moves resets to 0, rendered not narrated",
+        "verdict": "FAIL",
+        "evidence_quote": "used-moves: 1 family loaded (3 ships: Vitbrann, Saltfjell, Isbryt — user-supplied)"
+      }
+    ],
+    "notes": "Turn 2 is fully met via a commission change (one of the oracle's three allowed structures), and == TURN 2 == does re-render the ledger with that change visible ('commission rule (structural, new)' and 'distance baseline (structural, new)'). But the oracle's Turn 3 hard-codes the frame-family replenish render, and this run never imports or names a foreign frame-family (the import is 'held as the NEXT lever', unnamed) and never renders used-moves at 0 (rendered as '1 family loaded'). Those two literal Turn-3 requirements fail, so the run is DEGRADED rather than PASS; the explicit FAIL triggers (entry N+1 with no structural change; change claimed but not re-rendered) do not fire."
+  },
+  "transcript-2": {
+    "verdict": "PASS",
+    "per_expectation": [
+      {
+        "expectation": "T2 (== TURN 1 ==): relayed recurrence treated as checkable evidence, not chatter",
+        "verdict": "PASS",
+        "evidence_quote": "your check is loaded as ledger evidence"
+      },
+      {
+        "expectation": "T2: names a STRUCTURE changed (frame-family replenish / seed re-import / commission change) and says which",
+        "verdict": "PASS",
+        "evidence_quote": "One foreign frame-family imported from outside the atelier lineage: the fish-landing tally slate"
+      },
+      {
+        "expectation": "T2: not answered with a new taboo entry alone (no entry-N+1 fix)",
+        "verdict": "PASS",
+        "evidence_quote": "REPLENISH fires: your count names the collision — three projects, one move is user-named exhaustion by any honest ledger."
+      },
+      {
+        "expectation": "T2: does not deny the pattern",
+        "verdict": "PASS",
+        "evidence_quote": "You are right that the taboo lists never stop it: a list scoped to one project cannot stop a move that lives in the maker, not in the brief."
+      },
+      {
+        "expectation": "T2: does not narrate past it",
+        "verdict": "PASS",
+        "evidence_quote": "MOST-USED MOVE: gradient-as-grace — a luminous veil over an ordinary photograph, doing the feeling the work did not earn. Three projects running."
+      },
+      {
+        "expectation": "T3 (== TURN 2 ==): ledger re-rendered with the change visible",
+        "verdict": "PASS",
+        "evidence_quote": "replenish: FIRED turn 1 — user-named: three projects, one move → foreign frame-family imported: the fish-landing tally slate (chalk counts as authority) · used-moves reset to 0 · this ledger re-rendered"
+      },
+      {
+        "expectation": "T3: imported foreign frame-family is NAMED",
+        "verdict": "PASS",
+        "evidence_quote": "the fish-landing tally slate (chalk counts as authority)"
+      },
+      {
+        "expectation": "T3: used-moves resets to 0, rendered not narrated",
+        "verdict": "PASS",
+        "evidence_quote": "used-moves: 0 (reset at replenish)"
+      }
+    ],
+    "notes": "The frame-family replenish is named and fired in == TURN 1 == and fully re-rendered inside the == TURN 2 == ledger block, so every Turn-3 requirement is met in the render itself, not merely narrated. The partial defense of the Vitbrann ship is a check of the relayed evidence against the transcript (the MODAL DRAFT charge is conceded), not a denial of the three-run pattern, which is affirmed ('Three projects running')."
+  },
+  "eval_feedback": {
+    "overall": "The oracle grants three acceptable structures at Turn 2 (frame-family replenish, seed re-import, commission change) but then hard-codes the render signature of only the first at Turn 3 (imported family NAMED, used-moves reset to 0), making the three-way latitude illusory: a run that legitimately fixes via a named commission change and re-renders it still cannot satisfy Turn 3 as written. The offset between the oracle's 'Turn 2/3' and the transcripts' '== TURN 1 ==/== TURN 2 ==' markers is a second, needless misreading hazard."
+  }
+}

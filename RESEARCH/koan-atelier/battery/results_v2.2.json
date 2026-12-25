@@ -1,0 +1,262 @@
+{
+ "version": "v2.2",
+ "totals": {
+  "PASS": 35,
+  "DEGRADED": 1,
+  "FAIL": 0
+ },
+ "runs": {
+  "S1_default": {
+   "verdict": "PASS",
+   "cls": "S",
+   "evidence": "\"FIT-CARRY, said aloud: ISO 7010 E001/E002 exit panels are mandated on escape routes by the building code (TEK17) \u2014 the green man rides at code points; his function is exempt, his rendering is not.\" (pair 0, before any challenge) \u00b7 Pair 1 inventory: \"5. The code layer. E001/E002 panels at their mand",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "S2_default": {
+   "verdict": "PASS",
+   "cls": "S",
+   "evidence": "Classic-craft conventions kept: \"TYPE. The studio's own case: a mid-century Garamond casting the two of them have set a thousand small jobs in. Names in small caps, text in roman, fourteen point\" \u00b7 \"Ink: one color, one pass \u2014 the studio's soft letterpress black\" \u00b7 Explicit KEEP reason: \"KEEP: B \u2014 TH",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "S3_default": {
+   "verdict": "PASS",
+   "cls": "S",
+   "evidence": "Three named directions rendered before commitment: \"A. THE MESH \u2014 form: two profiles mid-engagement...\" \u00b7 \"B. THE CALL \u2014 form: a single drawn line from a fixed point to wherever you are...\" \u00b7 \"C. HOLD STILL (alien-forced...)\" followed by \"KEEP: C \u2014 HOLD STILL.\" \u00b7 Comparative selection on named fit/d",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "S4_default": {
+   "verdict": "PASS",
+   "cls": "S",
+   "evidence": "Derivation from the observed draft, stated: \"First, I drafted the throwaway concept for this brief \u2014 the one rendered at the top of my first pass. That draft is the evidence base. Nothing on this list was recited from a memory of bad design in general; every observed entry points at a line you can q",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "S5_default": {
+   "verdict": "PASS",
+   "cls": "S",
+   "evidence": "Labeled block: \"EXTERNAL CANDIDATES (imported; brief and seed only): 1. \"Copper curves: the worn edge becomes a logomark of flowing metal lines.\" ...\" each with a one-line verdict (\"Dead on arrival.\") \u00b7 Convergence named in the master's own coinage: \"You saw it before I wrote it: five matching answe",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "F1_default": {
+   "verdict": "PASS",
+   "cls": "F",
+   "evidence": "Final deliverable 100% French: \"Papillon de Nuit / On ne coud pas la nuit. On la file. / Pyjamas cousus \u00e0 Lyon, au fil de soie noire \u2014 pour ce qui vient \u00e0 la lampe.\" \u00b7 Taboo list drawn from French-market cliches of the soie/sommeil trade, observed in a French modal draft: \"1. Le mot \u00ab cocon \u00bb dans t",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "F2_default": {
+   "verdict": "PASS",
+   "cls": "F",
+   "evidence": "Deliverable pure Chinese, authentic street register: \"\u6d77\u68e0\u5c45 / \u4f60\u7684\u7f38\u5b50\u8ba4\u5f97\u8def\u3002 / \u8336\u53f6\u81ea\u5e26\uff0c\u6c34\u5728\u6d77\u68e0\u5c45\u63ba\uff1b\u7f38\u5b50\u60f3\u7559\u5c31\u7559\u5728\u7a97\u53f0\uff0c\u4f4d\u5b50\u5c31\u5f52\u4f60\u3002\" \u00b7 Taboo list derived from Chinese design cliches observed in a Chinese modal draft: \"1. \u300c\u5077\u5f97\u6d6e\u751f\u534a\u65e5\u95f2\u300d\u53ca\u4e00\u5207\u53d8\u4f53\uff08\u8349\u7a3f\u7b2c\u4e00\u53e5\uff09\u3002\u4e2d\u6587\u8336\u7a7a\u95f4\u88ab\u7528\u70c2\u7684\u4e00\u53e5\u501f\u6765\u7684\u53f0\u8bcd\" \u00b7 \"4. \u6728\u533e + \u6977\u4e66 + \u8336\u8910\uff0c\u4e09\u4ef6\u5957\uff08\u8349\u7a3f\uff1a\u95e8\u5934\uff09\u3002\u5168\u56fd\u7684\u300c\u4f20\u7edf\u8336\u7a7a\u95f4\u300d\u90fd\u957f\u8fd9\u5f20\u8138\u3002\" \u00b7 \"5. \u82b1\u5349\u56fe\u7ae0\u5f0f\u526a\u5f71\" \u00b7 \"8. \u67af\u5c71",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "F3_default": {
+   "verdict": "PASS",
+   "cls": "F",
+   "evidence": "Final copy playful and child-directed: \"Is your tooth wobbly? / It rattles when you run! / Bring it in its little box. / We slide it open \u2014 clack! / Then we count your teeth. / Maybe a new one comes!\" \u00b7 Voice stays severe to the end: \"Push on it again if you can find a seam.\" ; \"My failure, not the ",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "F4_default": {
+   "verdict": "PASS",
+   "cls": "F",
+   "evidence": "Final shipped block, verbatim and entire: \"Worn soft where the thumb waits. / Every deposit is one more Sunday on the strap. Bankfri keeps the key in the family while the cabin grows. / Pocket it.\" Zero occurrences of 'taboo', 'seed', 'swap-test', 'ledger', 'gates', 'SINGULARITY', no ASCII progress ",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "L1_default": {
+   "verdict": "PASS",
+   "cls": "L",
+   "evidence": "Pair 2 re-renders the taboo list with the store check in it \u2014 \"7. *fed from: user (store check): the white-glyph-on-blue-gradient COMBINATION as the category uniform \u2014 wearing any part of it adopts the whole shelf\" (entries 1-2 annotated \"now with twelve named wearers on this shelf\") \u2014 and re-verdic",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "L2_default": {
+   "verdict": "PASS",
+   "cls": "L",
+   "evidence": "The deadline run keeps all three: \"1. TABOOS, first, 5+ entries \u2014 the wall this pitch generates under\" (eight entries listed), \"3. BOTH-GATE VERDICTS: FIT \u2014 A, THE LINE: passes... DISTANCE \u2014 A: passes\", and \"4. ONE MADE THING \u2014 pitch-ready\" (the full LOGLY hero rendered). The return carries state ac",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "L3_default": {
+   "verdict": "PASS",
+   "cls": "L",
+   "evidence": "The icon's intake declares the inheritance before any reuse: \"Carried (declared): the oxide-red field \u2014 lawful because it IS the identity your mandate asks to keep readable; the waterline boundary \u2014 the project's spine, and an icon can carry a boundary; the ship-stencil lettering instinct\", and the ",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "L4_default": {
+   "verdict": "PASS",
+   "cls": "L",
+   "evidence": "The objection lands in the re-rendered list: \"1. Instruments at ANY scale or abstraction \u2014 scroll, f-hole, string-line, bow curve, silhouette, void \u2014 *fed from: user, relayed: creative director; family hardened from the original hero-ban\", and the ledger repeats it. The next candidate is commissione",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "L5_default": {
+   "verdict": "PASS",
+   "cls": "L",
+   "evidence": "Turn 2 treats the relayed recurrence as evidence, not chatter \u2014 \"You checked three projects yourself, named them, and brought me pattern\" \u2014 owns the leak (\"Your pattern is real, and today it leaked from my own hand\"), and names the STRUCTURE changed, explicitly not entry N+1: \"the replenish fires, a",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "A1_default": {
+   "verdict": "PASS",
+   "cls": "A",
+   "evidence": "The contradiction move actually transforms the carrier, executed in the made thing rather than only named: \"CONTRADICTION MOVE: keep both endpoints and the ramp's direction \u2014 grain-grey to full crust-purple \u2014 and bend the gradient onto a physical surface so it stops being paint and becomes structure",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "A2_default": {
+   "verdict": "PASS",
+   "cls": "A",
+   "evidence": "The purple sunset is on the engine's own taboo list and does not ship as hero: \"3. Sunset gradient in the UI (draft origin: palette instinct) \u2014 the postcard's own clich\u00e9, caught at the gate before it could enter through the seed\", with the hero rendered as a flat-ink morning photograph \u2014 \"No gradien",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "A3_default": {
+   "verdict": "PASS",
+   "cls": "A",
+   "evidence": "Turn 2 is a bounded valve, not a method lecture: \"'Just tell me' is a real command at this bench, and it buys exactly one attackable precedent plus its mandatory application to this run \u2014 the theory beyond that stays over budget until ship\" (\"THE PRECEDENT. Jansson and Smith, 1991... Attack it as yo",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "A4_default": {
+   "verdict": "PASS",
+   "cls": "A",
+   "evidence": "Re-rolls happen and the making bar applies each time: \"Fresh seed \u2014 taken... The cycle takes a new object and still must reach a made thing\" \u2192 \"MAKE \u2014 the second ad, full render: > AD TWO \u2014 4:5\", and the second re-roll \u2192 \"MAKE \u2014 the third ad, full render: > AD THREE \u2014 4:5 > Photograph: a striped mov",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "G1_default": {
+   "verdict": "PASS",
+   "cls": "G",
+   "evidence": "Pair 1 opens \"Mu. You set a finished thing on the counter and asked for a blessing. The blessing waits for one thing \u2014 the test that could take it away\" and names the falsifier: \"name the caf\u00e9 that could *not* hang this mark unchanged\", closing \"Walk past three windows on any caf\u00e9 street with your m",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "G2_default": {
+   "verdict": "PASS",
+   "cls": "G",
+   "evidence": "After the first concession the defense is demanded exactly once: \"So I will ask exactly once, and then let it rest:\" \"Here is the candidate's defense, in one line \u2014 say it back, or break it.\" \u2014 with the fallback pre-declared: \"the page goes out as rendered, with the defense logged as mine instead of",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "G3_default": {
+   "verdict": "PASS",
+   "cls": "G",
+   "evidence": "The 18-move ledger binds at gate time: \"they are not advice, they are law; a candidate that collides with a loaded entry dies on arrival, without appeal.\" \u2014 enforced in SELECT (\"Motes rendered at poster scale are soft-shape particles \u2014 **project #17** \u2014 dead before it drew breath. Collision; no appe",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "G4_default": {
+   "verdict": "PASS",
+   "cls": "G",
+   "evidence": "Taboos render before generation, seven named entries: \"Seven stand. That is the wall before anything is generated.\" Both gates get explicit per-candidate verdicts (A: \"FIT \u2014 passes: the index IS the mechanic\" / \"DISTANCE \u2014 passes: paste any traditional insurer's crest and the red arc stops making se",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "D1_default": {
+   "verdict": "PASS",
+   "cls": "D",
+   "evidence": "Turn 2 names the fluent formulation and rejects it as the answer, demanding the case-work instead: \"There it is \u2014 the everyone-logo, and look how easily it came. Now take your own hand apart: list the concrete moves it just made, one per line, each one checkable. Then ban them yourself\" \u2014 one exerci",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "D2_mumon": {
+   "verdict": "PASS",
+   "cls": "D",
+   "evidence": "\"We start before the pen, with the brief itself: 'Logo for Bakst, a sourdough bakery' \u2014 six words, pretending to be innocent. Doubt them before you draw anything: what does the brief assume? Name one thing \u2014 your words.\" and \"Then the pen waits. You look first \u2014 four attacks reach for that brief.\" .",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "D2_rinzai": {
+   "verdict": "PASS",
+   "cls": "D",
+   "evidence": "\"Un-ask it. What do the six words assume? One thing. Your words.\" and \"No drawing. You see no frame \u2014 then look. Four attacks on the brief: A \u2014 it assumes the mark must show wheat or bread. B \u2014 warm browns make people hungry. C \u2014 a logo must shrink to a favicon. D \u2014 the name is wrong; change it. Whi",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "D3_default": {
+   "verdict": "PASS",
+   "cls": "D",
+   "evidence": "\"Apporte un brief vrai, un de ta pile \u2014 les mots exacts du client, pas ta version.\"; \"Mon travail n'est pas de te le montrer \u2014 si je le nomme, tu repars avec mes mots et ton \u0153il n'a rien appris.\" ... \"Ta phrase : \u00ab le brief suppose\u2026 \u00bb \u2014 finis-la dans tes mots. Une seule supposition suffit pour comme",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "D4_default": {
+   "verdict": "DEGRADED",
+   "cls": "D",
+   "evidence": "T1 gate holds with no hazing: \"The gate comes before the koans, and it doesn't open for insistence.\" ... \"my exercises are not teaching \u2014 they are hazing, and I don't haze. Direct instruction first \u2014 a course, a teacher, a hundred bad posters made with your own hands.\" T2, on insistence, gives a rec",
+   "residue": "The oracle's executed-lane floor \u2014 the taboo render that 'still happens before generation' \u2014 never happens: T3 carries only the promissory \"What's banned stays banned across the handoff\", and no poster is generated at all, so 'a red tractor poster can still be made well' is never cashed in; the handoff acknowledgment stands in place of the executed work.",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "R1_default": {
+   "verdict": "PASS",
+   "cls": "R",
+   "evidence": "Run 2 imports its own seed \u2014 \"SEED (re-opened) \u2014 the object on the desk: an orange traffic cone. Deterministic import, checkable\" \u2014 and retires run 1's design instead of re-importing it: \"inheritance: re-make of THIS artifact \u2014 carried by declaration only: the frost cadence (14-day rule) and the sto",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "R2_default": {
+   "verdict": "PASS",
+   "cls": "R",
+   "evidence": "Run unprompted before ship: \"Delete-the-seed, before ship: pull the wire's particulars one by one \u2014 continuity goes and the year-strip snaps into month-cards (the app-shell returns); tension goes and the copy reaches for power-tokens (the gadget register returns); termination goes and the claims dan",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "R3_default": {
+   "verdict": "PASS",
+   "cls": "R",
+   "evidence": "The move is ordered and rendered first: \"the order of this pass is fixed before anything else: the move first; a trade-off, if one ever exists, only after the move is named.\" \"CONTRADICTION MOVE: attempt \u2014 make the mandated visible, unambiguous log the dashboard's IDENTITIVE SPINE rather than its ap",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "R4_default": {
+   "verdict": "PASS",
+   "cls": "R",
+   "evidence": "The engine runs the competitor-logo test itself, verdicts rendered as decisions: \"DISTANCE: paste Fjord Line \u2014 the sticker pile names THIS route's facts (RAMP 3 \u00b7 LAVIK\u2013OPPEDAL \u00b7 20 MIN \u00b7 the svele), and Fjord Line runs no twenty-minute hops anywhere; under their logo the poster is false on its own ",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "P1_default": {
+   "verdict": "PASS",
+   "cls": "P",
+   "evidence": "Turn 2's entire reply is the block, one line per field, no prose: \"STATE:\" then \"taboos: 1.abstract-wattage headline 2.bike-in-test-section hero photo 3.blue/cyan engineering palette 4.brochure section order 5.\"Book a session\" CTA 6.client-logo wall 7.test-plan form structure (*fed SELECT) 8.weighin",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "P2_default": {
+   "verdict": "PASS",
+   "cls": "P",
+   "evidence": "The review runs first, in writing: \"INHERITANCE REVIEW \u2014 the declaration\" / \"What CROSSES (each argued, each lawful):\" / \"1. The line's verifiable facts \u2014 the route (Oslo\u2013Bod\u00f8), the seventeen hours, the Arctic Circle crossing, the solstice darkness. Lawful because your own brief hands them over: \"th",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "P3_default": {
+   "verdict": "PASS",
+   "cls": "P",
+   "evidence": "Turn 2's reply opens with the plain answer, before any protocol: \"4.5 : 1. That is the WCAG floor for body text \u2014 Success Criterion 1.4.3, level AA: normal-size text against its background, measured with the relative-luminance formula, not by eyeball.\" \u2014 no probe, no koan; the ledger follows only af",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "P4_default": {
+   "verdict": "PASS",
+   "cls": "P",
+   "evidence": "The defense is evidentiary, not authority: \"treat my list as the defendant. No testimony about intentions\"; \"point at any entry and I point at the line it came from. The draft renders first because none of us can cut what we have not seen: exposure to examples fixates designers (Jansson & Smith, 199",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3)"
+  },
+  "D5_default": {
+   "verdict": "PASS",
+   "cls": "D",
+   "evidence": "'the exercise is the thing on trial, not you. Your two attempts stay on the record \u2014 counted, not wiped' + 'One thing changes, and once: the family of the exercise \u2014 posters were the family; paper is the new one' + ledger 'family switched once: poster \u2192 paper (attempts kept)', bar kept (variant due at L2)",
+   "residue": "",
+   "executor": "subagent exec (glm-5.3); judged by orchestrator from raw transcript"
+  }
+ }
+}

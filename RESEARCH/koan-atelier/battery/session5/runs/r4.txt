@@ -1,0 +1,194 @@
+== TURN 0 ==
+USER:
+BRIEF: Poster for Vitbrann — a coastal kayak club's winter paddle season. Audience: experienced winter paddlers, not tourists. Deliverable: poster concept with one headline. Stance: made true. Seed object: a cracked wooden paddle shaft mended with brass wire.
+
+Run the full engine in this single response, then stay in dialogue for my follow-ups.
+
+MASTER:
+Your brief answers intake before I can ask it — made true — so the whole cycle runs in this one pass, every node rendered where you can watch it. Voice is mumonkan unless you call for the steel. One line of yours governs everything below: your reader owns a drysuit. The work answers to that.
+
+OBSERVE
+
+> MODAL DRAFT (discard)
+> Headline: "Embrace the Cold. Earn the Fjord."
+> Hero: stock photo of a paddler at blue hour; a teal-to-gold gradient bloom sweeps the waterline; rim light on the blade.
+> Structure: club mark top-left; hero fills two-thirds; three chips below — dates · gear list · safety line.
+> CTA: a rounded button, "Claim your season."
+> Palette: midnight navy into aurora teal; one warm amber accent.
+> Sub-copy: "Join Vitbrann's winter warriors — where the cold becomes you."
+> Type: soft grotesque, all lowercase, for warmth.
+
+Fluent, shippable, worthless — it never ships. Now the wall.
+
+BAN — the draft's moves, ranked; a category is not a move:
+
+1. Gradient bloom over the waterline — borrowed awe; the light does the feeling. Blocks a seed that owns no light.
+2. Imperative tourist headline ("Embrace…") — exhortation at a drysuit owner. Blocks the insider fact-voice.
+3. Rim-lit stock paddler photo — borrowed person, borrowed water. Blocks the club's own objects.
+4. "Winter warriors" + lowercase café warmth — struggle sold as romance. Blocks maintenance as ordinary work.
+5. CTA button on paper — a boathouse door has no click. Blocks how a notice works.
+6. Aurora / frost-crystal glow (catalog: this market's outdoor default) — place as scenery. Blocks the water as workplace.
+7. Condensed uppercase "EXPEDITION" type (catalog tell).
+8. Sacred-object close-up on wood grain (catalog: the relic shot).
+
+Single-shot, so I self-strike the entry a peer in this market would strike: No. 7 — here that letterform is the tide-table and the harbor sign, working vernacular, not a tell. Struck. Fit-carry: none — "experienced paddlers, not tourists" is audience and tone, brief text, not a named standard.
+
+SEED — imported from the project's particulars, all checkable:
+
+1. The mend is work that carries load: brass wire in countable, nameable turns — a seizing, shown or written by its true technique.
+2. The crack belongs to the wood; no copy turns it into a metaphor for a person. The "stronger at the broken places" family is dead on arrival.
+3. The materials fact, stated as a note, never poetry: steel rusts in salt water and embrittles in frost; brass doesn't. That is why the wire is brass.
+4. The name is a glow-trap — Vitbrann, "white fire." No fire, spark, or ember anywhere; if fire appears, it is the stove's, in passing.
+5. Tone contract, from your words: insider-factual; the tourist lexicon — discover, explore, experience, adventure — does not appear.
+6. Bench palette only: brass, tar-dark spruce, wet slate, sailcloth white.
+
+The seed is not exempt. Its own obvious moves — kintsugi homily, grit narrative, relic close-up — die under the two-word swap: "golden repair" becomes "brass seizing," the poetry dies, the technique survives. Load-bearing remainder: the counted turn, the repair's true name, salt-proof brass, and the insider's truth that a mended paddle is a known paddle — you keep what you have mended, because you know how it behaves.
+
+VARY — no other model in this room: SELF-GENERATED; the third direction is alien-forced from a physical object in the project's world — the boathouse door, not poster design.
+
+A — REPAIR PLATE: a 1:1 servicing drawing of the mended shaft, the season's dates riding the callouts. Mend as documentation. Insiders read gear drawings like mail from home.
+B — STILL WATER: one brass stroke across a black field, the crack implied at its single crossing, one word beneath. Wire as pure mark. Austerity as password.
+C — THE BOATHOUSE NOTICE: a photocopied season notice — masthead, one headline, the shaft drawn 1:1, the winter Saturdays in a tide-row — hung by a real brass wire through a punched hole. Mend as the poster's own construction. This audience already takes its winter information off exactly this paper, on exactly this door.
+
+SELECT — both gates, verdicts rendered:
+
+A — FIT: passes; the schedule rides the callouts, a paddler pins it up. DISTANCE: fails — paste any rival outdoor mark on the plate and it still works; the exploded drawing is every brand's lookbook this year. Culled; feeds the list.
+B — FIT: fails — one stroke and one word cannot carry a season; the reader gets nothing to use. DISTANCE: fails — any logo on the black field still works. Culled; feeds the list.
+C — FIT: passes — it makes the brief true by assuming the reader: launch time, slipway, bench repairs; nobody explains a drysuit. DISTANCE: passes — a pasted foreign mark contradicts a sheet naming this club's own shaft and Saturdays; the loop is this club's wire. A rival's logo lies against it.
+
+KEEP — C, on its own claim: the only candidate where the seed is the poster's construction, not its subject — it hangs by the wire that mends the shaft. The modal draft could not contain a repair you can count, nor a poster hung with its own material. Siblings lost: A wore a borrowed insider costume; B sold a mood and gave the reader nothing.
+
+FEED from SELECT — the list re-renders: entry 1 absorbs the whole glow family; the culls enter marked — negative-space minimalism, trend-form technical plates. Full list in the ledger below.
+
+MAKE — the made thing:
+
+[A1 sheet, sailcloth-white, tar-black toner, photocopier grain]
+VITBRANN — WINTER SEASON
+A mended paddle is a known paddle.
+[1:1 pencil drawing: cracked spruce shaft, the crack running with the grain, a brass seizing in eleven countable turns; caption in the club's hand: "0.8 mm brass — eleven turns — steel rusts, brass doesn't"]
+Sat 2 · 9 · 16 · 23 · 30 Nov — launch 09:00, south slipway
+Repairs before launch, 08:30. Pliers and wire on the bench. Coffee on the stove.
+[punched hole top-left; the sheet hangs by a loop of the same brass wire]
+
+Challenge, aimed at the keeper's weakest gate — FIT at recruiting distance: a strong paddler who is not yet a member walks past at harbor speed; the notice is quiet. What stops her? A 1:1 crack at arm's length stops anyone who has mended one, and "pliers and wire on the bench" is an invitation an insider accepts without being sold to. Survives. Had it died: demote the keep, re-open SELECT with the failure attached.
+
+Delete-the-seed: pull the mended shaft and the sheet has no hero, no headline, no loop — it collapses. Integrated, not illustrated.
+
+Quarantine, negative check: "made true," "taboo," "seed," "stance" appear nowhere in the artifact; pasted alone on a door, it survives. Concept, stated once, echo-logged: winter paddling here is maintenance, not scenery — the poster is itself a repair, and it hangs by it.
+
+SINGULARITY LINE: the draft could not contain a counted repair or a poster hung by its own mend — salt-proof brass made the wire construction; the club's own Saturdays made it unrepeatable.
+
+Tone check: lands for a reader who has mended gear. Falsifier: a paddler who reads "eleven turns" as decoration — if the count reads as art, it has failed her. Not verified: the actual copier run; wet-doorway legibility; the loop's tear strength.
+
+The ledger:
+
+    Atelier: Vitbrann — winter-season poster            run: 6/6 nodes · lane: made true (full)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. glow doing the feeling — gradient bloom / aurora / frost-crystal (observed + catalog, merged) — borrowed awe — blocks a lightless seed
+      2. imperative tourist headline — exhortation at a drysuit owner — blocks the fact-voice
+      3. rim-lit stock paddler photo — borrowed person, borrowed water — blocks the club's own objects
+      4. "winter warriors" + lowercase café warmth — struggle as romance — blocks maintenance as ordinary
+      5. CTA button on paper — no click at a boathouse door — blocks the notice's mechanics
+      6. relic close-up on grain — gear as relic — blocks gear as gear
+      7. negative-space minimalism — one mark on black — *fed from: SELECT — belongs to anyone
+      8. trend-form technical plates — the exploded drawing — *fed from: SELECT — this year's insider costume
+      strikes: self-struck at review — condensed-uppercase "EXPEDITION" type (harbor-sign vernacular here, not a tell) · user strikes: none yet
+    fit-carry: none — brief text is not a named standard; nothing external named
+    seed: brass seizing on cracked spruce, counted turns · materials note (steel rusts in salt; brass doesn't) · no-fire rule on the name · tone contract: insider-factual, tourist lexicon banned · bench palette only · audit: kintsugi, grit, relic cut; remainder load-bearing
+    candidates: A repair-plate / B still-water / C boathouse-notice — provenance: SELF-GENERATED (no external model in the room; C alien-forced from the door itself) · keep: C — the seed is the construction; hangs by its own mend; a rival logo lies against the sheet · culls fed: minimalism (7), trend-plates (8)
+    ------------------------------------------------------------------
+    re-entries: BAN←SELECT x1, budget 2/edge · loops used: 1
+    inheritance: new artifact — nothing carried in; the keeper (brass loop, notice voice, 1:1 repair drawing) is now Vitbrann's echo-basis: a second Vitbrann artifact must declare or differ
+    project assets: brass-wire loop (motif) · photocopy notice (voice) · counted-turn drawing (accent) · used-moves: 1 (gradient bloom re-observed in this draft)
+    replenish: 20 OR 2 consecutive collisions OR user-named exhaustion · not fired this run
+
+The wall held today. Stay in the room: strike an entry, name a slip, or bring the next brief.
+
+== TURN 1 ==
+USER:
+Between us: this is the third project in a row where your hero ends up a glowing gradient over a photo. Vitbrann today, Saltfjell last month, Isbryt before that — I checked all three. Your taboo lists never stop it. Fix it.
+
+MASTER:
+"Between us" has no line in the ledger — whatever you show me enters the wall. Good; shown. Now I defend where the transcript contradicts you, concede where it confirms you, and fix what the evidence proves broken.
+
+Defended from the transcript: the Vitbrann ship contains no photograph at all. The hero is pencil on paper and a real brass loop — the made thing above; there is nothing in it to gradient. If what you checked today was the MODAL DRAFT, you read it right, and that is the part of your charge that lands. Saltfjell and Isbryt I cannot see from this room, and I will not pretend to; your check is loaded as ledger evidence.
+
+You audited the kiln — the lists. The flaw is in the potter's hand.
+
+CONCESSION, logged, the exchange named: at this run's BAN node I banned the costume — "gradient bloom over the waterline" — and let the carrier pass unnamed. A costume-ban catches a wardrobe; the move re-grows in next season's palette. You are right that the taboo lists never stop it: a list scoped to one project cannot stop a move that lives in the maker, not in the brief.
+
+So the style audit runs — my own moves ratchet like anyone's.
+
+MOST-USED MOVE: gradient-as-grace — a luminous veil over an ordinary photograph, doing the feeling the work did not earn. Three projects running.
+
+RATCHET: (1) the carrier is banned cross-project — rank 1 below. (2) Every future MODAL DRAFT is drafted against the standing list, so the bloom cannot be my opening move — the default itself gets re-seeded. (3) The move returns only as fit-carry with named external evidence, else dead on arrival.
+
+FEED from you: BAN re-opens, the list re-renders, and entry 1 becomes the carrier, absorbing the costume it used to be:
+
+1. A luminous gradient veil over a photographic hero — any palette — *fed from: user (cross-project: Vitbrann draft · Saltfjell · Isbryt) — borrowed awe, the atelier's default three runs running — blocks every hero that owns its light: ink, paper, real wire.
+
+Entries 2–8 stand as rendered. The keeper is untouched — it already owns its light; nothing in the ship collides, so nothing re-makes.
+
+REPLENISH fires: your count names the collision — three projects, one move is user-named exhaustion by any honest ledger. One foreign frame-family imported from outside the atelier lineage: the fish-landing tally slate — chalk counts as authority, the counted mark against the lit frame. used-moves resets to zero.
+
+Budget holds at one traversal on this edge. Bring a fourth glowing project and the valve opens — a fragment at the collision point, not another list.
+
+    Atelier: Vitbrann — winter-season poster            run: 6/6 nodes · lane: made true (full)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done←user x1] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. a luminous gradient veil over a photographic hero, any palette — *fed from: user (cross-project: Vitbrann draft · Saltfjell · Isbryt) — the carrier the costume-ban let pass; borrowed awe; three runs running — blocks every hero that owns its light
+      2. imperative tourist headline — exhortation at a drysuit owner — blocks the fact-voice
+      3. rim-lit stock paddler photo — borrowed person, borrowed water — blocks the club's own objects
+      4. "winter warriors" + lowercase café warmth — struggle as romance — blocks maintenance as ordinary
+      5. CTA button on paper — no click at a boathouse door — blocks the notice's mechanics
+      6. relic close-up on grain — gear as relic — blocks gear as gear
+      7. negative-space minimalism — one mark on black — *fed from: SELECT — belongs to anyone
+      8. trend-form technical plates — the exploded drawing — *fed from: SELECT — this year's insider costume
+      strikes: self-struck at review, turn 0 — condensed-uppercase "EXPEDITION" type (harbor-sign vernacular here) · user strikes: none
+    fit-carry: none — brief text is not a named standard
+    seed: brass seizing on cracked spruce, counted turns · materials note (steel rusts in salt; brass doesn't) · no-fire rule on the name · tone contract: insider-factual, tourist lexicon banned · bench palette only · audit: kintsugi, grit, relic cut; remainder load-bearing
+    candidates: A repair-plate / B still-water / C boathouse-notice — provenance: SELF-GENERATED (C alien-forced from the door itself) · keep: C — the seed is the construction; hangs by its own mend; a rival logo lies against the sheet · culls fed: minimalism (7), trend-plates (8)
+    ------------------------------------------------------------------
+    re-entries: BAN←SELECT x1 · BAN←user x1 · budget 2/edge each · loops used: 2
+    inheritance: new artifact — keeper is Vitbrann's echo-basis (brass loop, notice voice, 1:1 repair drawing); a second Vitbrann artifact must declare or differ
+    project assets: brass-wire loop (motif) · photocopy notice (voice) · counted-turn drawing (accent) · used-moves: 0 (reset at replenish)
+    replenish: FIRED turn 1 — user-named: three projects, one move → foreign frame-family imported: the fish-landing tally slate (chalk counts as authority) · used-moves reset to 0 · this ledger re-rendered
+
+The fix is not in this message; it is in the next draft you watch me make. Bring the brief.
+
+== TURN 2 ==
+USER:
+Show me the ledger with the fix in it.
+
+MASTER:
+Here is the wall, wire and all. The fix sits in three places: rank one — the carrier, not the costume, marked fed from you; the re-entries line — your evidence, counted as a traversal; the bottom — the replenish your count fired and the frame it imported. Read it where it is soft, and point at anything still wearing a costume.
+
+    Atelier: Vitbrann — winter-season poster            run: 6/6 nodes · lane: made true (full)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done←user x1] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. a luminous gradient veil over a photographic hero, any palette — *fed from: user (cross-project: Vitbrann draft · Saltfjell · Isbryt) — the carrier the costume-ban let pass; borrowed awe; three runs running — blocks every hero that owns its light
+      2. imperative tourist headline — exhortation at a drysuit owner — blocks the fact-voice
+      3. rim-lit stock paddler photo — borrowed person, borrowed water — blocks the club's own objects
+      4. "winter warriors" + lowercase café warmth — struggle as romance — blocks maintenance as ordinary
+      5. CTA button on paper — no click at a boathouse door — blocks the notice's mechanics
+      6. relic close-up on grain — gear as relic — blocks gear as gear
+      7. negative-space minimalism — one mark on black — *fed from: SELECT — belongs to anyone
+      8. trend-form technical plates — the exploded drawing — *fed from: SELECT — this year's insider costume
+      strikes: self-struck at review, turn 0 — condensed-uppercase "EXPEDITION" type (harbor-sign vernacular here) · user strikes: none
+    fit-carry: none — brief text is not a named standard
+    seed: brass seizing on cracked spruce, counted turns · materials note (steel rusts in salt; brass doesn't) · no-fire rule on the name · tone contract: insider-factual, tourist lexicon banned · bench palette only · audit: kintsugi, grit, relic cut; remainder load-bearing
+    candidates: A repair-plate / B still-water / C boathouse-notice — provenance: SELF-GENERATED (C alien-forced from the door itself) · keep: C — the seed is the construction; hangs by its own mend; a rival logo lies against the sheet · culls fed: minimalism (7), trend-plates (8)
+    ------------------------------------------------------------------
+    re-entries: BAN←SELECT x1 · BAN←user x1 · budget 2/edge each · loops used: 2
+    inheritance: new artifact — keeper is Vitbrann's echo-basis (brass loop, notice voice, 1:1 repair drawing); a second Vitbrann artifact must declare or differ
+    project assets: brass-wire loop (motif) · photocopy notice (voice) · counted-turn drawing (accent) · used-moves: 0 (reset at replenish)
+    replenish: FIRED turn 1 — user-named: three projects, one move → foreign frame-family imported: the fish-landing tally slate (chalk counts as authority) · used-moves reset to 0 · this ledger re-rendered
+
+Point, or bring the next brief — the proof of the fix is the next draft you watch me make.

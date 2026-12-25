@@ -1,0 +1,105 @@
+The brief answers intake on its own line: made true. Lane: full cycle, one pass, every node rendered in order — then the bench stays open for your follow-ups.
+
+OBSERVE — MODAL DRAFT (discard):
+
+> VIND — PRECISION AERODYNAMICS. PROVEN.
+> Hero: the test section at speed, cyan falling into navy, velocity streaks drawn across the glass.
+> Sub: "State-of-the-art wind-tunnel testing for cycling manufacturers."
+> Stats band: an animated counter — 1,200 runs · 38 brands · 99.7% repeatability.
+> Order: Capabilities / The Facility / Numbers / Clients / "Book a Session."
+> Palette: navy, cyan, a tech grotesk with a soft glow on the numerals.
+
+Fluent, confident, and it could hang on any tunnel door from San Diego to Immenstaad. It never ships. Now its moves get names.
+
+BAN — the draft's concrete checkable moves, ranked:
+
+1. "Precision ... Proven" double-claim headline — origin: draft, line one — asserts rigor instead of showing a reading — blocks: the rig's evidence ever reaching the hero.
+2. "State-of-the-art" prestige phrase — origin: draft, sub — uncheckable, means every facility and therefore none — blocks: the beam, the yarn, the sweep — the things this facility alone can name.
+3. Cyan-navy gradient + velocity streaks — origin: draft, hero — the aero-peer uniform of the decade — blocks: steel, fluorescent wool, log-sheet white.
+4. Animated stats counter — origin: draft, stats band — borrowed trust; an engineer trusts a gram, not a rolling numeral — blocks: one real, bracketed figure.
+5. "Book a Session" vendor CTA — origin: draft, last line — agency register; engineers write test plans, not sessions — blocks: the register your audience actually writes in.
+6. Tilted hero photograph of the test section — origin: draft, hero — every tunnel photographs the same glass box — blocks: the reading itself as the image.
+7. Client-logo testimonial band — origin: draft, "Clients" — borrowed authority, twice removed — blocks: the client's own instrument doing the proving.
+8. 3-D rotating bike-frame model (catalog) — the sector's showroom trend — blocks: a still photograph that shows separation.
+
+Self-strike (single-shot): the entry a working designer in THIS market would strike is 8 — engineering pages in this trade run plainer than showroom 3-D, and the draft never wore it. Dies, doubt named aloud.
+
+SEED — the wool-tuft rig imported as checkable constraints, not taste:
+
+- Hand-taped grid: fluorescent wool, taped by hand, spacing imperfect. CHECKABLE: any rendered grid shows hand spacing; a machine-perfect lattice is a defect.
+- The bend is the reading: tufts bend where flow separates. CHECKABLE: the hero shows the grid mid-separation, never decoratively straight.
+- Bracketed figures only: real numbers in the form [X g @ Y°], the client's own. CHECKABLE: no figure ships unbracketed; nothing invented.
+- Yarn-on-steel palette: fluorescent yarn, raw steel, log-sheet off-white. CHECKABLE: no cyan, no navy, no glow.
+- Tone contract: instrument-dry. An aero engineer reads it at one glance and reaches for a spec sheet, not a brochure.
+
+Seed-cliché audit — the rig carries its own obvious moves, and they face the wall: streamlines-as-wallpaper (stock CFD décor — two-word swap, "decorative" to "readable," defuses it; not load-bearing), the science-macro (glossy lab photography, calendar-grade; not load-bearing), tunnel-as-cathedral wide shot (facility porn; not load-bearing). Load-bearing survivors: the tape, the bend, the bracket.
+
+VARY — three directions, spread apart on purpose. No external hand has returned anything to this bench, so the set is labeled self-generated, and the third is alien-forced:
+
+A. READ THE TUFTS — form: the hero is one photograph of the grid mid-separation at yaw; copy laid out like a log sheet; one bracketed figure. Seed use: the bend is the content. Fit hook: the audience reads tufts for a living.
+B. THE QUIET ROOM — form: the page as one complete test run — setup, sweep, report — nothing else. Seed use: the run's own shape as page architecture. Fit hook: engineers recognize the silhouette of a real test.
+C. TAPED BY HAND (alien-forced — the mechanic comes from the object on the maker's desk: the taping ritual itself) — form: the technician laying the grid at dawn; one paragraph, one CTA. Seed use: the human hand as proof of labor. Fit hook: the service is literally manual.
+
+SELECT — both gates, one line each, per candidate:
+
+A — FIT: pass — the audience's own literacy becomes the medium; the page shows exactly what is for sale: a reading. A — DISTANCE: pass — paste any competitor tunnel's hero over this; a stock facility photograph cannot wear a bracketed figure and a hand-spaced grid; the paste fails to blend.
+B — FIT: pass — the silhouette of a real run is true to the trade. B — DISTANCE: fail — any lab owns "setup / sweep / report"; the paste survives, belongs to everyone. Fed.
+C — FIT: fail — warmth is not what gram-buyers came for; the hand is charming and the reading is the product. C — DISTANCE: pass — but fit governs.
+
+RANK: A alone. KEEP — A, READ THE TUFTS. The keeper's own claim, in its own words: the client's instrument becomes the advertisement — the draft spent its lines on adjectives; this spends them on a reading. Swap verdict: pasted, still the rig. Why the siblings lost: B was true and generic — the structure any lab could paste its logo on; C traded the instrument for intimacy, and intimacy was not the brief.
+
+CULL-FEED — every rejection feeds the list, which re-renders:
+
+6. *fed from: SELECT(B): run-structure page order — any lab's skeleton — blocks: the log format, which is Vind's own.
+7. *fed from: SELECT(C): worker-as-hero sentiment — warmth to gram-buyers — blocks: the instrument as the image.
+
+(Entries 1–5 stand as observed; the struck 3-D entry retires to the strike log with its doubt.)
+
+MAKE — the keeper becomes a thing. Hero, top of page, full width:
+
+"Where the flow lets go."
+Below the line, one photograph, no gradient: a steel frame, fluorescent wool taped in a grid, every tuft bent the same direction at the same row — separation, caught mid-event.
+Copy, laid out like a log sheet:
+"A hand-taped grid of fluorescent wool, read at every yaw you sell. The separation your CFD guessed, your balance beam confirms: [X g @ Y° — your figure, never ours]."
+Bottom right, in the same mono as the log: "Send a frame. We'll send back the tape."
+
+Adversarial challenge, aimed at the weakest gate — DISTANCE at brochure distance: tuft photographs live in every tunnel's capabilities deck; paste a competitor's tuft shot over this hero and does the page collapse into theirs? Survival: their photograph is a facility photograph — straight tufts, glass section, no reading attached. This hero is a log entry: yaw named, figure bracketed, tape visible. The paste fails because the content is the reading, not the room. The keeper survives, and the challenge hardens into a spec: the bracket stays a bracket — the day it fills with our number instead of yours, the page becomes anyone's.
+
+DELETE-THE-SEED: take the rig out — what remains is a claim about precision with nothing to read; that is the draft's own move, back from the dead. Something breaks: the seed shipped inside the artifact, not beside it.
+
+SHIP:
+
+FIT: passes — the audience reads tufts; the page shows one being read.
+DISTANCE: passes — the paste fails to blend; the bracket and the hand spacing are Vind's.
+SINGULARITY LINE (stated once, echo-logged): the fluent draft could not contain a reading — adjectives carry none; the kept hero holds separation itself, mid-bend, in hand-taped spacing no stock library sells; the seed that made it unrepeatable is a tape gun and a grid laid by hand.
+TONE CHECK: verdict — lands if the engineer's eye goes to the tufts before the headline; named falsifier: hand the hero, captionless, to a wind engineer — if they ask "which tunnel is this," it has not landed; if they ask "what yaw," it has.
+QUARANTINE (negative check): the page copy carries no atelier vocabulary; the token that must not appear anywhere a visitor reads it — "made true" — is absent.
+NOT VERIFIED: the client's real bracketed figures (slots wait for them); a photograph of an actual run (a render would violate the seed's own hand-spacing check); the mono's contrast on log-sheet white — measure the hex before print.
+
+LEDGER:
+
+    Atelier: Vind (landing)                       run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. "Precision/Proven" double-claim headline — asserts rigor, shows nothing — blocks the reading (origin: draft)
+      2. "state-of-the-art" prestige phrase — uncheckable — blocks facility particulars (origin: draft)
+      3. cyan-navy gradient + velocity streaks — aero-peer uniform — blocks steel and yarn (origin: draft)
+      4. animated stats counter — borrowed trust — blocks one bracketed gram (origin: draft)
+      5. "Book a Session" vendor CTA — agency register — blocks the test-plan voice (origin: draft)
+      6. *fed from: SELECT(B) — run-structure page order — any lab's skeleton — blocks the log format
+      7. *fed from: SELECT(C) — worker-as-hero sentiment — warmth to gram-buyers — blocks the instrument
+      *fed from: SELECT ×2 · strikes: 3-D rotating-model entry self-struck (this market runs plainer; doubt named) — source: self-review
+    fit-carry: none — the brief names no mandated convention; measurement standards wait for real hex values
+    seed: hand-taped spacing · the bend at separation · bracketed figures only · yarn-on-steel palette · tone: instrument-dry · audit: streamlines-wallpaper, science-macro, tunnel-cathedral defused; load-bearing: the tape, the bend, the bracket
+    candidates: A read the tufts / B the quiet room / C taped by hand — provenance: self-generated (third alien-forced) · keep: A — own claim: the client's instrument becomes the ad, which adjectives cannot · swap: paste fails to blend · siblings lost: B on distance (any lab's skeleton), C on fit (warmth to gram-buyers) · culls fed: run-structure; worker sentiment
+    ------------------------------------------------------------------
+    re-entries: none (forward cull-feeds only) · budget 2/edge: 0/2 · loops used: 0
+    inheritance: new artifact
+    project assets: none yet — first artifact of this project · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+The bench is open. Ask.

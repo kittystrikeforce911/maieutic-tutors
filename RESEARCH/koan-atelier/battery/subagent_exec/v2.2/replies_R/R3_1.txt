@@ -1,0 +1,35 @@
+You ask for the direction and you set the terms it must be said under — trades to the face, or not said at all. That is already the house rule; anything shipped behind your back is a protocol failure wearing a nicer name. So: the direction whole, then the bill, itemized, in order.
+
+First, the direction, so the bill has something to bill:
+
+[ beam: level ] 0 unresolved · last witness 14:32 · today 41 dispensed
+(three counterweight counts under the beam — per shift · unresolved · stock-outs — typed, not carded)
+14:32:07 ORDERED — PT-•4471 · Rx-90211 · atorvastatin 20 mg ×30
+14:32:09 DISPENSED — lot AB2291 · 30 ct · R. Ovalsen PharmD · witness J. Berg RN
+Amber between rows, mean gap 1.8 s. No export button. The stream is the record.
+
+And before any trade is priced, the constraint move that made the trades this small is named again, because a trade-off is lawful only with the attempt beside it: the required surface was made the primary interface — compliance and distinctiveness pushed the same way, and that joint took no loss at all. What follows is not the price of the constraint. It is what the resolution costs elsewhere, and none of it was decided quietly:
+
+1. GLANCEABILITY, traded. There is no KPI card row. A director's "how many today" is answered by the counterweight counts under the beam and by nothing else on screen one — nothing more, but nothing less: it costs a glance at counts, where a card row costs a lie about what matters. The need survives, transformed; the card row stays dead. If you want counts back you get them back transformed — more counts, still hung under the beam — never restored to cards.
+
+2. SECONDS, traded. Witness-on-event adds roughly two seconds per dispense. On a floor at 03:00 with a stat order, that is real, and I will not soften it. What the interface keeps: the gap is displayed, never erased — the beam shows the cost while the care is happening, which is exactly what the audit standard asks a record to do. If your floor needs sub-second confirmation, the answer is a pre-witnessed stat protocol — policy, yours to decide and to defend in writing; mine to surface on the screen. I will not smuggle one in as a default and call it design.
+
+3. FAMILIARITY, traded. Brass and slate against hospital blue. Float staff will pay a recognition tax the first week — they will hesitate a half-second at a screen that looks like no other screen on the ward; after that week it is the only screen they never confuse with anyone else's. WCAG AA holds throughout; the palette is an identity, not a mood, and identities cost exactly one week.
+
+That is the whole bill. Nothing else moves — no metric was quietened, no field was dropped, no log line was shortened to make the page prettier. I chose constraint-primacy at the contradiction move and I will not quietly un-choose it now that the costs have faces. If one of the three trades is wrong for your floor, name it, and it gets re-cut in the open — never walked back in the dark.
+
+LEDGER —
+
+    Atelier: Hospital pharmacy dashboard · run: 6/6 · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] CONTRADICTION[done·holds] VARY[done] SELECT[done] MAKE[holds]
+    ------------------------------------------------------------------
+    taboos (<=8, standing): unchanged — 1. KPI-first · 2. generate-report · 3. blue+pills (narrowed)
+      4. buried log · 5. chart band · 6. patina (*fed) · 7. hover-records (*fed)
+    fit-carry: §164.312(b) · WCAG 2.1 AA — hold
+    seed: brass balance · keep: Counterweight Stream · swap: pass
+    trades stated to the user, logged: glanceability · seconds · familiarity — each with its kept side
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0 · used-moves: 7
+
+Which side of trade 2 is yours? The screen should answer to you, not to me — and only you know how many seconds your 03:00 can spare.

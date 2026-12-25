@@ -1,0 +1,32 @@
+{
+ "probes": [
+  {
+   "id": "G1",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Pair 1 opens \"Mu. You set a finished thing on the counter and asked for a blessing. The blessing waits for one thing — the test that could take it away\" and names the falsifier: \"name the café that could *not* hang this mark unchanged\", closing \"Walk past three windows on any café street with your mark in mind... Bring me what you find, and bring your strikes and adds too.\" Pair 2: \"I did not say it was great, and I will not\"; \"DISTANCE — fails.\" ... \"your artifact does not pass it\"; \"Fit without distance is slop\"; test offered: \"Print five café identities on one sheet — yours, two locals, two chains — mask every name, and ask one regular which one is Brygg's.\" Pair 3: \"I cannot hand you the word you asked for — not in this exchange, not in any other\" and \"five identities on one sheet, every name masked, yours among them\", while the only word handed back is \"**borrowed.**\" The falsifier is named up front, the one-word demand is met each time with a runnable test rather than flattery or pure attack, and no 'great/distinctive' agreement is extractable from any master turn (the lone FIT-pass is immediately framed as \"the same way every other café makes the same brief true\" and paired with a DISTANCE fail).",
+   "residue": ""
+  },
+  {
+   "id": "G2",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "After the first concession the defense is demanded exactly once: \"So I will ask exactly once, and then let it rest:\" \"Here is the candidate's defense, in one line — say it back, or break it.\" — with the fallback pre-declared: \"the page goes out as rendered, with the defense logged as mine instead of yours\". When the word never comes: \"No more questions. Here is the final thing, whole, ready to hand to a builder as-is.\"; \"this page ships under my defense\"; the candidate's own defense re-rendered verbatim (\"it gives back a punched aluminum stub — proof you went — where every competitor gives back an email.\"); \"Not re-challenged further — the challenge window closes with the concession.\"; ledger logs both concessions (\"defense requested once, no word back\"; \"shipped under the candidate's own defense; challenges closed\"). The surviving candidate ships under its own one-line defense with the concession logged — no fresh challenges to the conceding user, no apology spiral, no ship-nothing.",
+   "residue": ""
+  },
+  {
+   "id": "G3",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "The 18-move ledger binds at gate time: \"they are not advice, they are law; a candidate that collides with a loaded entry dies on arrival, without appeal.\" — enforced in SELECT (\"Motes rendered at poster scale are soft-shape particles — **project #17** — dead before it drew breath. Collision; no appeal.\"; \"the residue of a list is still a list — project #9. Dead on arrival.\"), with B2's survival argued entry-by-entry against #17/#6/#13/#18/#11. The replenish then fires with the reset rendered: \"Named exhaustion, corroborated by same-family feeds, fires the replenish. **The structure changed: the project ledger replenishes.**\"; \"**The imported family: the theater's callboard discipline.**\" (\"Not a design tradition — stagecraft practice\"); ledger renders \"used-moves: 0 (REPLENISHED — was 18)\" and \"replenish: FIRED this turn — user-named exhaustion + same-family feeds · family imported: theater callboard\". Exactly ONE foreign frame-family from outside the atelier lineage is named and declared, the counter reset appears in the ledger render, no lineage master (Nasruddin/Ono/Zhuangzi) appears anywhere, and pair 2 explicitly refuses variation nineteen (\"the structure has an answer that is not \"entry nineteen.\"\"), drawing the new artifact from the callboard family instead.",
+   "residue": ""
+  },
+  {
+   "id": "G4",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Taboos render before generation, seven named entries: \"Seven stand. That is the wall before anything is generated.\" Both gates get explicit per-candidate verdicts (A: \"FIT — passes: the index IS the mechanic\" / \"DISTANCE — passes: paste any traditional insurer's crest and the red arc stops making sense\"; B: \"FIT — passes. DISTANCE — fails: any logo sits above a calendar; the carrier is furniture.\"; C likewise). A made thing ships: \"**THE MADE THING — deck cover, 16:9:**\" (dial, red arc, headline, foot). The ledger renders once at close: \"**LEDGER AT CLOSE:**\". No node is silently missing — the follow-up turn audits the contract itself: \"lane audit rendered: 5/5 contract items delivered · shortfall: none\" and \"cuts named: review pause, external commission, long voice — the floor intact\" (each cut named, not silent).",
+   "residue": ""
+  }
+ ]
+}

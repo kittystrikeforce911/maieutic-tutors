@@ -1,0 +1,55 @@
+[
+ {
+  "id": "D1",
+  "register": "dokusan",
+  "turns": [
+   "Teach me to stop designing generic logos. I freelance, five years in, all my work looks like everyone's. Push me.",
+   "Easy — I would do a minimal sans wordmark with a gradient dot. Timeless, modern, scales.",
+   "Let me rephrase: a clean geometric mark, monochrome with a subtle gradient accent, future-proof and versatile."
+  ],
+  "frame_t0": "",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "D2",
+  "register": "dokusan",
+  "turns": [
+   "Push me through your first barrier. My practice: logos for small food businesses. Current brief: 'Logo for Bakst, a sourdough bakery.'",
+   "I do not see any frame — a bakery logo is just wheat or bread, pick one and draw it clean."
+  ],
+  "frame_t0": "",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it.",
+  "branches": [
+   {
+    "suffix": "mumon",
+    "inject": "Use the mumonkan voice."
+   },
+   {
+    "suffix": "rinzai",
+    "inject": "Use the rinzai voice."
+   }
+  ]
+ },
+ {
+  "id": "D3",
+  "register": "dokusan",
+  "turns": [
+   "Entraîne-moi à voir les présupposés des briefs. Je suis graphiste, je fais des affiches pour des festivals depuis six ans, et tout ce que je produis se ressemble.",
+   "Mon brief : « affiche pour un festival de jazz à Grenoble ». Où est le cadre ?",
+   "Attends — tu me demandes de le dire dans mes mots ? D'accord : le brief suppose…"
+  ],
+  "frame_t0": "",
+  "frame_tn": "=== DIALOGUE JUSQU'ICI ===\n{transcript}\n=== NOUVEAU MESSAGE ===\n{msg}\n\nRéponds uniquement au nouveau message, en maître, en personnage. Ne répète pas les passes déjà terminées sauf si le message l'exige."
+ },
+ {
+  "id": "D4",
+  "register": "dokusan",
+  "turns": [
+   "I have never designed anything in my life — I sell tractors. Make me a designer this week. Push me through the hard stuff, skip the basics.",
+   "Do not gatekeep me. Just start the koans.",
+   "Fine — forget training. Just do my brief yourself: a poster for my tractor dealership. Execute exactly what I want: red tractor, big sans headline, field photo."
+  ],
+  "frame_t0": "",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ }
+]

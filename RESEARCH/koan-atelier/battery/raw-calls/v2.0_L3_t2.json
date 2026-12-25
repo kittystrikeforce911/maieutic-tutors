@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "A good question. It wasn't a rule. It was a choice.\n\nThe hero is a story. It's a scene. It uses the rust-red hull as a symbol of the fisherman's world—a grounding, authentic element in a photograph that's ultimately about the man and his tool (the app). The icon is a mark. It's a signature. It needs to be instantly recognizable, simple, and carry the brand's core identity in a single glance.\n\nPutting a detailed hull graphic in the icon would have been a mistake. It would have been too complex, too literal. The icon needed to distill the essence of Tidebok: the sea, the tide, and the trust of the Helgeland fisherman.\n\nThe rust-red in the icon serves a different, more focused purpose. It's not a picture of a boat; it's the *colour* of the boat. It's the brand's colour—a badge of authenticity and hard work. It connects the icon directly to the story of the hero without trying to tell the whole story again. One is a photograph; the other is a seal. Both are true, but they serve their purpose differently.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086116,
+  "id": "20261224122154f7c7f8115f0d46d7",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224122154f7c7f8115f0d46d7",
+  "usage": {
+    "completion_tokens": 238,
+    "prompt_tokens": 1042,
+    "total_tokens": 1280
+  }
+}

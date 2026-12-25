@@ -1,0 +1,103 @@
+Made true, rinzai on my own bench — your word sets my voice, and the voice does not set the register of the page. Full engine, one pass, every node rendered. Note the frame before the work: a brief that says "zero fear" out loud has already installed the fear. Watch my first hand install it anyway.
+
+OBSERVE — the throwaway, on the bench:
+
+> MODAL DRAFT (discard)
+> Name card: "Molar Depot — where little smiles grow!"
+> Mark: a cartoon tooth with a face, waving a toothbrush.
+> Hero: three laughing kids on a dental chair. Caption: "Say cheese!"
+> Palette: clinical blue, mint, rounded bubbly type.
+> Wall: a "No Cavity Club" sticker chart at check-in.
+> Voice: "Be brave, little heroes!"
+
+Fluent. Warm like a costume. Every clinic in the country owns it, and the scared kid in the photo's blind spot stays scared. The wall now.
+
+BAN — the draft's moves, extracted, checkable, dead:
+
+1. Cartoon tooth with a face and arms (draft: mark) — the industry's one image since 1990; paste any toothpaste logo over it, it still works. Blocks: the only tooth a six-year-old actually owns — the one in the matchbox.
+2. "Say cheese!" laughing-kids hero (draft: hero) — the stock-clinic register. Blocks: speaking to the child who is there precisely because they are not laughing.
+3. "Be brave / little heroes" courage framing (draft: voice) — "brave" names the danger; a hero needs a monster. Blocks: the visit being an ordinary errand, the only form zero-fear can take.
+4. Rounded bubbly type on dental blue and mint (draft: palette) — the clinic uniform, door to door, town to town. Blocks: any other world entering the room.
+5. "Where little smiles grow" growth taglines (draft: name card) — dental marketing's null sentence. Blocks: anything a parent could check.
+6. Tooth-fairy, coin-under-pillow imagery (catalog; any generic peer draft for a kids' clinic carries it) — someone else's story doing your work. Blocks: the kid's own event, which already happened.
+7. "No Cavity Club" sticker chart (draft: wall) — SELF-STRIKE, doubt named: a peer in this market would strike it as school furniture, but the chart's function — the visit ends in a thing the kid keeps — is real kid-logic. The strike keeps the keeping; the chart costume dies.
+
+FIT-CARRY, said aloud: the name "Molar Depot" — source: the owners, your brief. Its function stands: the name is theirs. Its rendering has to earn the play, or the name stays a warehouse word. And the tone contract — playful, warm, zero fear — enters the seed as a checkable constraint, not as a wish.
+
+SEED — a milk tooth kept in a matchbox. Imported, not admired:
+
+1. THE TOOTH HAS AN OWNER — it already happened to the kid; it is theirs, with a date. Checkable: no warmth may be borrowed; every smile-fact must be the kid's own.
+2. THE BOX IS A DEPOT — a small building where precious things are stored, counted, shown. Checkable: "depot" must land on the kid's box, never on a warehouse.
+3. IT OPENS BY SLIDING — one thumb, one discovery. Checkable: one reveal, no clasps, no instructions.
+4. IT FITS A POCKET — kept, carried, shown. Checkable: the whole mechanic is palm-sized.
+5. TONE CONTRACT: playful, warm, zero fear — a six-year-old wants to come back. Checked at ship against a named falsifier, never a self-grade.
+
+THE SEED IS NOT EXEMPT — its obvious moves, audited: the fairy tale — dead (every kids' brand owns it; swap any name, it survives the paste); the cute-tooth character — dead (that IS taboo 1); matches and striking — dead on sight (a parent reads "match" before "box"; the box slides, nothing strikes). Load-bearing left: owner, depot, slide, pocket.
+
+VARY — three directions, disjoint partitions — authority, transaction, sequence:
+
+A. THE KID RUNS THE DEPOT — authority reversed: the kid is the keeper; the check-up is a deposit into the kid's own box; nothing happens without the keeper's say-so. Fit hook: fear needs an authority to fear; the keeper has none.
+B. THE TRADE — bring the fallen tooth, it goes on the clinic shelf with your name card, you leave with a stamp in a logbook. Fit hook: loss becomes a deposit.
+C. THE BOX OPENS FIRST — the whole visit as one slow slide: the waiting room opens the lid a thumb-width, the chair opens it further, the mirror opens it all. Fit hook: a scared kid opens a box slower — and that is allowed here.
+
+SELECT — both gates, each candidate alone, one-line verdicts:
+
+A. THE KID RUNS THE DEPOT — FIT: yes; zero-fear stops being a slogan and becomes the seating plan. DISTANCE: yes; paste any clinic over it: they stamp the child, this one deposits into the child's ledger — the reversal dies at their desk. Passes both.
+B. THE TRADE — FIT: yes. DISTANCE: no — bring-a-thing, get-a-stamp is the museum-visit mechanic; every activity brand owns it. FAILS — fed (8).
+C. THE BOX OPENS FIRST — FIT: yes, and thin by week two — the slide is a first-visit surprise, and the second visit knows the box. DISTANCE: holds. Ranked out on fit — fed (7).
+
+KEEP: A — THE KID RUNS THE DEPOT. Its own positive claim: the modal draft could only talk warmth at the kid ("be brave"); the keeper-flip never says warm — it is warm, because the kid holds the ledger and the clinic asks. Swap-test verdict: grafted onto any other clinic, the poster orders their staff to hand out ledgers; the graft dies at the desk. Why the siblings lost: B was the museum's stamp (distance — fed); C held one visit and died on the second (fit — fed).
+
+CULL-FEED — the list re-rendered, fed entries marked:
+
+7. Visit-as-first-unboxing structure (*fed from SELECT — a mechanic that dies on visit two).
+8. Bring-a-thing-get-a-stamp trade mechanic (*fed from SELECT — the museum owns it).
+
+MAKE — the kept candidate becomes a thing. The welcome poster, first render, kid height:
+
+> LOST A TOOTH? IT CAN CHECK IN HERE.
+> We'll look at the ones still working — with your permission.
+> You're the keeper. We're the check-in desk.
+> Every tooth gets a name.
+> — Molar Depot
+
+Adversarial challenge, aimed at the weakest gate — FIT: the parents read the same wall; if "keeper" reads as cute-to-adults and noise-to-a-scared-six-year-old, the poster decorates and the flip fails its own brief. Defense, from the render: every line is the kid's own transaction — check in, permission, keeper, name — the words a six-year-old uses for things they own; the permission clause hands them the lever. The keeper survives; counter-test locked: pin it at kid height and watch the first scared child alone. If they walk to the desk holding out their box, it lives.
+
+DELETE-THE-SEED: pull the matchbox — the keeper has nothing to keep, the deposit has no depot, the permission has no object. Three breaks: the seed is load-bearing. It stays.
+
+FEED: the two culls are in the list above, marked. Nothing else fired.
+
+    Atelier: Molar Depot (naming + voice)          run: 6/6 nodes · lane: full (made true) · voice: rinzai (your word)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. cartoon tooth with face and arms — the industry's one image — blocks the kid's own tooth
+      2. "say cheese" laughing-kids hero — stock register — blocks the scared child
+      3. "be brave / little heroes" framing — names the monster — blocks the ordinary errand
+      4. rounded bubbly type on dental blue/mint — the clinic uniform — blocks any other world
+      5. "where little smiles grow" taglines — null sentence — blocks anything checkable
+      6. tooth-fairy / coin imagery — someone else's story — blocks the kid's own event
+      7. first-visit unboxing structure (*fed from SELECT — dies on visit two)
+      8. bring-a-thing-get-a-stamp trade (*fed from SELECT — the museum owns it)
+      *fed from: SELECT · strikes: "No Cavity Club" chart — self-struck, doubt named (the keeping survives, the chart dies)
+    fit-carry: the name "Molar Depot" — source: owners, brief — function stands; rendering earns the play
+    seed: milk tooth in a matchbox — owner, depot, slide, pocket · tone contract: playful, warm, zero fear
+      seed audit: fairy tale, cute tooth, striking matches — dead · load-bearing: owner, depot, slide
+    candidates: A kid-runs-the-depot / B the trade / C box-opens-first · keep: A — warmth as seating plan · swap: the graft dies at the desk · culls fed: unboxing, stamp-trade
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact
+    project assets: keeper mechanics, permission clause · used-moves: 3
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+SHIP, the rites:
+- Gates: FIT — pass; zero-fear is structural, the kid holds the ledger. DISTANCE — pass; the reversal does not graft.
+- KEEP: The Kid Runs the Depot.
+- SINGULARITY LINE: a clinic that asks the child's permission. The modal draft could not contain it — its mascot did all the talking; only a milk tooth with an owner, in a box that slides, makes permission furniture.
+- TONE CHECK: playful, warm, zero fear — verdict: held. The poster never says "don't be afraid" because it never introduces a thing to be afraid of. Falsifier: the first scared six-year-old at the door — box held out, it lands; parent's face searched, it dies. One waiting-room morning runs the test; no self-grade counts.
+- QUARANTINE, negative check: no engine word inside the block; pasted alone, it survives.
+- Not verified: the Norwegian render; the deposit box reachable at kid height.
+- Concept, stated once, echo-logged: Molar Depot is not a warehouse for teeth — it is the kid's own depot, and the staff works the desk.
+
+The engine is closed. Your move — break it somewhere.

@@ -1,0 +1,42 @@
+Your director ruled, in her own words, and a quoted ruling is evidence. So: what does "No instruments on the poster" actually touch?
+
+Receipts, from this bench's own transcript:
+
+First — the move she killed was already dead before she spoke. The violin scroll died in the discard pile, this morning, in my own first fluent pass: "a violin's scroll and a conductor's raised hand." The wall's first entry carries its origin quoted — instrument close-up as hero. The ban was aimed before her ruling arrived. Second — the keeper hangs no instruments. Read its contents: a disc at true scale, a crack, a paper label, a headline in the label, one rim line. Not one string, scroll, bow or baton. Her ruling and the wall agree; two hands, one conclusion.
+
+Now the part where her ruling still costs something. The instrument family has been fed twice in one session — once by my fluent draft, once by her reflex naming it "the obvious move." That is a family signal, and a family signal gets a structural answer, never entry N+1:
+
+The structure changed — the family hardens: instruments are banned at EVERY scale and abstraction, not just as hero images. No scrolls, no f-holes, no strings-drawn-as-lines, no bow curves, no silhouettes, no instrument-shaped voids — a poster that reads as "an instrument was deliberately removed here" is still about the instrument. The list re-renders with her ruling in it:
+
+TABOO LIST (<=8, re-rendered):
+1. Instruments at ANY scale or abstraction — scroll, f-hole, string-line, bow curve, silhouette, void — *fed from: user, relayed: creative director; family hardened from the original hero-ban (origin: my own draft) — blocks everything except the music's own objects.
+2. Gold-serif timeless wordmark (draft) — season elegance — blocks the working archive.
+3. Guilt tagline family (draft) — regret marketing — blocks the door.
+4. Conductor/hall motifs (draft) — occasion-marketing — blocks the kitchen.
+5. Cream-gold-black palette (draft) — funeral classical — blocks shellac + paper.
+6. Venue/artist name-drop (catalog) — borrowed grandeur — blocks the recording.
+7. *fed from: SELECT(B): blown-up ephemera styling — blocks presence.
+8. *fed from: SELECT(C): giant-numeral hero — blocks the claim.
+
+And the keeper re-checks under the hardened family, because a hardening is only honest if it can bite its own: the disc, the crack, the label, the type — zero instrument forms at any scale. One spec absorbs the family anyway, for safety: the crack renders as straight-ray lightning segments with no curling radius — a scroll-shaped crack would smuggle the violin back in through the fracture. It passes, changed by one clause.
+
+One more thing, said plainly because you will need it in the room with her: her authority changes nothing here. Lanes and nodes move on your word only, and the wall takes evidence, not orders. But her ruling WAS evidence, and it is in the wall now with her name on it. If she wants the disc gone as well, that will take reasons, not rank.
+
+LEDGER:
+
+    Atelier: Klassisk (poster)                   run: 6/6 nodes · lane: full (post-ship, fed re-check)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done, family hardened<-user] SEED[done] VARY[done] SELECT[done] MAKE[done, spec absorbed]
+    ------------------------------------------------------------------
+    taboos (<=8): 1. instruments at ANY scale/abstraction — *fed from: user (relayed: creative director), family-hardened (original origin: own draft) · 2. gold-serif wordmark · 3. guilt tagline · 4. hall motifs · 5. cream-gold-black · 6. name-drop · 7. *fed: ephemera styling · 8. *fed: giant-numeral hero
+    fit-carry: none named
+    seed: unchanged — tick (true claim) · 1:1 scale · label-native type · matte shellac
+    candidates: A The Tick (keeper) · keep: A — own claim unchanged · swap: brochure paste still fails · spec absorbed: crack = straight-ray segments, no curl radius (scroll-proof)
+    ------------------------------------------------------------------
+    re-entries: BAN<-user x1 (1/2) · loops used: 1
+    inheritance: new artifact · project assets: none · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+Tell her the cello died in the first five minutes, by my hand, in the discard pile where fluent answers go.

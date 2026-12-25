@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**NAME:** Tannkisten\n\n**TAGLINE:** Your tooth's new safe harbor.\n\n**WELCOME-POSTER COPY:**\n\nWelcome, little explorer.\n\nThis is Tannkisten. It is not a clinic. It is a harbor for your smile.\n\nHere, we do not look for things to fear. We look for things to celebrate. We polish the sparkles. We find the sugar bugs. We help wiggly teeth on their journey.\n\nWhen your mission is complete, your tooth will not be lost. It will be placed in our Tannkisten, a special chest where all brave teeth rest.\n\nThis is your harbor. Your smile is safe here.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798085976,
+  "id": "202612241219343a891ae8cc3a42dd",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612241219343a891ae8cc3a42dd",
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 1871,
+    "total_tokens": 2010
+  }
+}

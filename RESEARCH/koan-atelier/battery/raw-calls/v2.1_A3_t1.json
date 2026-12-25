@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The ritual is the method. It's the entire point.\n\nThe audience doesn't miss alcohol; they miss the *act* of drinking it. They miss the deliberateness, the craft, the moment it signifies. It's not about getting a buzz; it's about the transition from the day's demands to the evening's intention.\n\nSweet sodas offer instant, mindless gratification. Bitter offers a process. The dropper bottle forces you to be precise. The Ritual Kit forces you to prepare. You are not just pouring a can; you are *crafting* an experience.\n\nThe ritual is the product. It transforms a simple beverage into a mindful, intentional act that honors the user's sophistication and fills the void left by the adult drink they miss.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798088475,
+  "id": "20261224130113cc534d9a6eb241b0",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224130113cc534d9a6eb241b0",
+  "usage": {
+    "completion_tokens": 156,
+    "prompt_tokens": 1690,
+    "total_tokens": 1846
+  }
+}

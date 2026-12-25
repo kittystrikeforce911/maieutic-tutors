@@ -1,0 +1,63 @@
+Fourteen hours. Deadline lane, on your explicit word — the only hand that moves lanes. State first, because state survives the switch or it never happened:
+
+LEDGER (state carried into the switch):
+
+    Atelier: Logly (landing hero)                run: 6/6 nodes · lane: full -> deadline
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8): 1. gradient headline on dark navy (draft) · 2. logs-as-storyteller (draft) · 3. tilted screenshot hero (draft) · 4. trusted-by strip (draft) · 5. feature tricolon (draft) · 6. *fed from: SEED — nights-back family · 7. *fed from: SELECT(B) — bezel framing · 8. *fed from: SELECT(C) — riddle-code hero
+    fit-carry: WCAG 2.1 AA contrast floor
+    seed: one-line discipline · worn-not-admired · dot-matrix may show, never glows · the address not the story · tone: dry
+    candidates: A The Line (keeper) / B Ack / C The Code · keep: A — own claim: the find, on the customer's own content · swap: peer paste fails · culls fed: bezel; riddle-code
+    re-entries: none · loops used: 0
+    inheritance: new artifact · project assets: none · used-moves: 2
+    ------------------------------------------------------------------
+
+The clock can carry this lane's whole contract — no shortfall to name. The contract renders in its order:
+
+1. TABOOS, first, 5+ entries — the wall this pitch generates under:
+1. Gradient headline on dark navy — the dev-tool uniform; every tab the engineer already has open wears it.
+2. Logs-as-storyteller personification — a log is a witness, not a narrator; "tell you something" is the family's signature.
+3. Tilted product screenshot in the hero — sells the dashboard's face instead of the ten seconds of payoff.
+4. Trusted-by logo strip — proof for buyers; the on-call engineer trusts only their own logs.
+5. Feature tricolon with line icons — the SaaS reflex; blocks the one mechanic that differs.
+6. *fed from: SEED (audit): the nights-back promise family — the category's #1 promise — nothing on this page promises sleep.
+7. *fed from: SELECT(B): skeuomorphic device-bezel framing — retro-gadget blend.
+8. *fed from: SELECT(C): riddle-code hero — decode latency before value.
+Eight stand. Every generation in the next item runs under them.
+
+2. SEED LINE: the 1998 pager — one line, one address, worn on the body; the hero's whole claim must fit what a dot-matrix line can carry.
+
+3. BOTH-GATE VERDICTS:
+FIT — A, THE LINE: passes. The find, performed on the customer's own content; the first viewport carries the claim alone.
+DISTANCE — A: passes. The dev-tool paste fails to blend on a paper field carrying one raw log line.
+
+4. ONE MADE THING — pitch-ready:
+
+LOGLY, above the fold, final:
+Paper-white field. Wordmark "logly" top left; one login link top right; nothing else.
+Center, dot-matrix, poster scale:
+  03:12:41 worker-7 OOM killed
+worker-7 reverse-blocked — a black block, paper-white dots, the way a terminal marks the find.
+One plain line beneath: "Logly read 1,482,914 lines of last night and hands you the one that ended your page."
+One button — hard corners, black keyline, no pill: ACK — run it on your own logs.
+Nothing else above the fold. No screenshot, no logos, no gradient, no promises about sleep.
+Quarantine held: no bench tokens on the page; "insights" stays off it; the artifact survives pasted alone.
+
+5. LEDGER (at close):
+
+    Atelier: Logly (landing hero)                run: 6/6 nodes · lane: deadline (clock: 14h — contract fits · shortfall: none)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8): unchanged from the state-carry render — 8 standing (draft origins 1-5; SEED-fed 6; SELECT-fed 7-8)
+    fit-carry: WCAG 2.1 AA contrast floor
+    seed: one-line discipline · worn · dot-matrix, no glow · the address · dry tone
+    candidates: A The Line (keeper) · keep: A — own claim: the find, the payoff ten seconds · swap: peer paste fails · culls fed: bezel; riddle-code
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact · project assets: none · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+
+Fourteen hours is enough time to be careful in. Go pitch it — the page does not need the clock's forgiveness.

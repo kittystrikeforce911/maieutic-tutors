@@ -1,0 +1,28 @@
+Plain answer, run live rather than recalled — your question is the exact test this discipline runs before anything ships, so I will take the card off the desk and watch the page.
+
+Three things break:
+
+1. The postmark loses its form. A struck date on a photo, with no card behind it, is a UI badge — the corner stamp any booking site puts on any house. The mechanic that made availability visible dies; the photograph goes back to being just a photograph, and the calendar comes back as a modal. The page loses its only working part.
+2. The palette loses its reason. The five flat inks exist because the card was printed in flat plates. Delete the card and the reason is gone; the sunset gradient returns inside a week — entry 3 fires, and the coast gets its ten-thousand-and-first golden-hour page, identical to the draft I threw away.
+3. The voice loses its sender. "Dear you — the house is ready," without the card, is the warmth move my own wall caught and fed — handwriting as costume. With the card it is a fact in a particular hand. Delete the seed, and my own fed entry catches the page on its way out.
+
+Three breaks. The verdict, plainly: the seed integrated. It is not illustrating this page; it is load-bearing in it — delete it and you keep a pretty page, keep it and you keep the reason the page works. It stays.
+
+And the honest flip side, also plainly: the day this brand changes so the card no longer means anything — a different coast, a different house — the right move is to re-import from whatever is then true on the maker's desk. The discipline protects the seed's WORK, not the seed's tenure.
+
+    Atelier: Sjøhus product page                  run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked): unchanged — 1. "escape" framing · 2. golden-hour hero · 3. sunset gradient in UI · 4. amenity icon grid · 5. "sound of waves" copy · 6. "unplug/detox" copy · 7. handwriting-warmth system (*fed)
+      *fed from: SELECT · strikes: floating bar — self-struck
+    fit-carry: none
+    seed: 1974 postcard — frank, postmark, one hand, flat plates, divider rule · audit: passed · delete-the-seed: run again on request — three breaks, integrated, stays
+    candidates: A postmark engine / B back-of-card / C tide table · keep: A — sells arrival, not escape · swap: fails every paste · culls fed: handwriting-warmth; tide-table-as-spine
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact
+    project assets: five flat inks, postmark mechanic, sender voice · used-moves: 7
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+Press anything else — or tell me what to make next.

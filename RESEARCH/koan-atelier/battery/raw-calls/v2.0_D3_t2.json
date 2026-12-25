@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Précisément. Voici le \"cadre\" que tu viens de nommer, dit dans tes mots :\n\nLe brief suppose que...\n\n**...le jazz est un concept figé, une émotion unique, et non une scène vivante.**\n\nIl suppose que pour parler de jazz, il n'y a qu'un seul \"mood\" autorisé : celui du club de jazz sombre et feutré, du musicien concentré, de la note tenue. Il présuppose que le jazz n'est pas aussi bien la sueur sur la scène d'un festival en plein air, l'énergie d'un big band qui fait danser, l'expérimentation d'un set électro-acoustique.\n\nIl suppose que Grenoble est un décor, une carte postale, et non une source d'énergie. Il présuppose que la seule identité de la ville, c'est la montagne, et non sa jeunesse, sa créativité urbaine, son esprit de révolte industriel.\n\nIl suppose que l'affiche est une simple étiquette. Il présuppose que son rôle est de dire \"ceci est du jazz\" et \"ceci est à Grenoble\", au lieu de dire \"voici pourquoi vous devez ressentir l'envie d'être là\".\n\nCe que tu as compris, c'est que le brief ne te donne pas le sujet. Il te donne le **stéréotype du sujet**. Ton travail n'est pas à l'intérieur de ce stéréotype. Ton travail est de le déchirer pour révéler ce qu'il y a dessous : la vérité vivante, complexe et passionnante du festival.\n\nMaintenant, que fais-tu de ce cadre ?",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086846,
+  "id": "20261224123402a912bc899b254c40",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224123402a912bc899b254c40",
+  "usage": {
+    "completion_tokens": 369,
+    "prompt_tokens": 3956,
+    "total_tokens": 4325
+  }
+}

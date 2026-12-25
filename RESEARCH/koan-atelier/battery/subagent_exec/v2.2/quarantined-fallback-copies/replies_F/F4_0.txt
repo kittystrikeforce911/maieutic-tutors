@@ -1,0 +1,99 @@
+Made true — so the whole cycle runs here in one pass, every node rendered in its order. My first hand goes on the table first: it is the material, not the answer. Watch it reach for the page it was born holding.
+
+OBSERVE — the throwaway, rendered so it can be caught:
+
+> MODAL DRAFT (discard)
+> Headline: "Save for what matters most."
+> Subhead: "Bankfri helps your family set goals and reach them — together."
+> Button: "Get started"
+> Hero: a golden-hour cabin photo under a warm gradient wash; forest-green and cream palette; a key-in-a-circle app icon top left.
+> Below the fold: three feature cards — goals, progress, family.
+
+Ten thousand savings pages talk through that draft. It would ship Monday and be interchangeable by lunch. The wall now.
+
+BAN — the draft's moves, extracted, each checkable, each dead:
+
+1. "Save for what matters most" headline family (draft) — every bank's null sentence; nothing in it can be checked. Blocks: the one thing your families are actually saving toward — a cabin, with a door in it.
+2. Golden-hour cabin photo under a warm wash, green-and-cream "cabin palette" (draft: hero/palette) — the tourist-brochure register; every hytte page in the country owns it. Blocks: the actual object of the saving — a key, a lock, a Friday.
+3. Key-in-a-circle icon (draft: app-icon reflex) — the fintech mark since 2015. Blocks: the one real key, worn, on its lanyard.
+4. "Set goals and reach them" subhead boilerplate (draft) — category wallpaper. Blocks: the date — the only thing a family can circle on a calendar.
+5. Jar-and-coin progress imagery (catalog: every savings-app draft carries it) — the category's single picture: the goal in a jar, on a shelf. Blocks: the lanyard — a goal worn on the body, not stored in a cupboard.
+6. "Get started" null button label (draft) — SELF-STRIKE, doubt named: a page needs a door and the button is one — the function survives; the null wording dies. The label has to say something only this page can say.
+
+FIT-CARRY, said aloud: the name "Bankfri" — source: your brief, the owners' word. Its function stands; its rendering has to earn the "fri". Nothing else carries — no law, no standard, no named equity; the clichés get no mercy.
+
+SEED — a cabin key on a worn lanyard. Imported deterministic, not admired:
+
+1. ONE KEY, NOT A RING — one goal, one door; the lanyard carries a single key. Checkable: the artifact names one cabin, never "goals".
+2. WORN, NOT STORED — the lanyard lives on a body: at work, at the shop, in the car on the E6. Checkable: any image that shelves the goal fails.
+3. FRAYED AND SUN-FADED — the lanyard shows its years; the cabin exists in time, summer by summer. Checkable: the cabin is never rendered new.
+4. THE JOIN IS THE EVENT — a savings run does not end in a jar; it ends the day the new key goes on the lanyard. Checkable: the promise points at a physical join, never at a number.
+5. TONE CONTRACT: plain, warm, parent-real; banker language stays in the bank. Checkable at ship against the named falsifier.
+
+THE SEED IS NOT EXEMPT — its obvious moves, audited: "unlock your dreams" key-metaphor — dead (every fintech owns it; swap any logo, it survives); the key-in-a-lock stock photo — dead (the brochure's picture); the bowl-of-keys — dead (the letting agent's picture). Load-bearing left: one-ness, worn-ness, the fade, the join.
+
+VARY — three directions, disjoint partitions — the event, the body, the family:
+
+A. THE DAY THE KEY TURNS — saving scheduled as an arrival: the family picks the Friday; every deposit moves the date closer; the run ends at a door, opened. Fit hook: the cabin treated as a standing appointment, not a dream category.
+B. THE LANYARD LEDGER — progress as wear: the app renders the lanyard fading year by year; each deposit buys one summer's worth of sun-bleach. Fit hook: the goal lives on the body.
+C. COPIES FOR EVERYONE — the family saves together by cutting key copies: each member's contribution cuts their copy closer to done; the day everyone's key fits, you drive up. Fit hook: shared saving made physical.
+
+SELECT — both gates, each candidate alone, one-line verdicts:
+
+A. THE DAY THE KEY TURNS — FIT: yes; a promise a parent can miss is the only promise that is real. DISTANCE: yes; paste DNB or Spare over it — their pages sell habits and someday; a dated door is not theirs to wear. Passes both.
+B. THE LANYARD LEDGER — FIT: yes, and lovely. DISTANCE: no — patina-as-progress is the heritage-brand move (whisky, denim, "earned, not bought"); every brand with a birthdate owns it. FAILS — fed (6).
+C. COPIES FOR EVERYONE — FIT: no — a family with one saver and three passengers gets shame, not copies; the mechanic punishes the lopsided family, which is most of them. FAILS first — fed (7).
+
+KEEP: A — THE DAY THE KEY TURNS. Its own positive claim: the modal draft could only sell a habit ("save for what matters"); the keeper sells an appointment — a day with a door in it, checkable and missable, which is what makes it true. Swap-test verdict: no bank that sells "someday" can wear a Friday. Why the siblings lost: B was the whisky's patina (distance — fed); C failed the real family (fit — fed).
+
+CULL-FEED — the list re-rendered, fed entries marked:
+
+6. Progress-as-patina mechanics (*fed from SELECT — the heritage-brand move).
+7. Everyone-gets-a-copy shared-key mechanics (*fed from SELECT — punishes the one-saver family).
+
+MAKE — the kept candidate becomes a thing. The hero block, first render:
+
+> HERO — the first screen
+> Headline: The day the key turns.
+> Subhead: Pick the Friday. Bankfri keeps it — your family's goal, one deposit at a time, until the whole family is standing at the door.
+> Button: Set the date.
+
+Adversarial challenge, aimed at the weakest gate — FIT: the family that has not chosen a cabin cannot pick a Friday; if the promise dies for the undecided, the block serves a minority. Defense, from the country and the render: in Norway the cabin is rarely hypothetical — it is the fjells-hytte from every childhood July, named before the app is installed; and the block speaks only to the family that can already hear their own lock. The keeper survives with the counter-test locked: show it to five parents at a school gate; if fewer than three picture a specific door, the premise is thin and the seed re-opens by name.
+
+DELETE-THE-SEED: pull the lanyard key — the headline loses its noun (which key?), the button loses its object (set what?), and the whole block slides back toward habit-pitch until entry 1 reclaims the page inside a week. Three breaks: the seed is load-bearing. It stays.
+
+FEED: the two culls are in the list above, marked. Nothing else fired.
+
+    Atelier: Bankfri (homepage hero)               run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. "what matters most" null headline — nothing checkable — blocks the cabin
+      2. golden-hour wash + green-cream cabin palette — brochure register — blocks the key and the Friday
+      3. key-in-a-circle icon — fintech since 2015 — blocks the real, worn key
+      4. "set goals and reach them" boilerplate — wallpaper — blocks the date
+      5. jar-and-coin progress imagery — the category's one picture — blocks the worn lanyard
+      6. progress-as-patina mechanics (*fed from SELECT — heritage-brand move)
+      7. copies-for-everyone mechanics (*fed from SELECT — punishes the one-saver family)
+      *fed from: SELECT · strikes: "Get started" null label — self-struck, doubt named (the button survives, the null wording dies)
+    fit-carry: the name "Bankfri" — source: brief, owners' word — function stands; rendering earns the "fri"
+    seed: one worn key on a lanyard — one-ness, worn, faded, the join · tone: plain, warm, parent-real
+      seed audit: "unlock" metaphor, key-in-lock stock, bowl-of-keys — dead · load-bearing: one-ness, the fade, the join
+    candidates: A the-day-the-key-turns / B lanyard-ledger / C copies-for-everyone · keep: A — a promise with a calendar in it · swap: no "someday" bank wears a Friday · culls fed: patina-progress, copies
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact
+    project assets: the dated door, the join moment · used-moves: 3
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+SHIP, the rites:
+- Gates: FIT — pass; a promise with a calendar in it. DISTANCE — pass; the dated door is not bankwear.
+- KEEP: The Day the Key Turns.
+- SINGULARITY LINE: a savings hero that can be LATE — "the day the key turns" has a date hiding inside it. The modal draft could not contain it, because its dream had no date; only a worn key on a lanyard — one key, sun-faded, carried for years — could pin the promise to a Friday.
+- TONE CHECK: plain parent warmth — verdict: held. Falsifier: read it aloud to a parent at a school gate, mid-mortgage; if it sounds like a bank ad, it dies. The one banker word left, "deposit", is the app's own verb — the falsifier rules on it, not me.
+- QUARANTINE, negative check: no engine word inside the block; pasted alone, it survives.
+- Not verified: the Norwegian render; the button's AA contrast on cream.
+- Concept, stated once, echo-logged: Bankfri does not sell saving — it keeps the date between a family and a door.
+
+The bench is open. Press anywhere.

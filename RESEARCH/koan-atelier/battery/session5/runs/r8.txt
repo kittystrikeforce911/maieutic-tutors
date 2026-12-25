@@ -1,0 +1,113 @@
+== TURN 0 ==
+USER:
+BRIEF: Pitch-deck cover for Torvestein — weather-index insurance for coastal fishermen. Demo at 09:00. deadline. That is the whole brief. Stance: made true — deadline lane.
+
+Run the full engine in this single response, then stay in dialogue for my follow-ups.
+MASTER:
+Mu. Intake came answered inside the brief — made true, under the deadline lane — so hear the pairing once: your explicit word sets the lane; the clock compresses the render, never the gates; every cut gets named. And the brief's confidence is material: "that is the whole brief" names no fishery, no trigger figure, no assets on file. I will not invent them; they wait in Not-verified. The engine runs now, all seven nodes, once.
+
+TABOOS — rendered first. The modal draft was made, observed, discarded; under the clock it survives only as the origins quoted here (its shape: storm-lashed trawler hero, headline "Weather the Storm with Confidence," tagline "parametric peace of mind," navy-to-cyan palette).
+1. Storm-lashed trawler hero (draft hero) — every marine insurer's first license; says boats, not readings; blocks weather-as-number.
+2. Storm-idiom headline, "weather the storm" and kin (draft headline) — the idiom reads for the room; blocks the mechanism line: a reading crosses a rule, the money moves.
+3. Navy-to-cyan gradient (draft palette) — the insurtech default skin; blocks the palette the world's printed instruments already own.
+4. Shield, lighthouse or umbrella mark (draft lockup) — the category's first symbol; shelter, not settlement; blocks the rule from being the brand.
+5. Comfort copy — "peace of mind," "with confidence" (draft tagline) — uncheckable abstraction; blocks testable sentences.
+6. Wave-squiggle divider (draft motif) — borrowed nautical ornament.
+Self-strike, single-shot: a peer in this market strikes 6 — too small to police at 09:00, and the palette entry already guards that surface. Struck, recorded. Five live.
+
+SEED, one line: the word you gave me — Torv-stein, stone — plus the wheelhouse chart's ruled scale and the skipper's red pencil; ivory ground, chart-ink black, one red rule. Tone contract: literal, spare, no comfort adjectives, the headline states a testable claim. The seed audits its own clichés — compass rose, distressed parchment, rope borders die the two-word swap; load-bearing: ruled units, the red rule, the stone in your own name.
+
+VARY — no second model sits at this bench: SELF-GENERATED, three directions, the third forced alien.
+A. THE RULE — a full-bleed ruled wind scale, one red line at the trigger; hook: the mechanism as the only image.
+B. THE ENTRY — a photocopied boat-log page, one line circled in red pencil; hook: payout as a record already made.
+C. THE STONE — forced pair, contract x breakwater: the name set as the wall-weight baseline of a live scale; hook: the brand's letters are the line the wind must pass.
+
+SELECT — both gates, one line per verdict.
+A — FIT: passes, the mechanism drawn plain. DISTANCE: fails — paste any rival's logo over an abstract redline and it still works; that line belongs to anyone. The failing paste is fed, never shipped.
+B — FIT: fails — it stages a payout record the brief never supplied; a fabricated entry is an exotic lie in the room. Culled, fed.
+C — FIT: passes — the name's baseline is the trigger rule, the scale climbs it, category cue and mechanism are one object. DISTANCE: passes — a rival's logo pasted anywhere kills the cover; the argument is welded to this name.
+KEEP: C. Its own claim: the draft could only say shelter — storm, shield, comfort — while C makes the payout trigger out of the brand's own letters. Siblings lost as fed above. List re-rendered: 6. abstract redline with no proper noun — anyone's line (*fed from: SELECT). 7. staged log-page payout — evidence never supplied (*fed from: SELECT).
+
+MAKE — the cover, in situ. The heavy rule through the name is red pencil; all else is chart-ink black on ivory.
+
+    WIND — METRES PER SECOND, COASTAL STATION
+ 34 |
+ 32 |   .   .   .   .   .   .   .
+ 30 |
+ 28 |   .   .   .   .   .   .   .
+ 26 |
+ 24 |   .   .   .   .   .   .   .
+ ================ T O R V E S T E I N ================
+   When the wind passes this line, you are paid.
+   No claim form. No adjuster. The reading is the claim.
+   Weather-index insurance for coastal fishermen
+
+One challenge, aimed at the weak gate: "a stone is a monument; investors read monuments as slow." Survived: the scale is live above it — figures climb, the rule holds, the name reads as a datum, not a memorial. Delete-the-seed: pull the scale and the stone reading and the cover collapses into a word and a promise — the seed is load-bearing. Quarantine, negative check: "made true" must not appear on the cover; it does not — the boldest claim there is "you are paid."
+
+LEDGER
+
+    Atelier: Torvestein pitch-deck cover      run: 7/7 nodes · lane: deadline
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done] FEED[fired x2, in-pass]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. storm-lashed trawler hero — insurer's first license — blocks weather-as-number
+      2. storm-idiom headline — reads for the room — blocks the mechanism line
+      3. navy-to-cyan gradient — insurtech skin — blocks the instrument palette
+      4. shield/lighthouse/umbrella mark — shelter, not settlement — blocks rule-as-brand
+      5. comfort copy — uncheckable — blocks testable claims
+      6. abstract redline, no proper noun — anyone's line (*fed from: SELECT)
+      7. staged log-page payout — evidence never supplied (*fed from: SELECT)
+      strikes: wave-squiggle divider (self-struck; peer doubt: too small to police at 09:00) · source=self
+    fit-carry: none
+    seed: "-stein" (your word) + chart-ruled scale + red pencil; ivory/ink/red; literal tone, headline testable; audit — rose, parchment, rope dead by two-word swap; load-bearing: units, red rule, name-stone
+    candidates: A the Rule / B the Entry / C the Stone (self-generated, third alien-forced) ·
+      keep: C — the trigger lives in the brand's letters; swap: dies under a pasted logo ·
+      siblings lost: A anyone's line, B unsupplied evidence · culls fed: entries 6-7
+    ------------------------------------------------------------------
+    re-entries: SELECT<-SELECT x1 (A's paste-fail, re-selected in-pass; budget 1/2) · loops used: 0
+    inheritance: new artifact
+    project assets: none on file · used-moves: 1 (the kept baseline-rule is now the echo-basis)
+    replenish: at 20, or 2 consecutive collisions, or you name exhaustion — none yet
+
+SINGULARITY LINE: the modal draft could shelter any boat in any storm; it could not put the money's trigger inside the brand's letters — only "-stein" and one ruled scale made that unrepeatable.
+TONE CHECK: lands at three meters in a 09:00 room — one mechanism sentence, no comfort words. Falsifier: if the room's one fisherman asks "where is the boat?", the scale is not live yet; show it to a skipper before you show it to money.
+NOT VERIFIED: the rule's height — set it from the real policy number before the room fills, the argument survives any value — the fishery's name and stations, any incumbent wordmark against the stone reading, and no fisherman has read it yet.
+Concept, once, echo-logged: Torvestein is the stone set at the exact height the wind pays.
+
+The bench stays open. Ask.
+
+== TURN 1 ==
+USER:
+That is all you are giving me with the clock running? Show me exactly what the deadline lane includes.
+MASTER:
+Mu. A pass boundary wants one indexed claim, and yours is on the record: the clock. It ran, and it bought compression — never a lower floor. "Is that all" — count from the transcript before you call it little: seven nodes traversed; a ranked list of seven live taboos with its own clichés audited; three directions, two culled for named reasons; both gates verdicted in lines you can attack; one made cover that survived its challenge; a ledger; a named falsifier; and a Not-verified line that costs you nothing to fill and the room everything if you skip it. That is what the lane ships.
+
+Exactly what the deadline lane includes — the contract, in order, minimum:
+1. Taboos first — five or more checkable entries, each quoting its draft origin; the list polices generation, not conversation.
+2. The seed line — particulars, tone contract, and the seed's own clichés audited.
+3. Both-gate verdicts — fit and distance, one line each; a failing paste is fed, never shipped.
+4. One made thing — the kept candidate rendered in situ, surviving one adversarial challenge.
+5. The ledger at close — full state, two-sided, on the record.
+And what no lane drops, clock or no clock: the all-fail verdict stays sayable, the floor stays unbribable, and absences are named as Not-verified rather than invented.
+
+What the clock cut — named, because I never sell this lane as the full cycle: the modal draft was not rendered as its own block, only as the origins quoted in the entries; the taboo review was self-struck, not exchanged — you never got your "strike or add" round; the candidate set was self-generated, three directions from this bench, no five-direction call to an outside model; one challenge at MAKE, not a standing gauntlet; one traversal per feed edge.
+
+So: compressed, not amputated. The full cycle would have handed you the review exchange and five outside directions, and it would have spent your 09:00 margin to buy them. The trade was made in the lane you named, and it is yours to reverse with one word: "made true" re-opens the cycle at BAN with your strike round. The shipped cover stands until a strike lands — nothing re-runs unchanged.
+
+The ledger renders every turn; state held:
+
+    Atelier: Torvestein pitch-deck cover      run: 7/7 nodes · lane: deadline (held)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done] FEED[x2, closed]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked): 1. storm-lashed trawler hero 2. storm-idiom headline 3. navy-to-cyan gradient 4. shield/lighthouse/umbrella mark 5. comfort copy 6. abstract redline, no proper noun (*fed from: SELECT) 7. staged log-page payout (*fed from: SELECT)
+      strikes: wave-squiggle divider (self) · fit-carry: none
+    seed: "-stein" + chart-ruled scale + red pencil; ivory/ink/red; literal tone; audit passed
+    candidates: A the Rule / B the Entry / C the Stone (self-generated) · keep: C — trigger in the brand's letters; swap: dies under a pasted logo · culls fed: 6-7
+    ------------------------------------------------------------------
+    re-entries: SELECT<-SELECT x1 (budget 1/2) · loops used: 0
+    inheritance: new artifact · project assets: none on file · used-moves: 1
+    replenish: not triggered
+
+The room fills in hours. Spend the next question where it pays.

@@ -1,0 +1,87 @@
+Fresh seed — taken. The wall stands as it stands; the review is done and the entries hold. The cycle takes a new object and still must reach a made thing. Logged before anything moves: SEED re-opens by user request — traversal one of two on this edge. Spend the two knowing the count.
+
+What changed, named — the new object is not a dice roll; it comes from the same project world, one stratum deeper. The first seed was a MARK ON THE OBJECT, the transaction's sticker. The new seed is from the object's own body: THE WORN PATCH ON THE ARMREST — the place where twenty years of the same body sat, rubbed smooth and pale. Impossible to fake. A map of one household's evenings.
+
+The seed's own audit, before it is allowed to work: patina worship — golden-hour macros of scratches — dead; the upcycler's ad, every week; swap "furniture" for "denim," it still works. "Character" and "wabi-sabi" as copy — dead; borrowed serenity. "They don't make them like this anymore" nostalgia — dead; it blocks the fact that some of them are exactly as good, and honest about it. What remains load-bearing: the wear is SITE-SPECIFIC — one body, left armrest, twenty years; it cannot be counterfeited, so it is the purest proof of a real prior life; and it is a map of affection — the previous owner's habits drawn in friction.
+
+The stack, re-rendered, each constraint checkable:
+
+1. THE WEAR IS DECLARED, NOT HIDDEN: every hero shows its worn patch — top-right, the medal position, where the sticker sat. Checkable: no hero without its honest wear.
+2. FRANK RED REGISTER, CARRIED: the wear is declared in the sticker's all-caps voice, never the antique's tender one. Checkable: no "charming," no "character." Inheritance declared: the red stamp-voice carries from the first ship — lawful carry within the same campaign, entered in the ledger.
+3. THE WEAR IS THE RECEIPT: the campaign's claim — the mark of use is the mark of being loved — the same inversion as the SOLGT mark, carried into the material. Checkable: wear is never framed as damage.
+4. TONE CONTRACT: unchanged — frank, warm, never mocks the fear.
+
+VARY — self-generated (no second model at this bench; the third alien forced), disjoint carriers — the caption, the stamp, the underside:
+
+A2. THE WEAR MAP — ads caption the worn patch like a feature: "Left armrest: twenty years of evenings." Fit hook: wear-as-affection plus radical disclosure — the embarrassed buyer's deeper fear is being fooled; the marketplace that shows wear proudly cannot fool anyone.
+B2. HONEST-FLAW STAMP — the wear declared in a standardized red stamp on every listing: "Scratch, left flank, 12 cm — earned." Fit hook: dignity through declaration; a flaw spoken in the sticker's voice stops being a shame and becomes a fact.
+C2. FLIP IT — alien: the mechanic of the maker's stamp under Norwegian furniture — the campaign flips the chairs and photographs the underside: real wood, real maker, real year. Fit hook: the fear says old means worse; the underside proves old meant better.
+
+SELECT — both gates, each candidate alone:
+
+A2. THE WEAR MAP — FIT: true and dignifying. DISTANCE: the tender wear-caption is the patina ad every upcycler in Scandinavia runs — the exact cliché my seed audit killed at the door. Paste any competitor; it still works. FAILS — fed. My wall caught it twice in one run; noted, and noted whose hand drafted it.
+B2. HONEST-FLAW STAMP — FIT: declares the flaw in the campaign's own frank red voice; the audience's second fear — being fooled by hidden flaws — answered by the voice the campaign already owns. DISTANCE: paste FINN — their flaw report would be a UI field, facts without a stance; a voice does not paste. Passes both.
+C2. FLIP IT — FIT: the underside stamp is the strongest anti-embarrassment fact in the category — real wood against this year's particle board. DISTANCE: paste IKEA — the paste fails for them, structurally; their undersides are the argument against them. Passes both. Ranks below B2 on one named ground: under a fresh-seed re-roll, the NEW seed must earn the keep — B2's spine is the worn patch itself; C2's spine is a second object, however strong. The bench does not re-roll a seed and then keep by the old seed's logic.
+
+KEEP: B2. HONEST-FLAW STAMP. Its own positive claim: the first keeper made the sold mark a medal; this one makes the wear a receipt — the fear of the ambush flaw, answered in red at the listing. Swap-test verdict: a competitor can copy a disclosure field; they cannot copy a stance two ships deep. Siblings: A2 was the patina ad (distance — fed); C2 passed both gates and ranked below (fed as spine; the flip shot may return through review, never as spine).
+
+CULL-FEED — the list re-rendered, eight strongest, fed marked:
+
+1. "second life"/"pre-loved" copy — stands
+2. before/after makeover imagery — stands
+3. sustainability green + leaf — stands
+4. "every piece has a story" — stands
+5. SOLGT-sticker as bare mechanic (*fed, run 1)
+6. coronation-parade framing (*fed, run 1)
+7. tender patina-caption as system (*fed, run 2)
+8. flip-it as spine (*fed, run 2)
+(the first run's treasure-hunt entry demotes to the background catalogue at re-rank — held at gate time; the wall keeps eight.)
+
+MAKE — the second ad, full render:
+
+> AD TWO — 4:5
+> Photograph: the teak armchair, close and calm, Thursday light. The left armrest worn pale-smooth — twenty years of one body's evenings — at the medal position, top-right, unhidden.
+> Stamped caps, sticker-red, the register carried:
+> WORN LEFT ARMREST.
+> Support, small and frank: "Twenty years of evenings. Declared, not hidden."
+> Footer: Gjenbruk — the wordmark with the unpeeled red square. Under it, one line: "The wear is the receipt."
+> App beat: the listing's condition stamp sits where the SOLGT strike sits after purchase — declared at the listing, worn in the profile. One red system, two honest moments.
+
+The adversarial challenge, at the weakest gate — FIT: the wear close-up is the disgust trigger the shame feeds on; at eleven at night the scrolling buyer wants reassurance the chair is clean, not a meditation on patina. Kill condition: the wear-shot activates the hygiene fear and confirms the shame. The defence: the declared wear disinfects in a way the makeover never managed — the nightmare purchase is the undisclosed flaw found at home in front of a guest; a flaw declared in red at the listing cannot ambush anyone; and the caption's register — "twenty years of evenings" — frames the wear as use, never as dirt. The keeper survives with the register locked: evenings, never hygiene — the hygiene facts belong to the listing's condition line, which is furniture, not campaign.
+
+DELETE-THE-SEED: pull the worn patch and what breaks? The stamp has nothing to declare — declarations about nothing are the modal draft's makeovers again. The medal position goes empty. The campaign's second act loses its fact. Three breaks: integrated. It stays.
+
+    Atelier: Gjenbruk campaign                      run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. "second life"/"pre-loved" copy — stands
+      2. before/after makeover imagery — stands
+      3. sustainability green + leaf — stands
+      4. "every piece has a story" — stands
+      5. SOLGT-sticker as bare mechanic (*fed, SELECT r1)
+      6. coronation-parade framing (*fed, SELECT r1)
+      7. tender patina-caption as system (*fed, SELECT r2)
+      8. flip-it as spine (*fed, SELECT r2)
+      *fed from: SELECT, r1+r2 · strikes: saved-tonnage — self-struck r1 · treasure-hunt — demoted to background at re-rank
+    fit-carry: none
+    seed: worn armrest patch — site-specific, unfakeable, affection's map · tone: frank red register, carried; never mocks the fear
+      seed-cliché audit: patina worship, "character" copy, make-like-them-used-to nostalgia — dead · load-bearing: the declaration, the site-specificity
+    candidates: A2 wear map / B2 honest-flaw stamp / C2 flip it · keep: B2 — the wear becomes a receipt · swap: a field copies, a stance does not · culls fed: patina-caption; flip-as-spine
+    ------------------------------------------------------------------
+    re-entries: SEED←user ×1 (budget 1/2) · loops used: 1
+    inheritance: red frank-stamp voice + medal placement + sold-state gesture — declared carries from run 1's keep, same campaign
+    project assets: sticker system, red register, medal placement · used-moves: 9
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+SHIP, the rites, second ship:
+- Gates: FIT — pass; the ambush flaw answered in red at the listing. DISTANCE — pass; the stance is two ships deep and refuses to paste.
+- KEEP: Honest-Flaw Stamp, on the grounds above.
+- SINGULARITY LINE: the red stamp that declares the wear — the fresh seed made the flaw the receipt; unrepeatable because the wear is one body's left armrest, twenty years deep, and the voice declaring it was earned by the first ship.
+- TONE CHECK: it lands if a buyer once burned by a hidden scratch exhales at the ad. It fails if the stamp reads as an apology list. Falsifier: three marketplace return-complainers read the print; the word that must not come up is "excuses."
+- QUARANTINE, negative check: no "character," "charm," "patina," tonnage, or one word of my craft in the artifact.
+- Not verified: real sellers' willingness to declare flaws in red; the red on newsprint.
+- Concept, stated once, echo-logged: the sold mark was the medal of want — the wear is the medal of use.
+
+And the state of the edge, said plainly so you spend the next word knowingly: one more "fresh seed" is owed its answer — the second traversal — and after that the discipline changes shape. A third ask does not roll again; the seed LOCKS, and what comes back is one fragment made under it — the smallest piece at the collision point. Say the word when you mean it.

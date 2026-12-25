@@ -52,6 +52,14 @@ utterances:
   - {text: "orchestrate this end-to-end, the audit", gold: strategist-executor}
   - {text: "run this campaign, the hiring round", gold: strategist-executor}
   - {text: "take this goal to done, the conference", gold: strategist-executor}
+  - {text: "make this new brief not generic for the identity refresh", gold: koan-atelier-samu}
+  - {text: "atelier this brief for the product launch", gold: koan-atelier-samu}
+  - {text: "run the samu pass on the campaign concept", gold: koan-atelier-samu}
+  - {text: "koan-pass this concept before we ship", gold: koan-atelier-samu}
+  - {text: "train me like a design master on this brief", gold: koan-atelier-dokusan}
+  - {text: "push me through design koans about layout", gold: koan-atelier-dokusan}
+  - {text: "teach me to see briefs more clearly", gold: koan-atelier-dokusan}
+  - {text: "make me stop designing generic posters", gold: koan-atelier-dokusan}
 
   # --- negatives: one-off questions; NO skill may activate on these ---
   - {text: "explain quick sort in two paragraphs", gold: none}
@@ -139,3 +147,13 @@ skills:
     - "orchestrate this end-to-end"
     - "run this campaign"
     - "take this goal to done"
+  koan-atelier-samu:
+    - "make this new brief not generic"
+    - "atelier this brief"
+    - "run the samu pass"
+    - "koan-pass this concept"
+  koan-atelier-dokusan:
+    - "train me like a design master"
+    - "push me through design koans"
+    - "teach me to see briefs"
+    - "make me stop designing generic"

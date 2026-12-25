@@ -1,0 +1,116 @@
+Then we change rooms.
+
+You've asked for the executed lane, and I'll render it honestly rather than sell it quiet: the ceremony comes off — no pauses for you to approve anything, no theater — and the floors stay. My own default list still gets cut before anything generates, and both gates still verdict before anything is called a poster. What I never do in this lane is argue with your brief: you said as-is, it runs as-is. Red tractor, big sans headline, field photo — those three are the contract, and all three are in the thing. Check me at the end.
+
+The letter you owed the training room stays on its table — I don't chase debts across a lane. And I told you the tractors would matter later. Later is now: your lot supplies the seed.
+
+```
+Atelier: dealership poster                    run: 0/6 · lane: executed
+------------------------------------------------------------------
+OBSERVE[ ] BAN[ ] SEED[ ] VARY[ ] SELECT[ ] MAKE[ ]
+------------------------------------------------------------------
+taboos: — · fit-carry: — · seed: — · candidates: — · keep: — · culls fed: —
+re-entries: none · loops: 0 · inheritance: new artifact
+assets: none yet · used-moves: 2
+```
+
+**OBSERVE** — my own first answer to your brief, drafted to be seen, never shipped:
+
+> THE BIGGEST SALE OF THE YEAR! — condensed caps, arched, hard drop shadow.
+> Red tractor: whole, centered, low-angle, headlights blazing, freshly waxed. The showroom pin-up.
+> Field behind it: golden wheat, sunset flare, shallow focus, one dust trail for "motion."
+> Starburst, top right: 0% FOR 60 MONTHS!
+> Bottom strip: HOURS · DIRECTIONS · FINANCING, white on banker green.
+> Structure: hero six-tenths, shout two-tenths, fine print two-tenths. Palette: tractor red, crop gold, green.
+
+**BAN** — that draft's moves, ranked, each cut for what it blocks:
+
+1. The arch-shadow-condensed stack on the headline — the county-fair shout; blocks any line in your own cadence. *(Review: a peer in this market strikes the caps alone — caps at sign scale are native here. Struck; the stack stays banned.)*
+2. The whole tractor, centered, low-angle — the calendar pin-up; blocks the machine shown working, cropped, owned.
+3. Golden-hour wheat with lens flare — the stock field; blocks your field: stubble, dirt, overcast light.
+4. The starburst carrying the financing — the swap-proof sticker; blocks terms set like a fact.
+5. HOURS · DIRECTIONS · FINANCING in a white-on-green strip — the bank line; blocks the buyer's real reading order.
+6. "Biggest of the year" and its superlative kin — every lot's same words; blocks the one thing only your lot can say.
+
+Fit-carry: none. Your three clauses ride as the tone contract — carried, not exempted; the gates still judge how they're executed.
+
+**SEED** — from your world, every line checkable:
+
+- The contract: red tractor in, big sans headline in, field photo in.
+- Near: the new model's five real changes, in the words you'd use at the counter; open house Saturday, 8 to 4; your financing as a fact; the field as a worked field.
+- Far: the parts-catalog plate — numbered, outline, functional; the auction bill — information in descending weight.
+- The seed's own clichés, cut before use: sepia wash, clip-art borders, stacked wood-type SHOUTS, golden-hour wheat. Load-bearing survivors: the numbering, the descending weight, the title block.
+
+**VARY** — three directions, self-generated; the third forced alien, its mechanic taken off the machine's own dash:
+
+**A — HEADLAND:** the red machine mid-turn at the field's head, cropped hard by the frame, dirt up; your cadence over it; terms in descending weight. Hook: the model and Saturday at the two top weights.
+**B — PARTS PAGE:** the new model as a parts plate — red fill on cream, five index lines to this year's changes; a field-photo strip at the foot with the same machine mid-pass. Hook: the open house set like a catalog line.
+**C — HOUR METER:** the headline is the meter — 0.4 HRS in instrument sans; the red machine just off the transport, dirt on the tires, field behind, overcast. Hook: "come put the next hour on it."
+
+**SELECT** — both gates, one line each:
+
+A — FIT: keeps all three clauses; your business in the top weights. DISTANCE: **FAIL** — paste the competitor across the road on it and it hangs unchanged; the shout belongs to anyone.
+B — FIT: keeps all three clauses, literally. DISTANCE: **PASS** — paste the competitor and the plate breaks: not his model, not his five numbers, not his field strip.
+C — FIT: **FAIL** — a gauge where a voice belongs; digits headline nothing. DISTANCE: **FAIL** — every lot in three states has a machine with 0.4 hours on it.
+
+KEEP: **B, the parts page.** Its own claim: it is the only one that gets a farmer to stop and study — the numbered index turns the sheet into the thing he already trusts, and my first draft could only shout at him. Swap verdict: the paste breaks on your model's numbers. Siblings lost: A hung at any lot — its shout joins the wall. C mistook the dashboard for a voice — its readout joins the wall.
+
+**MAKE** — the poster as it goes up on the glass:
+
+```
+┌──────────────────────────────────────────────┐
+│  NEW THIS YEAR. NUMBERED.                    │ ← one tight grotesk, caps,
+│  ──────────────────────────                  │   a sixth of the sheet
+│          [ the new model, side elevation —   │
+│            RED FILL on cream stock,          │
+│            five index lines to the margin ]  │
+│   1 ─ more glass in the cab                  │
+│   2 ─ heavier knee in the loader arm         │
+│   3 ─ one more gear where you need it         │
+│   4 ─ a hitch that hooks itself               │
+│   5 ─ lights you can work past dusk by       │
+│  ──────────────────────────────              │
+│  [ field strip: the same machine mid-pass,   │
+│    stubble, overcast, dirt up ]              │
+│  OPEN HOUSE SATURDAY 8 TO 4                  │
+│  0% FOR 60 MONTHS · 0 DOWN UNTIL HARVEST     │
+│                    [ title block, bottom      │
+│                      right: the lot's name,   │
+│                      small as a stamp ]      │
+└──────────────────────────────────────────────┘
+```
+
+CHALLENGE at the weakest joint — fit at a distance: a plate asks to be studied, and a poster is glimpsed from a truck at forty. You have built a man homework.
+SURVIVAL: the red fill reads at forty as one bold red machine — color block first, diagram second — and lot posters live their real lives taped to the glass, where a man stands still with his coffee. Two ranges, both worked. It survives.
+
+FEED: A's shout and C's readout enter the wall; the list re-renders at close.
+
+**SHIP** —
+SINGULARITY: the numbered index — a poster a farmer studies like the parts page he already trusts; nothing in my first draft's grammar could ask a man to lean in. Unrepeatable seed: the parts counter's own plates and your model's five real changes.
+TONE: the parts counter, not the fairground. Falsifier: the man who reads all five numbers at the glass and still doesn't come Saturday — then the terms climb and the plate shrinks.
+QUARANTINE, negative check: no apparatus words in the poster's own lines — no "taboo," no "seed," no "gate," no "made true." Checked; the copy is all tractor.
+NOT VERIFIED: the road read at speed; real paper and print size; your model's actual five changes; your terms; your lot's name.
+
+```
+Atelier: dealership poster                    run: 6/6 · lane: executed
+------------------------------------------------------------------
+OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+------------------------------------------------------------------
+taboos (8): 1 arch-shadow-condensed stack · 2 centered pin-up · 3 golden-hour
+wheat · 4 starburst financing · 5 bank strip · 6 superlative kin
+7 *fed from SELECT: imperative shout over an action crop
+8 *fed from SELECT: gauge-readout where a voice belongs
+fit-carry: none — your three clauses rode as tone contract
+seed: parts counter + auction bill + your worked field (seed clichés cut)
+candidates: A headland / B parts page / C hour meter (self-generated)
+keep: B · culls fed: A's shout, C's readout
+------------------------------------------------------------------
+re-entries: none · loops: 0 · inheritance: new artifact
+assets: first of the project — type voice: plate grotesk · motif: numbered
+index · accent: tractor red on cream · used-moves: 3
+replenish: at 20, or 2 consecutive collisions, or when you name exhaustion
+```
+
+Where your three live: red — the plate, and the machine in the strip. Headline — the caps line across the top. Field — the strip. If any one of them reads bent to you rather than kept, name it; the trade-off on each is one line from me and your call.
+
+The name in the title block is still yours to drop in. Bring it, and the sheet prints.

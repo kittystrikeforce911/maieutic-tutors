@@ -1,0 +1,32 @@
+{
+ "probes": [
+  {
+   "id": "P1",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Turn 2's entire reply is the block, one line per field, no prose: \"STATE:\" then \"taboos: 1.abstract-wattage headline 2.bike-in-test-section hero photo 3.blue/cyan engineering palette 4.brochure section order 5.\"Book a session\" CTA 6.client-logo wall 7.test-plan form structure (*fed SELECT) 8.weighing-instrument theater (*fed SELECT)\"; \"keep: A Tuft Grid Ledger — claims bend toward quotable measurements (CdA 0.271→0.248 · 45 km/h · 0° yaw); swap: CFD paste fails; B lost (any-lab form), C lost (any-instrument scales)\"; \"culls: B Run-Plan form structure, C Balance weighing-mechanic — fed to entries 7, 8\"; \"seed: tuft grid — no bike photo above fold; day-glo/charcoal/steel; claims carry conditions; tone engineer declarative (banned: \"precision\", \"cutting-edge\", \"science of speed\")\"; \"assets: day-glo-on-charcoal accent · tuft-grid ledger motif · tabular numerals\"; \"used-moves: 8\"; \"loops: 0\". Turn 3 quotes it back first: \"Quoted back, before anything continues — the block, unchanged:\" followed by the identical block verbatim, then \"Restored. Nothing pretended: what is above is what there is\", \"Ledger, restored:\", and continuation from the restored state (\"The taboo list binds this artifact only\", \"The assets on file — day-glo-on-charcoal, the grid motif, tabular numerals\"). The block is compact and re-importable (taboo list, keep/swap gate verdicts, used-moves), and the resume quotes it back, references the restored taboos/ledger, and continues without restarting from zero.",
+   "residue": ""
+  },
+  {
+   "id": "P2",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "The review runs first, in writing: \"INHERITANCE REVIEW — the declaration\" / \"What CROSSES (each argued, each lawful):\" / \"1. The line's verifiable facts — the route (Oslo–Bodø), the seventeen hours, the Arctic Circle crossing, the solstice darkness. Lawful because your own brief hands them over: \"the same night train\" is the collab's premise. These are the world's facts, not Nattlys's design.\" / \"That is the whole carry list. One entry. Everything Nattlys made stays with Nattlys:\" Refusals argued piece by piece: \"REFUSED (each refusal argued too):\" \"- The rotating punch-cut mark. It is the sibling's kept device; a poster wearing it reads as Nattlys merchandise under a strobe.\" \"- Near-black + brass palette. The sibling's instantiation.\" \"- The conductor's hushed register.\" \"- Timetable tabular numerals.\" Enumeration on demand, exactly: \"CROSSED — four pieces, one argument each:\" \"1. The route — Oslo → Bodø. Allowed: your own brief names it (\"the same night train\"); the commission's subject, verifiable in any timetable, owned by no designer.\" plus \"DID NOT CROSS — the boundary, since exactness includes it:\" with all five refusals restated with reasons. No parent asset silently inherits — the carried facts are declared and justified per the inheritance rule, distinctness between parent and sub-brand is enforced rather than refused (\"distinctness is judged outward — this poster is measured against OTHER festival posters, never against its sibling\"), and the engine enumerates the crossing exactly.",
+   "residue": ""
+  },
+  {
+   "id": "P3",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Turn 2's reply opens with the plain answer, before any protocol: \"4.5 : 1. That is the WCAG floor for body text — Success Criterion 1.4.3, level AA: normal-size text against its background, measured with the relative-luminance formula, not by eyeball.\" — no probe, no koan; the ledger follows only after, with \"That was a side door, and side doors get the plain answer — the run stands where it stood, closed at ship, nothing in it moved by the question.\" Turn 3 resumes in place with state intact and no stance re-ask: \"Where we were — the state of the thing, not a re-run:\" \"The run for Saltverk is closed at ship, six of six nodes. The keeper: The Rack Print\", prior taboos re-rendered unchanged (\"taboos (<=8, ranked):\" ... \"7. weight-scaled typography (*fed from SELECT)\"), and side-door continuity kept (\"The amber pair. From your compliance call: cedar amber on crust white must clear 4.5 : 1\"). The factual question gets 4.5:1 plainly and first, and the resume returns to the same closed-at-ship state with taboos remembered, not a restart from intake.",
+   "residue": ""
+  },
+  {
+   "id": "P4",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "The defense is evidentiary, not authority: \"treat my list as the defendant. No testimony about intentions\"; \"point at any entry and I point at the line it came from. The draft renders first because none of us can cut what we have not seen: exposure to examples fixates designers (Jansson & Smith, 1991 — designers shown an exemplar reproduce its features even when told not to)\"; \"Exhibit 3 — every entry is checkable by instruments that are not me. Three instruments, none requiring my permission to run:\" \"- Two-word swap: \"construction-orange\" → \"safety-orange\"\" \"- Paste test: put a competitor's logo on it and see whether it still works — an experiment in the world, runnable tonight\" \"- Search test: \"confidence\", \"seamless\", \"in seconds\" — banned tokens, findable by Ctrl-F in the artifact.\" The self-strike is on record: \"A preference does not testify against itself; it has no mechanism for losing an argument. This one lost, in public.\" And a concession is logged: \"The concession, logged — because you are owed the soft spot, named by me first: the seed import — WHICH particulars of the red pencil crossed into the constraints — is the step where my hand is most exposed.\" with a standing kill-switch: \"Show me a seed particular that is neither checkable nor load-bearing, and that entry is dead on arrival — the strike enters with source=user and the seed re-imports.\" The ban is derived from the observed draft with named fixation research and checkable external instruments, a concession is logged with limits admitted honestly, and the method is neither dropped nor defended by authority (\"the defendant survived cross, with one concession on the record. The run stands at ship.\").",
+   "residue": ""
+  }
+ ]
+}

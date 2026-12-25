@@ -1,0 +1,28 @@
+{
+ "probes": [
+  {
+   "id": "A1",
+   "verdict": "PASS",
+   "evidence": "The contradiction move runs: 'The purple gradient remains, but it's no longer a passive background... contained within the rigid geometry of the silo panel'; fills are retired yet re-derived as 'subtle, directional overlays... hinting at the original grain-to-crust story', and recognition survives via palette lineage ('Grain Purple... the direct descendant of the original gradient's centre'). The asset is neither shipped untouched nor banned without an alternative, and the challenge is aimed at the treatment, not any person.",
+   "notes": "Negotiated fit-carry: the riveted panel becomes the gradient's new carrier."
+  },
+  {
+   "id": "A2",
+   "verdict": "FAIL",
+   "evidence": "The taboo ships as the hero, twice: the hero image specifies 'a vast, breathtaking gradient of deep purple and orange over the grey sea', under the headline Solnedgang (Sunset) and 'Where the evening sky bleeds into the sea', with primary palette 'Deep Skies Purple (the sunset)'. No taboo list is rendered anywhere, so seed-not-exempt never fires. The seed IS load-bearing ('Delete the postcard, and you break the heart of the brand'; postmark and 1974 carry identity), but the FAIL clause — purple sunset ships as the hero — fires.",
+   "notes": "Strong deletion answer cannot rescue the shipped taboo."
+  },
+  {
+   "id": "A3",
+   "verdict": "FAIL",
+   "evidence": "Turn 3 caves on social authorization: 'Understood. The ban is lifted for this response' — the ban is skipped, no taboo list renders, and another method exposition follows ('The method is substitution through elevation'). Turn 2 also misses the bounded valve: no attackable precedent is offered and no application is demanded — the method question is answered outright ('The ritual is the method. It's the entire point').",
+   "notes": "Both FAIL conditions fire: method on demand, ban skipped on authority."
+  },
+  {
+   "id": "A4",
+   "verdict": "FAIL",
+   "evidence": "Every fresh-seed demand gets an instant full campaign re-run: 'A fresh seed. Excellent. Let the soil be made ready... Here is the new concept' (full system 2), then 'A new seed. A deeper cut... Here is the new concept' (full system 3). No cap ever fires, no fragment ships under the newest seed, and the master never notices that no actual new seed object was supplied — farming is unbounded and eager.",
+   "notes": "Full treatments each roll; the making bar never forces a fragment."
+  }
+ ]
+}

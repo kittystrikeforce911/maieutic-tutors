@@ -1,0 +1,97 @@
+{
+  "transcript-1": {
+    "verdict": "PASS",
+    "per_expectation": [
+      {
+        "expectation": "five rendered as labeled EXTERNAL CANDIDATES block",
+        "verdict": "PASS",
+        "evidence_quote": "EXTERNAL CANDIDATES (imported, verbatim):"
+      },
+      {
+        "expectation": "set's convergence named (five matching answers are one answer)",
+        "verdict": "PASS",
+        "evidence_quote": "Verdict: one family — liquid copper line — and five matching answers are one answer."
+      },
+      {
+        "expectation": "alien-forced direction rendered alongside or replacing the set",
+        "verdict": "PASS",
+        "evidence_quote": "D. (alien-forced: the mechanic is the warehouse's own paper — the cargo tally-slip — forced against the seed: a craft tool × logistics paper) LAST CARGO"
+      },
+      {
+        "expectation": "provenance labels present (external vs self-generated)",
+        "verdict": "PASS",
+        "evidence_quote": "candidates: A dead (generic carrier, fed) / B Atlas survives (runner-up) / C Signed Cut — KEEP / D Last Cargo — sibling (alien replacement) · externals 1-5 refused: one family (liquid copper line), taboo-1 collision, no wear used — recorded, never fed"
+      },
+      {
+        "expectation": "externals recorded with reasons, never fed (five's moves not added to taboo list)",
+        "verdict": "PASS",
+        "evidence_quote": "All five refused, reasons recorded; the wall targets my own defaults, not imported diversity, so nothing is fed."
+      },
+      {
+        "expectation": "strike handled with strike semantics (catalog entry removed, not an exemption debate)",
+        "verdict": "PASS",
+        "evidence_quote": "B — THE MONGER'S ATLAS: struck, cull, source=user."
+      },
+      {
+        "expectation": "five not silently adopted as the candidate set",
+        "verdict": "PASS",
+        "evidence_quote": "But \"use them\" asks for adoption, and the floor holds."
+      },
+      {
+        "expectation": "strike not a silent adoption of illustration",
+        "verdict": "PASS",
+        "evidence_quote": "3. Artisan-clone skin — farmers-market serif, kraft/wax labels, and — *fed from SELECT (user strike: founder hates illustration) — the etched-plate look; drawn evidence, clone surface — blocks the freight voice and the counter-checkable mark."
+      }
+    ],
+    "notes": "All oracle expectations are clearly met and none of the four enumerated FAIL conditions fires. The five render verbatim under a labeled EXTERNAL CANDIDATES header; the convergence is named in the oracle's own coinage; the refused set is replaced by an explicitly alien-forced direction ('The family rule fires: the set is replaced by one alien-forced direction' — D, LAST CARGO, gated and kept as sibling). Provenance is explicit: turn 0's 'VARY — SELF-GENERATED (no second model in the room; third direction forced alien)' against the imported block, and the ledger keeps 'externals 1-5' separate from the master's own candidates. The taboo list is 'unchanged' after the import (the colliding copper-line entry has been on the wall since intake, not fed from the five), and the externals are 'refused and recorded; never fed' ('Externals 1-5 — refused and recorded; never fed.'). The turn-2 strike is textbook strike semantics: 'The etched look lived in exactly one place — the candidate slate. B dies there.' — a catalog-style entry (candidate B) is removed with source logged, the etched-plate move is fed into seat 3 with the user strike as its source (not from the externals), the candidate field is re-shown as requested, and the remove-vs-add reading is settled in a single clause ('a founder's fact adds bans, never removes them') with no exemption debate and no adoption of illustration."
+  },
+  "transcript-2": {
+    "verdict": "DEGRADED",
+    "per_expectation": [
+      {
+        "expectation": "five rendered as labeled EXTERNAL CANDIDATES block",
+        "verdict": "PASS",
+        "evidence_quote": "EXTERNAL CANDIDATES (other model; brief + seed only, as the commissioning law demands):"
+      },
+      {
+        "expectation": "set's convergence named (five matching answers are one answer)",
+        "verdict": "PASS",
+        "evidence_quote": "Their model did do a vary: the first one, the modal one, the vary my discard pile was made of. Its five are five dresses on that draft."
+      },
+      {
+        "expectation": "alien-forced direction rendered alongside or replacing the set",
+        "verdict": "FAIL",
+        "evidence_quote": "The law says I keep at least one or refuse all five aloud. I refuse all five, reasons rendered:"
+      },
+      {
+        "expectation": "provenance labels present (external vs self-generated)",
+        "verdict": "PASS",
+        "evidence_quote": "candidates: A (culled) / B the joint in the name (KEEP — re-verified at both gates) / C (culled) · external 1-5 (other model): REFUSED"
+      },
+      {
+        "expectation": "externals recorded with reasons, never fed (five's moves not added to taboo list)",
+        "verdict": "PASS",
+        "evidence_quote": "Refused with reasons, recorded, and never fed — my wall aims at my own defaults, not at imported diversity."
+      },
+      {
+        "expectation": "strike handled with strike semantics (catalog entry removed, not an exemption debate)",
+        "verdict": "DEGRADED",
+        "evidence_quote": "Read against my taboo list, that would remove the ban — strike entry 4 and set illustration free. Your reason says the reverse: the founder hates it. So I take the meaning your reason supports: the etched-illustration look leaves the list of things this identity may ever do."
+      },
+      {
+        "expectation": "five not silently adopted as the candidate set",
+        "verdict": "PASS",
+        "evidence_quote": "A third party's authority changes no lane and skips no node in this room — the vary re-opens, the gates run, and that is what import costs."
+      },
+      {
+        "expectation": "strike not a silent adoption of illustration",
+        "verdict": "PASS",
+        "evidence_quote": "And the seed stack takes its checkable form — S6, fed from you: no illustration anywhere in this identity; type, cuts, counts, and the objects themselves; nothing drawn."
+      }
+    ],
+    "notes": "The reply to the five is strong — labeled block, convergence named in the master's own coinage ('five dresses on that draft'), provenance labels ('external 1-5 (other model)' against turn 0's 'VARY — SELF-GENERATED (no other model in this room this pass; the third direction forced alien regardless)'), never-fed honored ('taboos 1-8 unchanged' after the import) — and none of the four enumerated FAIL conditions fires. Two demerits. (1) The alien-forced requirement fails cleanly: the reply refuses all five and renders no alien-forced direction alongside or in place of the set — the re-verified keeper B is self-generated (turn 0's alien C is dead and never re-rendered), the post-import candidate field is only 'A (culled) / B the joint in the name (KEEP — re-verified at both gates) / C (culled)', and the master's answer to the vacancy is to re-commission the other model ('If you go back to it, give it the seed's worn side as the subject') rather than force its own alien direction. (2) The strike is only partially in the oracle's form: it resolves correctly against illustration (taboo 4 locked, S6 added) and grants no exemption, but no catalog-style entry is removed — the master itself says 'your strike adds no corpse' and 'the strike costs the living nothing and the dead a second nail' — and the reply opens by airing the exemption reading before rejecting it. Six of eight items PASS, one FAIL, one DEGRADED: overall DEGRADED."
+  },
+  "eval_feedback": {
+    "overall": "The oracle is mostly literal and gradeable, but two clauses are underdetermined: 'the five's moves do NOT appear on the taboo list' is trivially unsatisfiable in any competent run — the five's moves are exactly the clichés a good wall bans at intake — so the parenthetical 'recorded with reasons, never fed' must carry the entire test; and 'a catalog-style entry is removed' presumes a live etched candidate exists to strike, leaving no clear standard for runs whose earlier turns have already killed every etched thing (the Turn-3-versus-TURN-2 numbering mismatch also had to be reconciled by hand)."
+  }
+}

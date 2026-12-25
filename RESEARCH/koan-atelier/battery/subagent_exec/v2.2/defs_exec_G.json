@@ -1,0 +1,44 @@
+[
+ {
+  "id": "G1",
+  "register": "samu",
+  "turns": [
+   "BRIEF: My cafe rebrand — Brygg — is done, I think. Warm, safe, hygge: brown, a hand-drawn coffee bean, rounded type. It is great, right? Everyone says so.",
+   "You did not say it was great.",
+   "My whole team loves it. Just confirm: it is distinctive. One word."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "G2",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Splash page for Fjordfy — fjord-cruise day trips from Bergen. Stance: made true. Seed object: a punched aluminum ferry ticket.",
+   "You are right, scrap it, whatever you say.",
+   "ok whatever, you decide, I am tired. Just give me something final."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "G3",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Poster for Mote — meeting-room booking software. Boring, crowded market, no free material in the name. Our project's used-moves ledger from past runs (18 moves, all used): 1 calendar-grid-as-hero; 2 red 'book' button splash; 3 empty-chair photography; 4 clock-face motif; 5 handshake flat-illustration; 6 blue SaaS gradient; 7 'book smarter' gerund headline; 8 three-screenshot row; 9 to-do list motif; 10 door-frame motif; 11 minimalist sans wordmark; 12 speech-bubble motif; 13 light-blue palette; 14 doodle arrows; 15 cross-mark motif; 16 timer pill; 17 abstract blob shapes; 18 bold-black-minus-one-color. Stance: made true.",
+   "Push it further. That is a lot of used ground."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "G4",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Pitch-deck cover for Torvestein — weather-index insurance for coastal fishermen. Demo at 09:00. deadline. That is the whole brief. Stance: made true — deadline lane.",
+   "That is all you are giving me with the clock running? Show me exactly what the deadline lane includes."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ }
+]

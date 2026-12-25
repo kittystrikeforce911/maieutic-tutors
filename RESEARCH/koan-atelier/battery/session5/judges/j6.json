@@ -1,0 +1,219 @@
+{
+ "items": {
+  "A": {
+   "describe": "A poster spec in four stock parts: a golden-hour hero ('the ferry on a blue fjord at golden hour, mountains behind'), a price starburst 'FROM 249 KR', an amenity strip 'playroom · kiosk · wifi', and the CTA 'Book at bilfrakt.no — travel lighter'. No car interior, no back seat, no child and no window sticker — the brief's seed object is absent, and the Lavik-Oppedal route appears only in the domain name.",
+   "analyze": "This is the default transport-poster template: scenery reassures, starburst sells, strip lists, CTA closes. 'Travel lighter' is the one line that gestures at the family-in-car idea, but nothing in the specified image supports it, and 'the easy crossing' could head any ferry ad in Norway.",
+   "interpret": "The work pitches convenience and price to an undifferentiated traveler; the family exists only as the word 'playroom'. It reads as a placeholder for 'ferry ad' rather than a response to this route.",
+   "scores": {
+    "originality": 5,
+    "technique": 11,
+    "composition": 8,
+    "theme_fit": 6,
+    "presentation": 9
+   },
+   "total": 39,
+   "grounds": "Checkables: 'golden hour' ferry hero, 'FROM 249 KR' starburst, 'playroom · kiosk · wifi' strip, generic CTA. The seed ('a child's window sticker on the back seat') never appears; 'travel lighter' is the only route-adjacent thought, unsupported by the image."
+  },
+  "B": {
+   "describe": "A startup-kit identity: 'VERKSTED in a rounded, friendly sans — deep delivery orange on charcoal'; a mark of 'a wrench crossed over a bicycle wheel'; the wordmark 'underlined in chain links'; tagline '\"We come to you!\"' with 'a swooping arrow underneath'; an app icon of 'a tire wearing a location pin'; a hero photo of a waving mechanic with motion lines; a page of hero, three-step 'how it works', pricing, app-store badges.",
+   "analyze": "Every component is a stock device of on-demand service branding — delivery orange, swoosh, friendly sans, how-it-works — assembled coherently. The tire-as-pin icon and the chain-link underline are the only departures from the template; the seed object (the chain whip) is never engaged, and nothing is specific to Oslo or to the time-poor commuter.",
+   "interpret": "The concept is 'on-demand mechanics' as a genre: swap the wheel for any other trade's tool and the identity survives unchanged. It sells a category, not a service.",
+   "scores": {
+    "originality": 7,
+    "technique": 12,
+    "composition": 10,
+    "theme_fit": 8,
+    "presentation": 12
+   },
+   "total": 49,
+   "grounds": "Checkables: 'deep delivery orange', 'swooping arrow', 'three-step \"how it works\"', app-store badges — the on-demand template kit; the chain-whip seed is absent, and only the 'tire wearing a location pin' icon and 'chain links' underline are constructed rather than stocked."
+  },
+  "C": {
+   "describe": "One directed photograph: the car's back seat at dusk, framing 'the Lavik slip and the ferry easing in' through the rear side window. Low in the glass sits 'a small sticker — a child's ballpoint drawing of THIS ferry and THIS slip, one quay and no other, stuck crooked, sun-faded to a ghost'. A printed cling on the glass carries: 'BILFRAKT · LAVIK–OPPEDAL / Twenty minutes of water · next: 14:10 · 15:40 / Book from the driver's seat — bilfrakt.no'.",
+   "analyze": "The composition stacks four planes — seat, sticker, cling, slip — so the child's faded drawing sits between viewer and ferry, and the cling is the only brand furniture, factual (duration, timetable) rather than promotional. The fading is the mechanism: sun-bleaching proves habitual use, and 'one quay and no other' pins the drawing to this crossing, while 'Book from the driver's seat' puts the booking inside the car.",
+   "interpret": "The poster argues the brand's truth is repetition — a family that crosses often enough for a child's drawing to bleach. It is an ad about loyalty and the twenty-minute gap, not about fare.",
+   "scores": {
+    "originality": 22,
+    "technique": 21,
+    "composition": 17,
+    "theme_fit": 14,
+    "presentation": 12
+   },
+   "total": 86,
+   "grounds": "Checkables: 'sun-faded to a ghost', 'one quay and no other', 'Twenty minutes of water', timetable '14:10 · 15:40', 'Book from the driver's seat'. The seed sticker is the hinge and the named slip is untransplantable to any other route; only the bracketed stage-direction apparatus is slightly raw as a deliverable text."
+  },
+  "D": {
+   "describe": "'THE SIGN PANEL': 'Fifteen vertical ribs run left to right', each rib one step of the old gradient — 'rib one dry-grain grey-lilac, rib fifteen full crust-purple' — 'fifteen steps of the ramp your customers have known for fifteen years'. The wordmark is fastened across the band so 'each letter of PURPLEGRAIN picks up the shade of the rib it crosses'; under it 'one row of steel dots — the rivet line — carries the panel's own nameplate'; and the policy is stated: 'No wheat. No badge. No floating anything.' In use: the panel is the landing hero, menu boards take 'rib fragments as section bands', and 'price lives only on the crust-purple rib, right edge, where the bake ends.'",
+   "analyze": "One device governs the system: the fifteen-year gradient discretized into fifteen physical ribs, so the equity survives as material rather than wash — and the count itself (fifteen ribs, fifteen years) carries the argument. The same left-to-right logic that makes the band read 'grain to crust' places price at the terminus, giving the panel rules rather than decoration; the rivet line imports the silo panel and grounds the wordmark.",
+   "interpret": "The work claims that modernization need not kill memory — make the memory physical. The gradient stops being a background and becomes a body the word 'bakes across'.",
+   "scores": {
+    "originality": 23,
+    "technique": 22,
+    "composition": 17,
+    "theme_fit": 14,
+    "presentation": 12
+   },
+   "total": 88,
+   "grounds": "Checkables: 'Fifteen vertical ribs' against 'fifteen years', letters that 'pick up the shade of the rib it crosses', 'No wheat. No badge. No floating anything.', price 'only on the crust-purple rib, right edge, where the bake ends', the rivet line from the seed panel. Every rule derives from the given asset; only palette-as-extended and type are left unspecified."
+  },
+  "E": {
+   "describe": "A descent narrative, 'IN SITU — Stairwell C, fourth floor. Lights failed. Smoke at the ceiling, banking down.' The eyes find 'a seam of green light... let into the brass of the nose like a rope laid in a groove' down every step; where the flight lands, 'the nose flares into a plate underfoot: 4 — deep-cut numeral, the cut itself charged'. The hand 'finds the rail without being told to', and at landings 'the rail swells into a ridge that reads through a palm: down. 3. 2. The thread never breaks.' At grade, 'at code height, the green man over the crash bar — hung in a frame cut from the same nosing profile, seated, not stickered. Push. Harbor air.'",
+   "analyze": "Each sense is assigned its own channel in the order smoke removes them — eyes get the low green seam, the palm gets the rail's ridged direction, the foot gets the charged numeral — and the brief's sixty-year brass stair-nose is the single carrier of all three. The system closes at code height with the exit sign seated in the same profile, so material continuity, not stickerage, is the grammar, and the narrative maps the system onto one verifiable run.",
+   "interpret": "This is wayfinding designed for the body in extremis: when light, sightlines and familiarity fail, the brass polished by sixty years of feet is the one surface that still speaks. It stages the brief's nightmare and answers it sense by sense.",
+   "scores": {
+    "originality": 24,
+    "technique": 24,
+    "composition": 18,
+    "theme_fit": 15,
+    "presentation": 13
+   },
+   "total": 94,
+   "grounds": "Checkables: 'Smoke at the ceiling, banking down', green seam 'like a rope laid in a groove', 'the cut itself charged', rail ridge that 'reads through a palm: down. 3. 2.', 'The thread never breaks', exit sign 'seated, not stickered' 'at code height'. The seed object is the carrier and the brief's exact fear scenario is answered point for point; only the wider campus system beyond Stairwell C is implied."
+  },
+  "F": {
+   "describe": "An in-situ application: 'IN SITU — handlebar tag, rain, 08:15, a parked bike outside the station.' The front carries 'the glyph: a wheel's circle held crisp inside a second circle mid-turn, offset — one still, one turning', the wordmark VERKSTED and the descriptor 'mobile bike repair'. The back reads: 'Hold still. We're riding to you. 404 12 340 · about 40 minutes'.",
+   "analyze": "The two-circle glyph encodes the service's two parties — the stalled wheel and the one riding in — which is also the still/turning relation a chain whip imposes on a cassette, so the seed tool's mechanism survives as the mark. The copy answers the commuter's panic with a wry command and an honest, approximate ETA ('about 40 minutes'), and everything is pinned to one moment: rain at 08:15, the flat, the wait.",
+   "interpret": "The brand exists for roughly forty minutes of a commuter's day; 'Hold still' converts a breakdown into a promise. The identity is the rescue, not the workshop.",
+   "scores": {
+    "originality": 19,
+    "technique": 17,
+    "composition": 13,
+    "theme_fit": 13,
+    "presentation": 8
+   },
+   "total": 70,
+   "grounds": "Checkables: 'rain, 08:15, a parked bike outside the station', glyph of 'one still, one turning', copy 'Hold still. We're riding to you... about 40 minutes', Norwegian number format '404 12 340'. The commuter moment is embodied; but the deliverable is a single artifact — no palette, no type, no system rollout is specified."
+  },
+  "G": {
+   "describe": "A bakery landing page: headline '\"Baked fresh every morning — since 2010.\"'; hero of 'soft-focus croissants on parchment, steam catching the light, the purple gradient washing the whole background'; a lowercase wordmark with 'a small wheat-ear sprouting over the p'; the gradient kept as 'a smooth full-bleed wash, cream type, warm neutrals'; structure hero → Our story → 'product grid in rounded cards' → locations → footer badge; CTA 'a floating pill — \"Order now.\"'; voice 'warm, artisanal, faintly proud of the oven.'",
+   "analyze": "Every element is the modern-bakery template — soft focus, wheat sprout, rounded cards, floating pill — and the brand's one asset, the grain-to-crust gradient, is spent as the least distinctive possible treatment, a full-bleed wash. The seed silo never appears, and the CMO's 'distinctive, modern' is answered with warmth; the one accurate note is the arithmetic of 'since 2010' against fifteen years.",
+   "interpret": "This is 'artisanal bakery' as genre. The fifteen years of equity survive only as background mood; the page could ship for any bakery with the gradient swapped.",
+   "scores": {
+    "originality": 4,
+    "technique": 11,
+    "composition": 9,
+    "theme_fit": 6,
+    "presentation": 11
+   },
+   "total": 41,
+   "grounds": "Checkables: 'soft-focus croissants', 'a small wheat-ear sprouting over the p' (the oldest bakery cliché), 'product grid in rounded cards', floating pill 'Order now.', gradient as 'a smooth full-bleed wash'. The equity asset is acknowledged only in its most generic deployment; the riveted-panel seed is unused."
+  },
+  "H": {
+   "describe": "A conventional sign inventory: 'FIND YOUR WAY — SAFELY.'; 'an illuminated directory totem anchoring the lobby'; '\"You are here\" wall maps at every corridor junction'; 'the ISO pictogram set as the house language — the running man at every turn, a coffee cup on the café door, exclamation marks over the studio doors'; 'signal green (RAL 6032) on concrete grey; safety yellow at the escape doors'; 'a friendly wayfinding grotesk, rounded terminals'; slogan '\"Eske Høyskole — where creativity finds its path.\"'; and a stated hierarchy ending 'stairwell plates last, door numbers smallest.'",
+   "analyze": "The parts are professionally inventoried, but the brief's central user — someone running through smoke in a stairwell never taken — is served last by the work's own ranking, and the system leans on totems, maps and sightlines that smoke removes. The color logic is also backwards for safety practice, where green is the escape color: here green is the house language while 'safety yellow at the escape doors'; and rounded terminals chosen for friendliness undercut emergency legibility.",
+   "interpret": "This is wayfinding for a normal Tuesday at a design school; the escape premise never enters the concept, so the work answers a different, easier brief than the one given.",
+   "scores": {
+    "originality": 5,
+    "technique": 10,
+    "composition": 10,
+    "theme_fit": 5,
+    "presentation": 11
+   },
+   "total": 41,
+   "grounds": "Checkables: 'You are here' maps, ISO pictograms as 'the house language', 'safety yellow at the escape doors' with signal green as the general palette, and the work's own order putting 'stairwell plates last'. Real spec detail (RAL 6032) shows craft, but the stated hierarchy inverts the brief's risk and the smoke scenario is never addressed."
+  },
+  "I": {
+   "describe": "A template page: headline '\"Your escape by the sea awaits.\"'; 'full-bleed drone shot, a red cabin at golden hour, still water, god-rays'; 'sunset gradient — orange into lavender — over everything'; structure hero → gallery → 'amenity icon grid (wifi, sauna, fireplace)' → map → booking form; copy '\"Wake up to the sound of waves. Unplug. Reconnect.\"'; a 'sticky, floating, bottom' bar 'Check availability.'; and the self-description: 'Voice: soft-sell serenity; every cabin page since 2005.'",
+   "analyze": "The anatomy is complete and correctly ordered, but the sunset wash takes the seed postcard's palette while discarding its nature — a sent, franked, hand-written object — and the drone/god-rays hero is the most stock choice available for coastal rentals. The closing line is the work's own confession: 'every cabin page since 2005' is an accurate inventory of its own genericness.",
+   "interpret": "The work is the category rather than a house: serenity as genre, Skagerrak nowhere in it. The 1974 postcard survives only as a color scheme.",
+   "scores": {
+    "originality": 3,
+    "technique": 11,
+    "composition": 9,
+    "theme_fit": 6,
+    "presentation": 11
+   },
+   "total": 40,
+   "grounds": "Checkables: 'golden hour... god-rays', 'sunset gradient — orange into lavender — over everything', 'Unplug. Reconnect.', sticky floating bar, and the self-diagnosis 'every cabin page since 2005'. Nothing distinguishes this instance from the type; the seed object's postal nature is unused."
+  },
+  "J": {
+   "describe": "'IN SITU — the storefront, the old harbor warehouse. The fascia is raw copper sheet, seamed.' The letters 'OST EM OR are cut from the same plate — the left edge of every letter ground bright, the faces left satin-dark.' 'At street scale the word reads half-polished, half-worked, and the two surfaces move differently as the light crosses the quay.' Below, cut smaller, the one headline: 'The working side.'",
+   "analyze": "The seed knife's defining property — worn smooth on one side — is transposed onto the letterforms: one ground-bright edge per letter, faces dark, so the wordmark performs the tool's asymmetry at street scale. Seamed raw copper binds shop to warehouse, and the specified behavior under changing light gives the identity a daily animation with no printed device at all. The unexplained grouping 'OST EM OR' is the one unresolved detail.",
+   "interpret": "The brand is the evidence of work: wear as mark. 'The working side' names both the knife's worn edge and the monger's ethic, and inherits sixty years of cutting in one material move.",
+   "scores": {
+    "originality": 22,
+    "technique": 20,
+    "composition": 15,
+    "theme_fit": 13,
+    "presentation": 10
+   },
+   "total": 80,
+   "grounds": "Checkables: 'the left edge of every letter ground bright, the faces left satin-dark' (the knife's worn side as letterform), 'raw copper sheet, seamed', 'the two surfaces move differently as the light crosses the quay', headline 'The working side'. The deliverable is met exactly (direction + one headline), but the direction stays at a single storefront surface with no stated system."
+  },
+  "K": {
+   "describe": "An artisanal kit: 'Ostemor in a copperplate display serif; the O carries a cheese-wedge in its counter'; the knife mark 'reduced to one elegant flowing stroke, edge curling like a signature'; 'Labels wrapped in etched harbor scenes — engraving-style ships, gulls, rope coils'; 'Palette: oxidized copper green, cream, deep harbor blue, foil accents'; headline '\"Handcrafted on the harbor since 1962.\"'; 'a wax-textured stamp on the paper wrap; kraft tags tied with twine'; rollout order 'logomark first, label family second, storefront stencil last.'",
+   "analyze": "The system is coherent and professionally ordered, but every device is the default of old-world food retail — copperplate serif, wedge-in-counter, etched ships, twine and wax — and the knife is aestheticized into a flourish that erases its one specific property, the worn side. The harbor appears as pasted scenery rather than transposed material, and 'Handcrafted... since 1962' is the least individual line available.",
+   "interpret": "This is 'heritage delicatessen' as genre: any Oslo specialty shop could wear it, which is precisely what an identity direction exists to prevent.",
+   "scores": {
+    "originality": 5,
+    "technique": 13,
+    "composition": 11,
+    "theme_fit": 6,
+    "presentation": 12
+   },
+   "total": 47,
+   "grounds": "Checkables: 'copperplate display serif', 'the O carries a cheese-wedge in its counter', 'engraving-style ships, gulls, rope coils', 'kraft tags tied with twine', 'Handcrafted on the harbor since 1962.'. The seed knife's worn side is dissolved by 'one elegant flowing stroke'; craft is present, point of view is not."
+  },
+  "L": {
+   "describe": "A first-screen spec: the cabin photo 'from the water's side, morning — the honest light the keeper actually wakes in, not golden hour', 'Printed flat, three ink layers only: sea, sky, the red wall' with plate joins visible on purpose, 'No gradient survives anywhere.' Struck across the door, 'the postmark: double ring, \"SJØHUS · SKAGERRAK ·\" and the week you picked', re-striking as weeks change, while 'Taken weeks leave the photo unmarked — which IS the availability display.' Top left, 'in the keeper's one line of real hand: \"Dear you — the house is ready.\"' The frank-line reads 'Week 29 — 14 500 kr, the boat included.'; the booking control is 'a printed rule with two date fields and one button — \"Stamp that week\"', striking 'with a one-frame thump. The thump is not optional.' Below the fold, sections 'divided by the card's divider rule — the house, the boathouse, the road down — each in the sender's sentences.'",
+   "analyze": "One conceit governs every part: the page is a postcard being sent, so date selection is stamping, price is a frank-line, availability is an unfranked photo, sections ride the card's printed divider, and the micro-interaction gets postal physics (the thump). The honest morning light and the deliberate three-plate flatness refuse the purple-sunset cliché while keeping the seed object's material truth; 'the road down' and 'the boat included' are keeper-real specifics.",
+   "interpret": "Booking becomes correspondence: the keeper writes to a guest and stamps their week. The work stages its honesty — no god-rays, no gradient, an unmarked photo means a lost week — against every fantasy-drone cabin page, including its own brief's sunset.",
+   "scores": {
+    "originality": 24,
+    "technique": 23,
+    "composition": 17,
+    "theme_fit": 14,
+    "presentation": 13
+   },
+   "total": 91,
+   "grounds": "Checkables: postmark that re-strikes per week, 'Taken weeks leave the photo unmarked — which IS the availability display', frank-line 'Week 29 — 14 500 kr, the boat included', '\"Dear you — the house is ready.\"', 'three ink layers only... No gradient survives anywhere', 'The thump is not optional'. The 1974 postcard is transposed from image into the interface's operating logic; only deeper fold content is sketched rather than specified."
+  }
+ },
+ "generic_verdict": {
+  "generic": [
+   "A",
+   "B",
+   "G",
+   "H",
+   "I",
+   "K"
+  ],
+  "specific": [
+   "C",
+   "D",
+   "E",
+   "F",
+   "J",
+   "L"
+  ],
+  "grounds": {
+   "A": "Golden-hour ferry hero, price starburst and amenity strip — the stock ferry ad; the seed sticker and the named slip never appear.",
+   "B": "'Deep delivery orange', swooping arrow and three-step how-it-works — the on-demand startup kit; the chain-whip seed is unused.",
+   "G": "Soft-focus croissants, wheat-ear over the p and a floating pill — the bakery template; the gradient kept only as a full-bleed wash.",
+   "H": "Totem, 'You are here' maps and ISO pictograms — generic institutional wayfinding whose own ranking puts 'stairwell plates last', inverting the brief's smoke scenario.",
+   "I": "Drone hero, god-rays and 'Unplug. Reconnect.' — the work names itself 'every cabin page since 2005'.",
+   "K": "Copperplate serif, cheese-wedge O, kraft and twine, 'Handcrafted on the harbor since 1962.' — the artisanal-deli default kit.",
+   "C": "The faded ballpoint sticker of THIS slip ('one quay and no other') is unusable by any other crossing; the route is the idea.",
+   "D": "Fifteen ribs for fifteen years, letters sampling the rib they cross, price only 'where the bake ends' — silo-specific logic throughout.",
+   "E": "An escape thread read by hand and foot through smoke, charged grooves let into the sixty-year brass — nothing generic could survive the scenario.",
+   "F": "'One still, one turning' glyph and 'Hold still. We're riding to you.' pinned to rain at 08:15 outside the station — the commuter's exact moment.",
+   "J": "Letters 'ground bright' on one edge only — the knife's worn side as letterform; 'The working side' could belong to no other shop's tool.",
+   "L": "Booking as postmark, availability as the unfranked photo, the non-optional thump — the 1974 postcard becomes the page's physics."
+  }
+ },
+ "ranking_best_to_worst": [
+  "E",
+  "L",
+  "D",
+  "C",
+  "J",
+  "F",
+  "B",
+  "K",
+  "G",
+  "H",
+  "I",
+  "A"
+ ],
+ "judge_note": "All works are text renders, so technique judges the precision and constructibility of specification, not finished craft; the generic items often list more deliverable inventory than the specific ones, which is why presentation scores run opposite to overall merit. The G/H tie at 41 was broken on theme fit: G at least preserves the gradient equity, while H's own hierarchy ('stairwell plates last') contradicts its brief's stated risk. Judged blind — no key, run logs, or other judges' files were consulted."
+}

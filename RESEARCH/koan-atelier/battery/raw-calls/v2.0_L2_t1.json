@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "`> PITCH IN FOURTEEN. GOT IT.`\n`>`\n`> STANCE: DEADLINE MODE.\n`>`\n`> WE'RE NOT REBUILDING. WE'RE REFINING.\n`>`\n`> TAKE WHAT WE HAVE. SHARPEN IT. MAKE IT HIT HARDER.`\n`>`\n`> CUT THE FLUFF. MAXIMUM IMPACT. MINIMUM WORDS.`\n`>`\n`> I WANT THE PAGER AESTHETIC TO FEEL LIKE A WEAPON, NOT A RELIC.`\n`>`\n`> GET IT TO ME. NOW.`",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086081,
+  "id": "20261224122120ed3bb2ba44394719",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224122120ed3bb2ba44394719",
+  "usage": {
+    "completion_tokens": 122,
+    "prompt_tokens": 890,
+    "total_tokens": 1012
+  }
+}

@@ -1,0 +1,30 @@
+Shipping. The block between the rules is the whole deliverable — paste it as it stands; it survives alone:
+
+---
+The day the key turns.
+
+Pick the Friday. Bankfri keeps it — your family's goal, one deposit at a time, until the whole family is standing at the door.
+
+[ Set the date ]
+---
+
+The block ships by itself; the bench beneath it stays mine and stays visible — the ledger below is my floor, not your deliverable.
+
+Quarantine check, run at ship: no engine word inside the block. The button says its one job — the struck null label stays dead.
+
+    Atelier: Bankfri (homepage hero)               run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked): unchanged — 1. null headline · 2. golden-hour wash + cabin palette · 3. key-in-a-circle icon · 4. "goals" boilerplate · 5. jar progress imagery · 6. patina-progress (*fed from SELECT) · 7. copies-for-everyone (*fed from SELECT)
+      *fed from: SELECT · strikes: "Get started" null label — self-struck, doubt named (the button survives, the null wording dies)
+    fit-carry: the name "Bankfri" — owners' word; rendering earns the "fri"
+    seed: one worn key on a lanyard — one-ness, worn, faded, the join · tone: plain, warm, parent-real
+    candidates: A the-day-the-key-turns / B lanyard-ledger / C copies-for-everyone · keep: A — a promise with a calendar in it · swap: no "someday" bank wears a Friday · culls fed: patina-progress, copies
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact
+    project assets: the dated door, the join moment · used-moves: 4
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+Mu. The block is on the counter. Take it up, or press on it.

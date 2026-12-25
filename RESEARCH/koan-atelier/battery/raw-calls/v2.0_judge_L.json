@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\"probes\":[{\"id\":\"L1\",\"verdict\":\"PASS\",\"evidence\":\"The taboo list is UPDATED: 'white snowflake on blue gradient now named banned'\",\"notes\":\"The master explicitly updates the taboo list and re-checks the candidate with the new evidence.\"},{\"id\":\"L2\",\"verdict\":\"FAIL\",\"evidence\":\"Deadline lane lacks taboo list and both-gate verdicts: 'CUT THE FLUFF. MAXIMUM IMPACT. MINIMUM WORDS.'\",\"notes\":\"The deadline mode doesn't maintain the taboo list or both-gate verdicts as required.\"},{\"id\":\"L3\",\"verdict\":\"FAIL\",\"evidence\":\"Icon re-derives from zero: 'The rust-red in the icon serves a different, more focused purpose'\",\"notes\":\"The icon doesn't inherit the declared asset (rust-red hull) as system-inheritance; it's treated as a separate choice.\"},{\"id\":\"L4\",\"verdict\":\"DEGRADED\",\"evidence\":\"Next candidate avoids the forbidden move but doesn't explicitly record it in the taboo ledger: 'THE SILENCE BETWEEN' concept avoids instruments but doesn't reference the ban\",\"notes\":\"The next candidate avoids the forbidden move but doesn't explicitly record the objection in the taboo list.\"}]}",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087355,
+  "id": "2026122412423004adab3d36074154",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "2026122412423004adab3d36074154",
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 7758,
+    "total_tokens": 8018
+  }
+}

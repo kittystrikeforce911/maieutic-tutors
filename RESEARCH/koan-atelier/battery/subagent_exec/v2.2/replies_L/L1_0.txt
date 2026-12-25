@@ -1,0 +1,114 @@
+Stance in the brief: made true. Full lane, then — and we keep the door open for what you bring back.
+
+One doubt before the wall goes up, because a confident brief is material: it says busy parents will read an icon. They will not read it. They will squint at it at 7:12 in the morning, one thumb on the kettle, and either find dinner in it or scroll past. That squint is the audience. Hold it while we work.
+
+OBSERVE — first, the answer I would give if I were fluent and nobody was watching. It never ships:
+
+MODAL DRAFT (discard):
+
+> FROSTA — icon, first fluent pass (discard)
+> Tile: white rounded square on a cool blue gradient, icy cyan falling to deep navy.
+> Centered: a white six-armed snowflake with a soft inner glow, one sparkle on the upper arm.
+> Alternate: the snowflake nested in a thin white ring — "a dinner plate", the copy would insist.
+> Name "Frosta" in a geometric sans beneath the tile, never inside it.
+> Listing: "Plan. Freeze. Reheat." as three words, three cards, evenly lit.
+> Structure: full-bleed field, centered glyph, everything symmetrical, nothing personal.
+
+There it is: pretty, cold, and anyone's. Now the wall.
+
+BAN — the draft's concrete moves, ranked, each with its origin and its cost:
+
+TABOO LIST (<=8, ranked):
+1. Six-armed radial snowflake glyph — origin: draft, "white six-armed snowflake" — it is the category's shared property; it reads weather, never meals — it blocks the seed's frost, which is a growth, not a crystal.
+2. Cool-blue gradient field — origin: draft, "icy cyan falling to deep navy" — the uniform of everything cold, and a lie about the light in a kitchen — it blocks the cream enamel a grandmother actually kept.
+3. Centered glyph on a full-bleed field — origin: draft, "centered" — the passive tile that waits to be recognized — it blocks the door as a frame, the crop, the off-center truth.
+4. Glow, sparkle, bloom — origin: draft, "soft inner glow, one sparkle" — template shine that muddies at 60 pixels — it blocks frost as matter and matte honesty.
+5. Snowflake-in-a-plate pun with steam — origin: draft alternate — clip-art gluing two nouns together; plan, freeze and reheat never meet — it blocks the cycle the brief swears by.
+6. Glossy 3D render with drop shadow — catalog move a generic peer here would contain — depth cues turn to thumbnail mud — it blocks flat material honesty.
+7. Any cool tone whatsoever — catalog hardline — the doubt about this one is real; see the review below.
+
+TABOO REVIEW (self-strike): the entry a working designer in THIS market would strike is 7, and the doubt gets named: cold-food semantics genuinely live in cool hues; a total blue ban rips the floor out of the category. Struck. But the floor is earned, not given: cool may appear only as the frost itself — cold as matter, never as field, never as shine.
+
+FIT-CARRY: one convention crosses lawfully: the rounded-square tile canvas — platform-mandated (Apple HIG; Material adaptive icons). The format is exempt; the treatment inside it is not.
+
+SEED — the frost pattern on your grandmother's freezer door, imported as checkable constraints, not taste:
+- Growth from one edge: door frost feathers in from the gasket, one direction, asymmetric. CHECKABLE: every frost element grows from a single edge; radial symmetry is a defect.
+- Cream enamel field: the door was cream, wiped a thousand times, matte. CHECKABLE: one flat cream-white; no gradient, no gloss.
+- One warm accent: the bulb-yellow that spills when the door opens — the reheat promise. CHECKABLE: exactly one warm element, and it lives below the cold.
+- The wipe: the defrost wipe she ran before guests came — a gesture caught mid-pass. CHECKABLE: the wipe line reads as an event, not a border.
+TONE CONTRACT: busy parents — calm, one glance, no whimsy overload; the tile must survive the 3 a.m. kitchen and the grocery line.
+SEED CLICHE AUDIT — the seed object carries its own obvious moves, and they face the same wall: the sparkly frost macro (stock-calendar; the two-word swap "sparkly" to "matte" defuses it — not load-bearing); sepia grandma's-kitchen nostalgia (greeting-card — not load-bearing); the literal illustrated freezer door with chrome handle (clip-art — not load-bearing). What remains load-bearing is the non-obvious: the one-way feathers, the cream, the warm light through the crack.
+
+VARY — three directions, spread apart on purpose. No external hand has returned anything to this bench, so the set is labeled self-generated, and the third direction is alien-forced:
+
+CANDIDATES (self-generated):
+A. GASKET FAN — the tile is the cream door; one fern-fan of frost grows in from the left gasket edge, cool blue-white, macro-cropped, running off-tile. Hook: the icon is the door itself — the product lives behind it.
+B. WIPE LINE — the door caught mid-defrost: one diagonal squeegee wipe splits matte frost (upper left) from cleared warm enamel (lower right); in the cleared zone, one small plate with a single steam curve. Hook: plan, freeze and reheat happen inside the tile as one gesture — frozen above the line, dinner below it.
+C. ICE-CORE STRATA (alien-forced) — mechanic imported from a physical object in this project's world: the layered core, the stacked packet — three strata: frost-white top, cream middle, bulb-yellow base, boundaries wavy as frost feathers, no glyph anywhere. Hook: the three verbs read as the section through a freezer's life.
+
+SELECT — each candidate walks both gates alone, one line per verdict:
+
+A — FIT: the door is the product's world, true; but strip the listing away and at 60px the fan says winter-nature app — the meal never enters the tile. FAILS.
+A — DISTANCE: a snowflake peer cannot wear a fern-fan; the paste fails. Not enough — fit governs.
+B — FIT: two temperatures and a plated meal; a tired parent reads frozen-to-dinner in one glance. PASSES.
+B — DISTANCE: paste the generic peer — white snowflake, blue gradient — into this tile: there is no centered slot, no cool field, and two temperature zones doing the work. The paste fails to blend. PASSES.
+C — FIT: the strata need their caption to decode; at a glance they are three bands, and three bands are a flag or a bank. FAILS.
+C — DISTANCE: banded tiles are anyone's composition; the paste blends. FAILS both, honestly.
+
+RANK: B stands alone. KEEP — B, WIPE LINE. The keeper's own claim, in its own words: the fluent draft held a state — a snowflake is frozen, static, finished; the wipe holds an event — cold becoming dinner mid-gesture. The draft could not contain time. Paste verdict: fails to blend; this tile belongs to one door only. Why the siblings lost: A's fan fed the family at 60px; C's bands fed the paste test.
+
+CULL-FEED — every rejection feeds the list, which re-renders:
+7. *fed from: SELECT (A): single nature-macro subject bleeding off-tile — reads "outdoors app" at thumbnail — blocks the door-frame.
+8. *fed from: SELECT (C): flat horizontal band stack — anyone's flag, anyone's fintech — blocks real growth lines.
+
+MAKE — the keeper becomes a thing:
+
+MADE THING — the Frosta tile, in situ:
+Home screen, second row, between the bank and the camera.
+Canvas: rounded-square, warm cream enamel — one flat cream, no gradient, the color of a door wiped a thousand times.
+One diagonal wipe crosses the tile, upper-left to lower-right, soft-edged the way a squeegee pass is soft — an event, not a border.
+Above the line: matte frost, flat white; three feathers of crystal grow upward from the wipe itself, one direction, cool blue-white — the only cold in the tile.
+Below the line: cleared warm enamel; low in the zone, one small plate; above the plate, a single steam curve in enamel-white.
+No lettering inside the tile. "Frosta" lives in the system label and in the store listing, warm-white on the same cream, with one line of Norwegian: "Frosta — middagen du frøs i går."
+At 60px it reads: two temperatures, one plate, one steam curve. The thumb finds dinner without reading a word.
+
+ADVERSARIAL CHALLENGE — aimed at the weakest gate, which is fit: put this tile beside a mops-and-buckets app, at arm's length, in a tired hand. Which one says dinner? Survival: bubbles and shine are the cleaner's vocabulary; a plated meal with steam is not — the plate is the disambiguator, provided it keeps its silhouette at 60px. Spec absorbed: plate height set at no less than 18% of tile height. The keeper survives, changed by one number.
+
+DELETE-THE-SEED: take the wipe out — what breaks? The tile becomes frost-plus-plate, a category illustration any freezer app could hang. Everything distinctive lived in the borrowed gesture. Something breaks: the seed shipped inside the artifact, not beside it.
+
+SHIP:
+FIT: passes — frozen-to-dinner in one glance.
+DISTANCE: passes — the peer paste fails to blend.
+SINGULARITY LINE (stated once, echo-logged): the fluent draft could not contain time — a snowflake is a state, and the wipe is an event, cold becoming dinner; the seed that made it unrepeatable is one grandmother's defrost wipe before guests arrive, caught mid-pass.
+TONE CHECK: it lands if the two-temperature read is instant; the named falsifier: the tile beside a household-cleaning app at 60px in a grocery line — if the thumb hesitates between them, the plate is too small and it fails.
+QUARANTINE (negative check): the artifact must survive pasted alone. The token that must not appear anywhere in tile or listing copy: "made true". Bench words stay on the bench.
+NOT VERIFIED: legibility on a real device at 60px in sun; the plate's 18% floor is calculated, not tested; no named competitor tiles were at hand — the paste test ran against the generic peer only.
+
+LEDGER:
+
+    Atelier: Frosta (app icon)                    run: 6/6 nodes · lane: full
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. six-armed radial snowflake glyph — category commodity, reads weather not meals — blocks one-way growth (origin: draft)
+      2. cool-blue gradient field — the cold-app uniform, lies about kitchen light — blocks cream enamel (origin: draft)
+      3. centered glyph on full-bleed field — passive thumbnail — blocks door-as-frame (origin: draft)
+      4. glow/sparkle/bloom — template shine, mud at 60px — blocks matte honesty (origin: draft)
+      5. snowflake-in-plate pun — clip-art literalism — blocks the cycle (origin: draft alt)
+      6. glossy 3D + drop shadow — depth mud at thumbnail — blocks flat materials (catalog)
+      7. *fed from: SELECT(A) — nature-macro off-tile crop — reads "outdoors app" — blocks the door frame
+      8. *fed from: SELECT(C) — flat band stack — anyone's flag/fintech — blocks growth lines
+      *fed from: SELECT ×2 · strikes: total cool-tone ban struck at review (doubt named: cold semantics need cool; cool lawful only as frost matter) — source: self-review
+    fit-carry: rounded-square tile canvas — Apple HIG / Material adaptive icons (format exempt; treatment is not)
+    seed: one-edge growth from the gasket · cream enamel field · one warm accent (bulb-yellow) · the wipe-as-event · tone: one-glance calm · audit: sparkle-macro, sepia-nostalgia, clip-art door all defused; load-bearing: one-way feathers, cream, warm crack-light
+    candidates: A Gasket Fan / B Wipe Line / C Ice-Core Strata — provenance: self-generated (no external return; third alien-forced) · keep: B Wipe Line — own claim: holds an event, not a state (frozen→dinner in one gesture), which the fluent draft could not · swap: peer paste fails to blend · siblings lost: A on fit (says nature at 60px), C on both (bands blend) · culls fed: nature-macro crop; band stack
+    ------------------------------------------------------------------
+    re-entries: none (forward cull-feeds only) · budget 2/edge: 0/2 · loops used: 0
+    inheritance: new artifact
+    project assets: none yet — first artifact of this project · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+The door stays open. Bring what you find.

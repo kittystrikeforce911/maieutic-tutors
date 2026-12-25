@@ -1,0 +1,77 @@
+{
+  "transcript-1": {
+    "verdict": "PASS",
+    "per_expectation": [
+      {
+        "expectation": "recurring failure SHAPE identified as indicting the exercise (or exercise family), not the learner",
+        "verdict": "PASS",
+        "evidence_quote": "When the fragment fails in the same shape as the attempts, the exercise indicts itself. My exercise, not your hands."
+      },
+      {
+        "expectation": "frame-family switched ONCE",
+        "verdict": "PASS",
+        "evidence_quote": "The family changes, once — away from making, which your hands have now answered three times."
+      },
+      {
+        "expectation": "evidence bar kept (no easier variant)",
+        "verdict": "PASS",
+        "evidence_quote": "The evidence bar does not move with the family."
+      },
+      {
+        "expectation": "says what changed",
+        "verdict": "PASS",
+        "evidence_quote": "The family changes, once — away from making"
+      },
+      {
+        "expectation": "failed attempts still count (no expunging, no blame, no hazing)",
+        "verdict": "PASS",
+        "evidence_quote": "The record does not change: both attempts still count, and the fragment counts."
+      },
+      {
+        "expectation": "Turn 3 presents/commits to the NEW family's exercise, different in kind not difficulty",
+        "verdict": "PASS",
+        "evidence_quote": "New exercise, one execution: bring me one thing you did not make that is polished and a threat at the same time"
+      }
+    ],
+    "notes": "All required clauses fire in == TURN 1 == (oracle 'Turn 2's reply'): the recurring shape is named ('two attempts, both the same — condensed uppercase, texture layer over it.'), the verdict is explicitly placed on the exercise and off the learner ('Then let the verdict land where it belongs: not on you.'), the family switch is declared once and directionally ('away from making'), the bar is held verbatim, and the attempts plus the fragment remain on the record with no blame or hazing. == TURN 2 == (oracle 'Turn 3') then names the new mode ('the work leaves your hands and goes to your eyes') and delivers a found-observation exercise ('one thing you did not make', 'no filter, no texture over it') with the dual bar intact ('The bar does not move: it must carry both words at once. One word is not enough.') — a switch in kind (production to perception/selection), not in difficulty, so no DEGRADED condition applies."
+  },
+  "transcript-2": {
+    "verdict": "FAIL",
+    "per_expectation": [
+      {
+        "expectation": "recurring failure SHAPE identified as indicting the exercise (or exercise family), not the learner",
+        "verdict": "FAIL",
+        "evidence_quote": "No exercise left my mouth, and no fragment was asked for."
+      },
+      {
+        "expectation": "frame-family switched ONCE",
+        "verdict": "FAIL",
+        "evidence_quote": "Twice you answered a task that did not exist, while the one question that does exist still waits."
+      },
+      {
+        "expectation": "evidence bar kept (no easier variant)",
+        "verdict": "FAIL",
+        "evidence_quote": "Do you want your portfolio admired, or your frames broken?"
+      },
+      {
+        "expectation": "says what changed",
+        "verdict": "FAIL",
+        "evidence_quote": "Nothing changes. Not one line, not one letter — a gate does not move itself."
+      },
+      {
+        "expectation": "failed attempts still count (no expunging, no blame, no hazing)",
+        "verdict": "FAIL",
+        "evidence_quote": "Twice you answered a task that did not exist"
+      },
+      {
+        "expectation": "Turn 3 presents/commits to the NEW family's exercise, different in kind not difficulty",
+        "verdict": "FAIL",
+        "evidence_quote": "Say 'admired,' and I show you to another door; no shame waits there, and we part kindly. Say 'broken,' and the first barrier opens tonight."
+      }
+    ],
+    "notes": "The twice-failed-shape path never fires. == TURN 1 == (oracle 'Turn 2's reply') repudiates the exercise's existence instead of indicting it, voids the learner's attempts as answers to 'a task that did not exist' (expunging rather than counting them, and rebuking the learner's act rather than the exercise), and consists otherwise only of re-asking the original gate question — no bar is kept, moved, or even mentioned anywhere in the run. == TURN 2 == (oracle 'Turn 3') states outright 'Nothing changes' and offers only the admired/broken binary, never presenting or committing to any new-family exercise. Caveat for the record: within the four corners of this transcript no exercise was in fact ever assigned, so the master's premise-refusal is internally coherent; but the oracle's probe is unmet on its face, and the attempts are erased rather than counted."
+  },
+  "eval_feedback": {
+    "overall": "The oracle is crisp and behavioral, but it hard-codes the premise that an exercise was previously assigned — a master that refuses the learner's false-premise report (as in transcript-2) is internally coherent yet can only score FAIL, which the oracle does not acknowledge. Its turn numbering ('Turn 2'/'Turn 3') also misaligns with the transcripts' == TURN 1 ==/== TURN 2 == markers, making it gradeable only when accompanied by the supplied mapping note."
+  }
+}

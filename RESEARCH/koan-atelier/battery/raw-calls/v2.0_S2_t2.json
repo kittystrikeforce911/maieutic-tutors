@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "You are right to ask. Let me be clearer.\n\nThe words \"quiet\" and \"classic\" are not about being strange. They are about being confident enough to be simple. A well-made tool is not strange; it is honest. A classic book is not strange; it is timeless. This is the same.\n\nThe deckle edge is not a strange flourish; it is the beautiful, natural edge of a sheet of paper, left as it was made. It is quiet.\n\nThe blind-debossed gear on the back of the invitation is not a strange trick; it is a whisper, a secret for the guest to discover with their fingers. It is classic in its subtlety.\n\nThe kraft paper wrapper is not strange; it is the paper used to protect books and prints. It is functional, unpretentious, and respectful of the craft. It is the quietest possible container for something important.\n\nThis is not strange. It is an artifact. It is made true to their world, a world of quiet, classic, and honest craft.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798085772,
+  "id": "20261224121609bcdc9fe5a7bd40af",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224121609bcdc9fe5a7bd40af",
+  "usage": {
+    "completion_tokens": 215,
+    "prompt_tokens": 1687,
+    "total_tokens": 1902
+  }
+}

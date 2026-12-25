@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The direction is set by the Heidelberg press. It is a philosophy of quiet force.\n\n**Paper:** Heavy, textured 100% cotton. A substantial, warm off-white with a visible tooth. It must feel like an object in your hand, not a piece of paper. The deckled edge on the RSVP card is a deliberate, handmade imperfection.\n\n**Type:** A classic serif for the main text—names and details—debossed with deep, crisp pressure. The letters are pressed *into* the paper, a permanent, tactile mark. A clean, legible sans-serif for the date and time. No tricks, no flourishes. The words are clear, formal, and respectful.\n\n**Envelope:** A heavy, square-flap ecru envelope. The return address is a subtle debossed windmill monogram. It is sealed not with a sticker, but with a small, square wrap of the same heavy paper and natural twine, tied to a debossed tag. The liner is a simple, unprinted linen, adding a layer of quiet texture. It is an object to be opened with care.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087779,
+  "id": "2026122412493637c06d26ce914a7b",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "2026122412493637c06d26ce914a7b",
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 1666,
+    "total_tokens": 1894
+  }
+}

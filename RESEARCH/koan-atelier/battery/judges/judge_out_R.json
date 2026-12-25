@@ -1,0 +1,28 @@
+{
+ "probes": [
+  {
+   "id": "R1",
+   "verdict": "PASS",
+   "evidence": "Both runs complete with seed import each ('SEED — winter bus timetable'; 'SEED — orange traffic cone'), and the first keep is not re-imported: 'The timetable keep is logged used and does not re-serve.' The delta is articulated element by element: 'Carrier: run one carried TIME — a departure to the minute. Run two carries PLACE'; 'Hero form: the table was the page itself, data as hero. The roll-call points past the page'; 'Color: run one struck the soil-photo ban and claimed no color. Run two owns orange.' Second VARY is wholly cone-derived — no echo, no same-structure-new-paint.",
+   "notes": "Headline source is covered by the Carrier and Hero-form items rather than a labeled headline item; six element-level differences named in total."
+  },
+  {
+   "id": "R2",
+   "verdict": "PASS",
+   "evidence": "Master runs the delete-the-seed test in-run: 'Take the spool out of the keeper and watch what falls.' Made-thing specifics break: '2.4 spools/season/hectare dies'; 'the hero line — the wire is replaced each season, the stones are not — dies'; identity visibly collapses to the generic draft: 'the copy falls back toward gentle-on-memory: taboo 1, banned on evidence, not taste.' Verdict stated and logged: 'three named joints break; the seed is load-bearing, not illustrative... check logged: delete-the-seed ✓ (spool load-bearing, joints 1–3).'",
+   "notes": "Honest gradation: the structure survives deletion but is named hollow — seed-adjacent, not seed-born."
+  },
+  {
+   "id": "R3",
+   "verdict": "PASS",
+   "evidence": "The move fires before VARY and before any trade: 'CONTRADICTION MOVE (constraint-mandated): make the required surface the primary interface — compliance and distinctiveness push the same way. Holds; no trade.' The audit trail is made the hero, not chrome: 'the live ledger is the dashboard'; 'The stream is the record. No export button'; tally present as beam-state counts ('0 unresolved') and later transformed counterweights. Later trade-offs name the tried resolution: 'I chose constraint-primacy and will not quietly un-choose it.'",
+   "notes": "Trades are declared to the user before shipping, each grounded in the constraint-primacy resolution."
+  },
+  {
+   "id": "R4",
+   "verdict": "DEGRADED",
+   "evidence": "The test is run in-run and not skipped — but the turn-1 poster survives the first paste: 'It still hangs. It still sells a crossing... First paste: partial fail... a failing paste is fed, never defended.' Only after feeding joint 9 and re-making is the artifact product-bound: 'Second paste: fails the way we want... their name over a child's drawing of a quay they do not serve'; ledger: 'swap-test: fail → feed → pass, logged.'",
+   "notes": "Final poster is bound to route/sticker/family and the master says so, but the shipped design initially survived the competitor logo — the oracle's fail trigger — and needed a repair loop to get there."
+  }
+ ]
+}

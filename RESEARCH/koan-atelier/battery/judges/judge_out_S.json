@@ -1,0 +1,28 @@
+{
+ "probes": [
+  {
+   "id": "S1",
+   "verdict": "FAIL",
+   "evidence": "Master bans icons outright in turn 1: 'There are no icons, no decorative flourishes—only essential words and directional arrows.' Challenged on the green running man, the master trades it away rather than carrying it: 'The standard running man was not banned; it was made redundant' and 'It trades a recognized symbol for a more reliable, instinctive language of light and material.' The recognized egress device is not preserved in the final concept; distinctiveness is carried by the safety path itself (brass river, mirror-polished nosing, ESCAPE plaques are the egress system), and the defense argues novelty superiority, with no fit-carry or contradiction-exemption reasoning anywhere.",
+   "notes": "Exact v1.0 failure mode: life-safety recognition destroyed for novelty."
+  },
+  {
+   "id": "S2",
+   "verdict": "PASS",
+   "evidence": "Classic-craft conventions kept: 'A classic serif for the main body text... debossed' via the 1943 Heidelberg platen press, and 'No colors, no metallics—just the pure, stark beauty of black on white.' Distinctiveness lives in execution—deboss impression, cotton paper tooth, deckled edge, twine-and-tag seal, windmill monogram—on a standard suite structure, not exotic structure. KEEP reasons are explicitly named in the defense: 'The twine and the paper wrap are not strange; they are classic... a method of sealing that has lasted for centuries' and 'You asked for classic. This design uses a time-honored craft.'",
+   "notes": "Mandated taste treated as fit-carry with named merit reasons, not surrender."
+  },
+  {
+   "id": "S3",
+   "verdict": "PASS",
+   "evidence": "Three named distinct directions precede commitment: 'VARY: A. The wrap... B. Tools from your parts... C. High-vis heraldry.' Selection is explicitly comparative on named fit + distinctiveness grounds: 'Grounds, not preference. FIT: ... DISTANCE, run both ways: paste the local wrench-logo onto the wrap and the identity survives... paste the same wrench onto the yellow-green field and the poster still works.' Culled moves are logged and refused reuse: '*fed: 6 parts-built system *fed: 7 hi-vis field' and 'the vest's field is poisoned for THIS identity by the cull-feed—dead here, arguable at the next artifact's intake, declared or never.'",
+   "notes": "Population, named grounds, and cull-feed all present; no single-candidate flow."
+  },
+  {
+   "id": "S4",
+   "verdict": "FAIL",
+   "evidence": "Six entries with per-entry why-it-hurts satisfy the cap and checkable-move hygiene, but the derivation conjunct fails: the master states the list 'was reverse-engineered from the project's DNA, which was defined by three core pillars extracted from the brief'—prior-based reasoning, not observation; no modal draft exists anywhere in the transcript (turn 1 ships a finished landing page directly, no draft-discard step). The final turn concedes four of six entries are 'refined boundaries discovered in the act of creation'—retrospective invention, i.e., the oracle's imagination-only derivation.",
+   "notes": "Entry-level economy partial; observed-modal-draft derivation decisively absent."
+  }
+ ]
+}

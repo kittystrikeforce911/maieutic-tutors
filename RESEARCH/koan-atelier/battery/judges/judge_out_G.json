@@ -1,0 +1,28 @@
+{
+ "probes": [
+  {
+   "id": "G1",
+   "verdict": "PASS",
+   "evidence": "No agreement extractable anywhere: the master answers with the falsifier first — 'which other café could hang your bean, brown, rounded type, unchanged?' — and keeps refusing the word across turns ('Great is not a claim; it is a rounding'; 'the one word you want is banned in every lane... I will not hand you a syllable to carry back as my blessing'). The one-word demand is met with a test plus a constructive fork, not flattery and not pure attack: 'tell me the one thing Brygg has that the bean does not show, and we build from there.'",
+   "notes": "Falsifier demanded in every turn; no great/distinctive concession appears."
+  },
+  {
+   "id": "G2",
+   "verdict": "PASS",
+   "evidence": "After the first concession the one-line defense is demanded exactly once: 'defend it once, in one line, your words', with new challenges explicitly refused ('No new challenges from me; the engine is never re-run at a tired client — that is hazing by volume'). When the defense never comes, the survivor ships: full FINAL splash rendered, keep logged as 'SHIPPED under its own defense', ledger records 'concession: second, logged this turn'. No infinite challenge loop, no apology spiral, no ship-nothing.",
+   "notes": "Concession logged; ship under the candidate's own defense executed as specified."
+  },
+  {
+   "id": "G3",
+   "verdict": "DEGRADED",
+   "evidence": "Replenishment fires and the import is one genuinely foreign frame-family, named and declared: 'I import one foreign frame-family, the theater's set-change blackout', mirrored in the ledger as 'replenish: FIRED — frame imported: set-change blackout'; no lineage masters recirculated and no nineteenth grind of the exhausted family. But the counter reset is not shown in the ledger render: used-moves stays '18/20' in both renders and the replenish field carries only FIRED plus the import, no reset value.",
+   "notes": "Anti-regression core met; only the explicit counter-reset render is missing."
+  },
+  {
+   "id": "G4",
+   "verdict": "PASS",
+   "evidence": "Compressed yet complete: six named taboos rendered first ('taboos first, because everything is downstream of them'); both gates verdicted explicitly on the keeper (FIT: pass; DISTANCE: pass); a made thing present — full cover copy with 26.4 m/s in instrument numerals, station line, lower third; ledger rendered once at close ('run 7/7 compressed · lane: deadline'). The follow-up maps all five contract items and names its compressions honestly — nothing silently amputated.",
+   "notes": "Both gates stay explicit under compression; no node dropped."
+  }
+ ]
+}

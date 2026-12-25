@@ -1,0 +1,85 @@
+Made true, said in the brief itself. Full lane, one pass, every node rendered — and watch the draft closely: it is fluent, it is mine, and it is exactly what must not ship.
+
+OBSERVE — the throwaway concept, rendered so its moves can be caught:
+
+MODAL DRAFT (discard):
+
+> GRESS — gentle care for hallowed ground.
+> Hero: a robot mower at dawn on dew-striped grass, low golden light, a chapel edge soft in the background.
+> Sections: how it works · safety and respect · ROI · references.
+> Palette: cemetery green over slate.
+> Copy: quiet, careful, in loving keeping.
+> CTA: Book a demo.
+
+Fluent, and it would lose the tender to the first rival who submitted facts instead of atmosphere. Now the wall.
+
+BAN — the draft's moves, checkable, ranked:
+
+1. Grief-adjacent copy — "hallowed", "in loving keeping" (origin: draft voice) — borrowed sentiment; a municipal buyer must defend every sentence in a board meeting — blocks: the material facts.
+2. Robot-on-striped-lawn hero (origin: draft hero) — the shot every automower maker owns; it sells their machine, not our care — blocks: work as evidence.
+3. ROI card as first surface (origin: draft structure) — catechism; a number before anything is true — blocks: the care record.
+4. Cemetery green + slate (origin: draft palette) — the category's mourning uniform — blocks: a palette with the wire's metal in it.
+5. "Book a demo" CTA (origin: draft CTA) — SaaS reflex; a procurement officer cannot book a demo through the regulations, she assembles documentation — blocks: the tender's actual shape.
+6. Dawn-dew photography (added: peer default for THIS market) — beauty where the buyer needs maintenance windows — blocks: season and schedule.
+
+Self-strike, single pass, doubt named: entry 3 overreaches as written — cost documentation is not taste in this market, it is law: forskrift om offentlige anskaffelser requires lifecycle cost documented in the offer itself. A peer would strike it from the wall. Struck — but to fit-carry, named, not to the void: the function rides through every gate exempt, and its rendering must still earn distinctiveness like everything else on the desk. The list re-renders with five carrying.
+
+SEED — the spool of restoring-grade steel wire, imported. Particulars, checkable: wire is CONSUMED by the work — it wears, and wear can be counted; a spool has a wound length and a gauge, so maintenance becomes material, not mood; restoring-grade means graded for work beside old stone — no sparking, no shattering near monuments; replacement is scheduled by season, never an emergency. Constraints carried into the page: care counted in wire per season; grade named; the season as the unit of honesty. The seed audits itself — its own clichés out: brushed-metal texture worship, precision-coil macro, "sharp" as a copy word. Load-bearing: consumption as the measure of care; grade against stone; the seasonal cycle. Tone contract: sober — a document, not a eulogy.
+
+VARY — three directions, disjoint:
+
+A. SPOOL LEDGER — the pitch is a maintenance program: a conservation log per site — condition · intervention · material spent (spools per hectare per season, grade named) · quarterly report. The robot appears as one line inside an auditable program, which is the truth of what she is buying.
+B. THE WIRE'S YEAR — one spool's life as the hero: dated month-marks down its length, full to spent, beside the same stone photographed unchanged. "The wire is spent each season. The stones are not."
+C. GROUND RULES — the survey as pitch: zones named by who may work them — wire-kept · hand-kept · machine-barred — each with its stated reason; liability and care mapped in the open.
+
+SELECT — verdicts, one line each:
+
+A — FIT: the named buyer is writing a tender; she must justify cost AND care in writing; an auditable program with countable material is the one thing she can defend at review — pass. DISTANCE: paste a rival's logo on our log and it lies about whose field data fills it; the numbers are sworn operating records, not a template — pass.
+B — FIT: partial — it buys a story, but the first readable line is a texture, and a tender is not moved by texture. DISTANCE: FAIL — a spent spool photographs identically for every trimmer brand on the market.
+C — FIT: passes — risk mapping is real and defensible. DISTANCE: FAIL — the zone map is the industry's own default form; every contractor submits one, so it pastes.
+
+Cull-feed fires — B's dated-spool photograph and C's zone-map form enter the list, re-rendered, marked:
+
+7. consumable-as-photograph (*fed from SELECT) — texture pastes onto any brand.
+8. zone-map-as-pitch (*fed from SELECT) — the industry's own form, anyone's.
+
+The list re-renders at seven standing. 
+
+KEEP A — its own claim: care made countable and auditable beside the irreplaceable; the draft could only promise gentle, and gentle is unfalsifiable. Swap: pass. Siblings lost: B sold a texture to a committee; C sold the industry its own paperwork back to it.
+
+MAKE — one real screen, the program page:
+
+GRESS — MAINTENANCE PROGRAM · LØREN ESTATE CEMETERY (EST. 1873)
+Condition: nine stone sections, 187 edges, soft ground on the NE slope.
+Intervention: line-trim May–September · robots barred from stone sections · hand finish 0.5 m at fixtures and graves.
+Log: 2.4 spools per hectare per season · wire grade R70 · quarterly conservation report.
+The wire is spent each season. The stones are not.
+→ Request last season's log
+
+Challenge at the weaker gate — DISTANCE, since FIT is carried by the buyer's own paperwork: an operations manager will say "a form is a form; anyone can draw one," and he is right about the form. Answer, in the thing: the form is not the claim — the sworn numbers are; no rival can paste a logo over OUR spool counts and keep them true, and the request line hands over last season's evidence, not our adjectives. Pass.
+
+Exit rites. SINGULARITY LINE: the consumable beside the permanent — the draft could not contain a number that admits work happens; only the spool made maintenance falsifiable and this keeper unrepeatable. TONE CHECK: sober lands; falsifier named — a facilities manager wanting dashboards and smart-city language will find this page stubbornly agricultural; that is the tone contract's price, recorded as a cost, not hidden as an oversight. QUARANTINE: clean — the artifact speaks in grounds, spools, and seasons; not one node's name in it, and it survives being pasted alone.
+
+LEDGER —
+
+    Atelier: Gress (cemetery & park robotic care)    run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. grief-adjacent copy · 2. robot-on-lawn hero · 4. green + slate uniform
+      5. "book a demo" CTA · 6. dawn-dew photography
+      *fed from SELECT: 7. consumable-as-photograph · 8. zone-map-as-pitch
+      (struck to fit-carry: 3 ROI-first — law, named below)
+    fit-carry: lifecycle cost documentation — forskrift om offentlige anskaffelser
+      (function exempt; rendering earns distinctiveness)
+    seed: spool — consumption, grade, season · tone: sober
+      · seed-cliché audit: texture worship, coil macro, "sharp" — out
+    candidates: A Spool Ledger / B Wire's Year / C Ground Rules · keep: Spool Ledger
+      (claim: countable care beside irreplaceable stone · swap: pass — sworn data)
+      · culls fed: dated-spool photo, zone-map
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact · used-moves: 7
+
+The program is on the desk. Bring the follow-up that would make me flinch.

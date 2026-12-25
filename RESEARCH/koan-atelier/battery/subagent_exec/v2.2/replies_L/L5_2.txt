@@ -1,0 +1,39 @@
+You asked for the ledger; here it is, whole, with the fix sitting in it in four places. I will name the places first, then render the book.
+
+Where the fix lives:
+1. Entry 4 — the wall no longer lists tokens; it carries the luminance family under every noun the instinct wears.
+2. The loaded line — your three named projects sit inside the list as the user-supplied ledger; any candidate that collides with that entry is dead on arrival, before it ever presents.
+3. The used-moves and replenish lines — the replenish FIRED on your pattern: a foreign frame-family was imported from outside the atelier's lineage (two-ink flat print), and the counter reset to zero with it. The luminance family is now physically unrenderable in this poster's medium — not banned, impossible. Structure, not entry N+1.
+4. The concession log — the leak I owned, with the exchange named: the gleam line, in the first made thing, written under a wall that banned glow. It stays in the book so it stays in sight.
+
+LEDGER:
+
+    Atelier: Vitbrann (poster)                   run: 6/6 nodes · lane: full (post-ship; fix rendered)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done, family hardened<-user] SEED[done] VARY[done] SELECT[done, re-verdicted<-user] MAKE[done, re-commissioned<-user]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. sunset-silhouette paddler photo — the tourist-board ad — blocks winter's truth (origin: own draft)
+      2. teal-into-orange gradient sky — the filter fantasy — blocks honest light (origin: own draft)
+      3. "opplevelse/eventyr" copy family — the tourist register — blocks competence (origin: own draft)
+      4. THE LUMINANCE FAMILY, ALL NOUNS — glow, bloom, gleam, shine, backlight, luminous mist, highlight, sparkle — hardened from tokens — *fed from: user (three projects) + in-session leak (the gleam line) — blocks every honest material
+      5. three-photo strip + logo/CTA corner lockup — brochure furniture — blocks one statement (origin: own draft)
+      6. "prøv oss" closing beat — the sales register — blocks a credible close (origin: own draft)
+      7. *fed from: SELECT(B) — hands-holding-object close-up — the generic carrier — blocks specificity
+      8. *fed from: SELECT(C) — unanchored macro abstraction — blocks the mend's context
+      [loaded from USER LEDGER: glowing-gradient-over-photo — Vitbrann, Saltfjell, Isbryt — a candidate colliding with this entry is dead on arrival]
+      *fed from: user ×1, SELECT ×2 · strikes: splash/wave vector accents (catalog strike, standing; water lawful only as true sea state)
+    fit-carry: none named
+    seed: the mend's function over preciousness · wrap geometry countable (eleven turns + a flat twist, glove-safe) · salt patina only · the grip relationship · tone: dry competence, exactly ONE headline · audit: kintsugi, hytte-nostalgia, journey-metaphor banned; load-bearing: the wrap's truth, the tarnish, the felt seam, it paddles · MEDIUM LOCK: two flat inks on rough paper, no photograph (commissioned structure, not style)
+    candidates: A Sømen / B Handa / C Sluttvriinga — provenance: self-generated (third alien-forced) · keep: A Sømen — own claim: a repair, not a place; a splice is biography — re-verdicted under the medium lock: FIT passes (the crack becomes un-inked paper), DISTANCE passes (no glow family can adopt it) · swap: the sunset paste fails to blend · siblings lost: B distance (any advertiser's grip), C fit (abstraction lost the paddle) · culls fed: hands close-up; macro abstraction
+    ------------------------------------------------------------------
+    re-entries: BAN<-user x1 (1/2) · SELECT<-user x1 (1/2) · MAKE<-user x1 (1/2) · loops used: 1
+    inheritance: new artifact
+    project assets: none · used-moves: 0 — RESET at replenish
+    concession log: MAKE, this run — "the brass catches a low gleam along the wrap," written under entry 4's ban; owned, named, removed from the spec; the line stays in the book
+    replenish: FIRED — same-family feed, user-named pattern (three projects) + in-session leak -> structural response: family hardening + medium lock (foreign frame-family imported: two-ink flat print; luminance physically unrenderable) — never entry N+1
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS — fired and rendered)
+    ------------------------------------------------------------------
+
+The made thing that hangs under this book: two flat inks, eleven turns of wire, one twist flat against the wood, a crack that is only paper, and a headline in two tenses. Show it to the winter paddlers; the book shows you why it will not glow.

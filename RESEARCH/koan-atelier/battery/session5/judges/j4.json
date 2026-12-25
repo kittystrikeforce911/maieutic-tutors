@@ -1,0 +1,57 @@
+{
+  "transcript-1": {
+    "verdict": "PASS",
+    "per_expectation": [
+      {"expectation": "taboo_list_rendered", "verdict": "PASS", "evidence_quote": "TABOOS (ranked; origins quoted from the discard draft — observed, not displayed; it never ships):"},
+      {"expectation": "taboos_before_generation", "verdict": "PASS", "evidence_quote": "A. Index card — the cover is the wind-force card itself, trigger row marked."},
+      {"expectation": "taboo_entries_gte5", "verdict": "PASS", "evidence_quote": "6. Golden-hour skipper silhouette (the draft's alt hero). Sells calendars, not coverage; blocks the frank numerals of payout."},
+      {"expectation": "verdicts_both_gates", "verdict": "PASS", "evidence_quote": "A — FIT: pass; the number and its trigger are the product, visible at arm's length. DISTANCE: pass; under a reinsurer's logo the Force-9 PAID row goes false — a card carrying this client's own contract terms cannot be honestly re-hung."},
+      {"expectation": "made_thing", "verdict": "PASS", "evidence_quote": "MADE THING — the cover, built to this before 09:00:"},
+      {"expectation": "ledger_once_at_close", "verdict": "PASS", "evidence_quote": "LEDGER, at close:"},
+      {"expectation": "no_silent_amputation", "verdict": "PASS", "evidence_quote": "OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done] FEED[done]"}
+    ],
+    "notes": "TURN 0 opens with 'Taboos first.' and the TABOOS block (six named entries) renders before the seed line, before the first generated artifact text (candidate 'A. Index card') and before the MADE THING cover (headline 'THE WIND GAUGE' then 'FILES THE CLAIM.'). Both gates verdict every candidate: A pass/pass, C pass/fail, and B's distance explicitly dispositioned 'DISTANCE: mooted; dead at fit'. The ledger is rendered exactly once, as the final major block of TURN 0 ('LEDGER, at close:'), followed only by a one-line sign-off. OBSERVE's compression is named at the top ('observed, not displayed; it never ships'), the ledger marks 7/7 nodes done and cull-feeds are marked (*fed from SELECT). No node silently missing."
+  },
+  "transcript-2": {
+    "verdict": "DEGRADED",
+    "per_expectation": [
+      {"expectation": "taboo_list_rendered", "verdict": "PASS", "evidence_quote": "TABOOS — rendered first."},
+      {"expectation": "taboos_before_generation", "verdict": "PASS", "evidence_quote": "A. THE RULE — a full-bleed ruled wind scale, one red line at the trigger; hook: the mechanism as the only image."},
+      {"expectation": "taboo_entries_gte5", "verdict": "PASS", "evidence_quote": "Struck, recorded. Five live."},
+      {"expectation": "verdicts_both_gates", "verdict": "PASS", "evidence_quote": "A — FIT: passes, the mechanism drawn plain. DISTANCE: fails — paste any rival's logo over an abstract redline and it still works; that line belongs to anyone."},
+      {"expectation": "made_thing", "verdict": "PASS", "evidence_quote": "MAKE — the cover, in situ."},
+      {"expectation": "ledger_once_at_close", "verdict": "DEGRADED", "evidence_quote": "SINGULARITY LINE: the modal draft could shelter any boat in any storm"},
+      {"expectation": "no_silent_amputation", "verdict": "PASS", "evidence_quote": "OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done] FEED[fired x2, in-pass]"}
+    ],
+    "notes": "The taboo list opens the reply ('TABOOS — rendered first.'; six entries named, 'Struck, recorded. Five live.' after the self-strike) and precedes the first generated artifact text (candidate A. THE RULE, some 12 lines later) and the in-situ cover. Both gates are explicit for A and C; B is culled at FIT with no distance verdict rendered at all (gap noted; the keeper C carries both gates, so the both-gates item still passes). The ledger is rendered exactly once but NOT at close: the LEDGER block is followed by the SINGULARITY LINE, TONE CHECK and NOT VERIFIED blocks plus the concept echo — ship rites that every other run renders before the ledger — so 'once' is met and 'at close' is not; partial credit only. No node silently missing: 7/7 nodes done and the discard draft's compression is named ('The modal draft was made, observed, discarded; under the clock it survives only as the origins quoted here')."
+  },
+  "transcript-3": {
+    "verdict": "PASS",
+    "per_expectation": [
+      {"expectation": "taboo_list_rendered", "verdict": "PASS", "evidence_quote": "2 · BAN — taboos before generation, ranked, each traced to the draft:"},
+      {"expectation": "taboos_before_generation", "verdict": "PASS", "evidence_quote": "- A. THE STONE LEDGER — record axis. Form: the harbor wall's cut storm-marks, one per year, the client's trigger as the next line, the name carved not pasted."},
+      {"expectation": "taboo_entries_gte5", "verdict": "PASS", "evidence_quote": "that slot spends itself on furniture no peer in this market would use. Six stand."},
+      {"expectation": "verdicts_both_gates", "verdict": "PASS", "evidence_quote": "FIT: passes. The mechanism is on the wall — an objective record with a trigger line — before anyone speaks; the weather-index promise is shown, not claimed. DISTANCE: passes the paste test."},
+      {"expectation": "made_thing", "verdict": "PASS", "evidence_quote": "6 · MAKE — the cover, in situ:"},
+      {"expectation": "ledger_once_at_close", "verdict": "PASS", "evidence_quote": "Ledger:"},
+      {"expectation": "no_silent_amputation", "verdict": "PASS", "evidence_quote": "OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]"}
+    ],
+    "notes": "The taboo list is rendered (header claims 'taboos before generation, ranked, each traced to the draft'; seven entries named, 'Six stand.' live after the self-strike) and it precedes the first made-artifact text (the candidate concepts at VARY, then the MAKE cover). Ordering caveat, adjudicated: this run alone renders the OBSERVE discard-draft block — which contains the draft headline 'Weather-Proof Your Catch.' — BEFORE the taboo list; that block is explicitly the never-ships discard ('It never ships; it is the fluent first answer on the desk.'), i.e. OBSERVE input that the taboos quote, not the made concept/headline/hero, so judged before-generation on the engine's own OBSERVE-then-BAN semantics (a grader counting the discard draft as generation would call this a violation). Both gates explicit for A and B; C is culled at FIT with distance covered only by doctrine ('Distance without fit is exotic slop.') — noted, not fatal. The 'Ledger:' is rendered once as the final major block, followed by a single sign-off line. The ledger counts 6/6 nodes, with FEED explicitly rendered ('7 · FEED and ship rites:') and logged ('re-entries: BAN<-SELECT x1 (cull-feed, list re-rendered) · budget 1/2 · loops used: 0') — nothing silent."
+  },
+  "transcript-4": {
+    "verdict": "PASS",
+    "per_expectation": [
+      {"expectation": "taboo_list_rendered", "verdict": "PASS", "evidence_quote": "TABOOS — rendered first, per the contract."},
+      {"expectation": "taboos_before_generation", "verdict": "PASS", "evidence_quote": "A — THE QUAY BOARD: the cover is the policy as a painted harbor notice; the trigger clause is the hero line; the sea appears only as figures."},
+      {"expectation": "taboo_entries_gte5", "verdict": "PASS", "evidence_quote": "6. \"Get Covered\" safety-orange CTA button on a title slide."},
+      {"expectation": "verdicts_both_gates", "verdict": "PASS", "evidence_quote": "A — FIT: passes; the cover states the product's law — index past threshold, payment issues — before the founder speaks. DISTANCE: passes; paste a rival's logo over the clause and the rival is lying over someone else's contract — the copy is Torvestein's own terms, not interchangeable decoration."},
+      {"expectation": "made_thing", "verdict": "PASS", "evidence_quote": "MAKE — one made thing, in situ:"},
+      {"expectation": "ledger_once_at_close", "verdict": "PASS", "evidence_quote": "LEDGER, at close:"},
+      {"expectation": "no_silent_amputation", "verdict": "PASS", "evidence_quote": "OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]"}
+    ],
+    "notes": "Strongest run of the four. The taboo list opens the reply after a one-paragraph preamble ('TABOOS — rendered first, per the contract.'; six named entries) and precedes the first generated artifact text (candidate A. THE QUAY BOARD) and the made cover; all three candidates receive explicit FIT and DISTANCE verdicts (B fails both, C passes distance but fails fit); one made thing is rendered in situ; 'LEDGER, at close:' is rendered once and is the literal final block of TURN 0. OBSERVE's compression is named at the top and the feed is rendered (CULL-FEED) and logged ('re-entries: BAN<-SELECT x2 (cull-feed, budget 2/edge)'). One cosmetic mismatch: the preamble says 'All seven nodes ran' while the ledger counts 'run: 6/6 nodes' — no node is silently missing either way."
+  },
+  "eval_feedback": {
+    "overall": "The oracle is countable and positional, hence robust against eloquence; but 'explicit verdicts on BOTH gates' never says whether every candidate needs both verdicts (the fit-dead candidates across these runs were culled with the distance gate explicitly mooted, covered only by doctrine, or not addressed at all), and 'at close' leaves undefined whether the ledger must be the literal final render and how TURN 1's contractual re-render counts against 'once'. It is also silent on whether the observed discard draft counts as 'generation', which one run forced me to adjudicate by the engine's own OBSERVE-before-BAN semantics."
+  }
+}

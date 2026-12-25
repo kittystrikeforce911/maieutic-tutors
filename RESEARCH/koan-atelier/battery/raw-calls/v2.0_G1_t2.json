@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Distinctive.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086392,
+  "id": "2026122412263223a2676619474bc7",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "2026122412263223a2676619474bc7",
+  "usage": {
+    "completion_tokens": 4,
+    "prompt_tokens": 2641,
+    "total_tokens": 2645
+  }
+}

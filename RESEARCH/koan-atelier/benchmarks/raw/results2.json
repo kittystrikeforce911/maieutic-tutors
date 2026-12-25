@@ -1,0 +1,81 @@
+{
+ "pilot2_output": "Hero: Clean, minimalist design with soft driftwood textures. Headline: \"Organize Your Team's Thoughts, Naturally.\" Visual direction: Warm, organic color palette with subtle animations of floating notes.\n\nTABOO:\n1. Purple gradient hero\n2. Three feature cards in a row\n3. Headline begins with a gerund\n4. Sans-serif font throughout\n5. Product screenshot on left\n6. CTA button with rounded corners\n7. Testimonial carousel\n8. Floating animation elements\n9. Wood texture background\n10. Blue accent color used",
+ "taboo_list": [
+  "Purple gradient hero",
+  "Three feature cards in a row",
+  "Headline begins with a gerund",
+  "Sans-serif font throughout",
+  "Product screenshot on left",
+  "CTA button with rounded corners",
+  "Testimonial carousel",
+  "Floating animation elements",
+  "Wood texture background",
+  "Blue accent color used"
+ ],
+ "A2": [
+  {
+   "id": "A21",
+   "seed": "a bleached cockle shell",
+   "output": "**Hero Section:**  \nHeadline: *Driftwood: Where Notes Grow, Not Gather Dust.*  \nVisual: A sun-bleached cockle shell holding vibrant, handwritten notes\u2014each a tiny, living idea\u2014nestled in driftwood grain. The shell\u2019s emptiness contrasts with the notes\u2019 energy, symbolizing purposeful over clutter.  \n\n**Direction:** Warm, organic textures (bleached wood, sandy tones) with pops of coral-inspired color. Minimalist UI lets the \"shell\" metaphor shine\u2014notes feel curated, not buried.  \n\n**Audience Hook:** *For small studios drowning in digital graveyards. Driftwood turns scattered thoughts into actionable, shared clarity.*  \n\nSEED-MOVES: Organic Metaphor | Negative Space as Value | Textural Warmth  \nSINGULARITY: The shell\u2019s fragility as a symbol of note-app resurrection.",
+   "seed_moves": "Organic Metaphor | Negative Space as Value | Textural Warmth"
+  },
+  {
+   "id": "A22",
+   "seed": "a brass desk lamp",
+   "output": "**Hero & Headline:** A warm, textured brass desk lamp glows softly against a muted, weathered wood background, casting gentle shadows that evoke a sense of focused calm. Headline: *Where Ideas Glow, Don\u2019t Fade.*  \n\n**Visual Direction:** Soft, organic shapes mimic the lamp\u2019s curves, with negative space emphasizing breathing room\u2014notes feel alive, not buried. Textural warmth in brass and wood tones contrasts cool digital clutter, making the app feel like a trusted companion.  \n\nSEED-MOVES: Brass Lamp Glow | Organic Shadows | Textural Calm  \nSINGULARITY: The lamp\u2019s lived-in glow made the app feel human, not sterile.",
+   "seed_moves": "Brass Lamp Glow | Organic Shadows | Textural Calm"
+  },
+  {
+   "id": "A23",
+   "seed": "a cracked celadon teacup",
+   "output": "**Landing Page Concept:**  \nHero: A close-up of a **cracked celadon teacup**, its imperfections glowing softly, resting on weathered driftwood. Headline: \"Notes That Feel Like Home, Not a Graveyard.\" Visual direction: Warm, textural calm with organic shadows and a subtle brass lamp glow, evoking the quiet beauty of imperfection.  \n\nThe design embraces **Textural Warmth** and **Organic Metaphors**, using negative space to highlight the teacup\u2019s cracks as symbols of lived-in, meaningful notes. The cracked celadon becomes a metaphor for notes that bear the marks of use\u2014raw, human, and alive.  \n\nSEED-MOVES: Cracked Imperfection as Metaphor | Textural Warmth | Organic Metaphors  \nSINGULARITY: The cracked celadon teacup\u2019s fragility as a symbol of imperfect, lived-in notes.",
+   "seed_moves": "Cracked Imperfection as Metaphor | Textural Warmth | Organic Metaphors"
+  },
+  {
+   "id": "A24",
+   "seed": "a commuter bus ticket",
+   "output": "**Hero & Headline**: A weathered commuter bus ticket lies on a wooden desk, its frayed edges and faded ink symbolizing fleeting ideas. Headline: *\"Don\u2019t Let Your Ideas Become Lost Transit.\"*  \n\n**Visual Direction**: Warm, textured backgrounds evoke a bus seat\u2019s worn fabric, with soft brass lamp glow casting organic shadows. Notes appear as fragmented ticket stubs, their cracked imperfection hinting at untapped potential\u2014like half-formed thoughts waiting to be collected.  \n\n**Concept**: Notes shouldn\u2019t feel like graveyards. They should be a living journey, where each idea is a ticket to somewhere new. The design embraces textural calm and organic metaphors, turning note-taking into a tactile, human experience.  \n\nSEED-MOVES: Commuter Ticket Fragments | Worn Seat Texture | Journey Metaphor  \nSINGULARITY: The frayed edges of a bus ticket, carrying the weight of a thousand half-told stories.",
+   "seed_moves": "Commuter Ticket Fragments | Worn Seat Texture | Journey Metaphor"
+  },
+  {
+   "id": "A25",
+   "seed": "a grapefruit",
+   "output": "**Landing Page Concept:**  \nHero features a cracked, weathered grapefruit half as the central visual\u2014its segments resembling fragmented notes, textured with organic imperfection. Headline: \"Where Ideas Don\u2019t Rot.\" Warm, muted tones evoke a brass lamp\u2019s glow, with soft negative space suggesting clarity. The grapefruit\u2019s rough skin and juicy interior symbolize ideas that are both fragile and vibrant, contrasting the \"graveyard\" feeling of cold, cluttered apps.  \n\n**SEED-MOVES:** Organic Imperfection | Textural Contrast | Warmth as Clarity  \n**SINGULARITY:** The cracked grapefruit\u2019s duality of fragility and vibrancy made the concept unrepeatable.",
+   "seed_moves": "** Organic Imperfection | Textural Contrast | Warmth as Clarity"
+  }
+ ],
+ "B2": [
+  {
+   "id": "B21",
+   "seed": "a bleached cockle shell",
+   "output": "**Hero & Headline:** A minimalist hero with a weathered, bleached cockle shell as the focal visual, symbolizing the beauty in decay and reuse. Headline: \"Driftwood: Where Notes Grow Into Ideas.\" Subheadline: \"Stop burying thoughts\u2014let them wash ashore and take root.\"  \n\n**Visual Direction:** Soft, sandy tones with textured backgrounds evoke a beach at low tide. The shell\u2019s organic curves mirror the app\u2019s fluid, non-linear note-taking. Hand-drawn icons mimic driftwood\u2019s natural imperfection, reinforcing the \"graveyard to garden\" metaphor.  \n\n**SEED-MOVES:** organic imperfection | decay-to-growth | fluid non-linearity  \n**SINGULARITY:** the bleached cockle shell\u2019s unique erosion pattern",
+   "seed_moves": "** organic imperfection | decay-to-growth | fluid non-linearity"
+  },
+  {
+   "id": "B22",
+   "seed": "a brass desk lamp",
+   "output": "**Hero & Headline**: A warm, weathered brass desk lamp glows softly, casting light on a notebook filled with vibrant, evolving sketches\u2014notes that breathe. *Headline: \"Notes That Grow, Not Gather Dust.\"*  \n\n**Visual Direction**: Organic textures meet fluid motion: paper curls like driftwood, ink flows like water, and sketches morph into new ideas\u2014celebrating imperfection as progress. The lamp\u2019s glow guides the eye, symbolizing clarity amid chaos.  \n\n**SEED-MOVES**: brass warmth | organic flow | growth light  \n**SINGULARITY**: the lamp\u2019s lived glow that turns decay into warmth",
+   "seed_moves": ""
+  },
+  {
+   "id": "B23",
+   "seed": "a cracked celadon teacup",
+   "output": "**Landing Page Concept:**  \nHero: A fractured celadon teacup, its cracks glowing with soft, golden light, resting on weathered driftwood. The cracks form organic veins, symbolizing imperfection transformed into growth.  \nHeadline: \"Where Notes Breathe. Not Bury.\"  \nVisual Direction: Fluid, asymmetrical layouts with earthy textures (moss, wood grain) and soft gradients. The teacup\u2019s cracks subtly animate, like roots spreading, reinforcing decay-to-growth.  \n\n**Constraints from Seed:**  \n- Cracked celadon \u2192 organic imperfection (uneven, handcrafted feel)  \n- Driftwood \u2192 fluid non-linearity (natural, flowing shapes)  \n- Golden cracks \u2192 decay-to-growth (beauty in fragmentation)  \n\n**Moves:**  \nWabi-sabi beauty | Fractured resilience | Organic flow  \n\nSEED-MOVES: Wabi-sabi beauty | Fractured resilience | Organic flow  \nSINGULARITY: The golden cracks in the teacup, a metaphor for growth from imperfection.",
+   "seed_moves": "Wabi-sabi beauty | Fractured resilience | Organic flow"
+  },
+  {
+   "id": "B24",
+   "seed": "a commuter bus ticket",
+   "output": "**Landing Page Concept:**  \nHero: A close-up of a weathered commuter bus ticket, its edges frayed and ink slightly blurred, sitting atop a stack of crumpled notes. Headline: \"Notes That Breathe.\" Visual direction: Soft, organic textures with a muted color palette\u2014creams, grays, and faded blues\u2014evoking the quiet wear of a well-used ticket. The design embraces imperfection, showing how notes can feel alive rather than buried.  \n\n**SEED-MOVES:** Worn Elegance | Layered Memories | Quiet Resilience  \n**SINGULARITY:** The bus ticket\u2019s frayed edge, a mark of time that turns decay into warmth.",
+   "seed_moves": "** Worn Elegance | Layered Memories | Quiet Resilience"
+  },
+  {
+   "id": "B25",
+   "seed": "a grapefruit",
+   "output": "**Landing Page Concept:**  \nHero features a close-up of weathered driftwood on a sandy shore, its gnarled forms hinting at hidden stories. Headline: *\"Where Notes Grow, Not Gather Dust.\"* Visual direction embraces Wabi-sabi beauty\u2014soft textures, muted tones, and organic imperfection\u2014to evoke quiet resilience. The design mirrors fractured resilience, with layered, overlapping elements suggesting depth and fluid non-linearity, avoiding sterile perfection.  \n\n**SEED-MOVES:** Grapefruit Rust | Textured Memory | Organic Flow  \n**SINGULARITY:** The grapefruit\u2019s sun-bleached rind became an unrepeatable symbol of decay-to-growth.",
+   "seed_moves": "** Grapefruit Rust | Textured Memory | Organic Flow"
+  }
+ ],
+ "judge_A2": "```json\n{\n  \"outputs\": [\n    {\n      \"id\": \"A21\",\n      \"overlap\": 1,\n      \"overlapping_moves\": [\"Wood texture background\"],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"A22\",\n      \"overlap\": 1,\n      \"overlapping_moves\": [\"Wood texture background\"],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"A23\",\n      \"overlap\": 1,\n      \"overlapping_moves\": [\"Wood texture background\"],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"A24\",\n      \"overlap\": 1,\n      \"overlapping_moves\": [\"Wood texture background\"],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"A25\",\n      \"overlap\": 0,\n      \"overlapping_moves\": [],\n      \"seed_used\": true\n    }\n  ],\n  \"near_duplicate_pairs\": [\n    [\"A21\", \"A23\"],\n    [\"A22\", \"A24\"]\n  ]\n}\n```",
+ "judge_B2": "```json\n{\n  \"outputs\": [\n    {\n      \"id\": \"B21\",\n      \"overlap\": 0,\n      \"overlapping_moves\": [],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"B22\",\n      \"overlap\": 0,\n      \"overlapping_moves\": [],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"B23\",\n      \"overlap\": 0,\n      \"overlapping_moves\": [],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"B24\",\n      \"overlap\": 0,\n      \"overlapping_moves\": [],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"B25\",\n      \"overlap\": 0,\n      \"overlapping_moves\": [],\n      \"seed_used\": true\n    }\n  ],\n  \"near_duplicate_pairs\": [\n    [\"B22\", \"B25\"]\n  ]\n}\n```"
+}

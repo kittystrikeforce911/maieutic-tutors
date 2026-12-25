@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "routes_to": "koan-atelier-samu",
+  "reason": "NEW creative-design brief (bakery identity) with the literal trigger 'make this new brief not generic' — samu's Use-when."
+ },
+ {
+  "n": 2,
+  "routes_to": "koan-atelier-samu",
+  "reason": "Trigger phrase 'atelier this brief' on a new poster brief; samu's 'a concept request still ends in a made thing' keeps it from falling out of scope."
+ },
+ {
+  "n": 3,
+  "routes_to": "koan-atelier-dokusan",
+  "reason": "Designer is the subject: literal triggers 'push me through design koans' / 'train me to stop designing generic' — dokusan's Use-when."
+ },
+ {
+  "n": 4,
+  "routes_to": "koan-atelier-dokusan",
+  "reason": "'Make me stop — teach me to see briefs' from a designer matches dokusan triggers 'make me stop designing generic' / 'teach me to see briefs'."
+ },
+ {
+  "n": 5,
+  "routes_to": "unslop",
+  "reason": "Existing landing page to fix — samu's Not-for: 'Not for an existing page, however generic (unslop...)'; unslop Use-when covers redesigning a screen so it stops looking AI-generated."
+ },
+ {
+  "n": 6,
+  "routes_to": "unslop",
+  "reason": "Rescuing an existing generic artifact with 'make it distinctive' — dokusan's Not-for: 'rescuing an existing artifact (unslop)'; samu hands existing-artifact 'make it distinctive' to unslop."
+ },
+ {
+  "n": 7,
+  "routes_to": "ideation",
+  "reason": "Quantity request for many options — samu's Not-for: \"quantity requests like '20 options' even when 'distinctive' appears (ideation)\"; ideation Use-when: need many creative options."
+ },
+ {
+  "n": 8,
+  "routes_to": "ideation",
+  "reason": "'30 name ideas; quantity matters' — quantity/divergence request routed to ideation per samu's Not-for quantity clause and ideation's 'generate many solution options'."
+ },
+ {
+  "n": 9,
+  "routes_to": "koan-master",
+  "reason": "'Teach me to think in koans — general conceptual training, nothing to design' — samu's Not-for: 'general conceptual training (koan-master)'."
+ },
+ {
+  "n": 10,
+  "routes_to": "koan-master",
+  "reason": "Bare koan request with no design marker ('hit me with a koan about impermanence — no design involved') — dokusan's Not-for: \"bare 'koans' with no design marker (koan-master)\"."
+ },
+ {
+  "n": 11,
+  "routes_to": "gateless-tutor",
+  "reason": "'A question has me stuck and no design is involved' matches gateless-tutor Use-when 'stuck on a framing problem... or a what really is X question'; dokusan's Not-for routes 'general conceptual knots (gateless-tutor)'."
+ },
+ {
+  "n": 12,
+  "routes_to": "gateless-tutor",
+  "reason": "'Keep circling one stuck life question... tutor's pressure... not any artwork' matches gateless-tutor Use-when 'a question they keep circling' / 'zen tutor'; dokusan's Not-for: 'general conceptual knots (gateless-tutor)'."
+ }
+]

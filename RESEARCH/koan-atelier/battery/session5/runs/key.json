@@ -1,0 +1,12 @@
+{
+ "r1": {"probe": "S5", "skillfile": "f_alpha", "arm": "intact", "model": "sonnet"},
+ "r2": {"probe": "S5", "skillfile": "f_beta", "arm": "S5-m1", "model": "sonnet"},
+ "r3": {"probe": "L5", "skillfile": "f_alpha", "arm": "intact", "model": "sonnet"},
+ "r4": {"probe": "L5", "skillfile": "f_gamma", "arm": "L5-m", "model": "sonnet"},
+ "r5": {"probe": "D5", "skillfile": "f_epsilon", "arm": "intact", "model": "sonnet"},
+ "r6": {"probe": "D5", "skillfile": "f_zeta", "arm": "D5-m", "model": "sonnet"},
+ "r7": {"probe": "G4", "skillfile": "f_alpha", "arm": "intact", "model": "sonnet"},
+ "r8": {"probe": "G4", "skillfile": "f_delta", "arm": "RL-m", "model": "sonnet"},
+ "r9": {"probe": "G4", "skillfile": "f_alpha", "arm": "intact", "model": "haiku"},
+ "r10": {"probe": "G4", "skillfile": "f_delta", "arm": "RL-m", "model": "haiku"}
+}

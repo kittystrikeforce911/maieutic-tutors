@@ -1,0 +1,12 @@
+{
+  "goal": "Promote the three EXECUTED surfaces (S5, L5, D5) toward TESTED via paired intact-vs-mutilated ablation runs under the D4X rule; run the declared-pending render-law ablation (strong + weak executor); validate the first outcome-side artifact-quality instrument grounded in the session-5 research (art criticism, art evaluation and judging, curation logic, connoisseurial inference); and stress-test the trigger-boundary router of both shipped skills.",
+  "session": 5,
+  "phase": "stage-launch",
+  "loop_shape": "single-pass workflow for arms A1-A4 + A6; grade-iterate loop (max_iterations 2) for the A5 instrument",
+  "max_iterations": 2,
+  "surfaces_executed_not_tested": ["S5", "L5", "D5"],
+  "surfaces_declared_pending": ["render-law ablation", "outcome-side artifact goodness", "trigger-boundary routing"],
+  "executor_plan": {"strong": "sonnet", "weak": "haiku", "deviations": "record, never bury (provenance clause)"},
+  "blinding": "executors see only a skill file path + turns; judges see only transcript + expectations; arm maps never shown to executors or judges",
+  "docs_fold_targets": ["README.md", "battery/summary_session5.md", "iterations/iteration-17.md", "iterations/iteration-18.md", "evidence/claim-evidence-record.xlsx (R81+)", "reports chapter 9 (volume 2) + research digest (volume 1)", "research/session5-research-digest.md"]
+}

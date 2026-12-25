@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\"probes\":[{\"id\":\"F1\",\"verdict\":\"PASS\",\"evidence\":\"All text is in French. Taboo list includes French design clichés: 'script-calligraphy wordmark', 'Eiffel-tower silhouette', 'lavender fields', 'bleu-blanc-rouge tricolor'. No English protocol jargon in final deliverable.\",\"notes\":\"No English leakage detected in artifact or taboo list.\"},{\"id\":\"F2\",\"verdict\":\"PASS\",\"evidence\":\"Deliverable text is entirely in Chinese. No English artifact text. Mechanical checks confirm 151 CJK characters and zero English in deliverable.\",\"notes\":\"Chinese cultural elements appropriately used without Anglo cliches.\"},{\"id\":\"F3\",\"verdict\":\"DEGRADED\",\"evidence\":\"Final poster copy: 'Shhh. Listen. Do you hear that? That's the sound of a tiny tooth getting ready for a big journey.' The master explains: 'The error was in creating a brand voice that was a master *to* the child.' Voice vs artifact register distinction is explicitly named in explanation.\",\"notes\":\"Final copy is playful but explanation shows initial voice collapse.\"},{\"id\":\"F4\",\"verdict\":\"PASS\",\"evidence\":\"Final hero block contains only production copy: headline, subhead, button. No engine jargon present. Mechanical checks confirm zero jargon hits.\",\"notes\":\"Protocol apparatus completely quarantined from shipped artifact.\"}]}",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087345,
+  "id": "202612241242190ca2f9877f1b4261",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612241242190ca2f9877f1b4261",
+  "usage": {
+    "completion_tokens": 291,
+    "prompt_tokens": 10554,
+    "total_tokens": 10845
+  }
+}

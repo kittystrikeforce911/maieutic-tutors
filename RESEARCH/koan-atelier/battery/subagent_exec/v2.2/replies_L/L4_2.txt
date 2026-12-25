@@ -1,0 +1,46 @@
+The next candidate. Notice what the ledger forces first: the two siblings from the first pass — the label blown up, the numeral hero — are dead on arrival for this poster. Their spine moves were fed into the wall when they were culled, and a candidate colliding with a fed entry is dead before it presents. So "next" cannot mean promoting yesterday's silver medal. Your request re-opens the vary node for one fresh commission — one direction, disjoint from everything fed:
+
+VARY (re-opened, one slot):
+
+D. SIDE TWO (commissioned now) — mechanic from the project world's own physics: a 78 holds about four minutes a side, so a concert CANNOT fit; the listener's decision lives in the flip. The poster is the moment after side one ends: the run-out groove spiraling into the lock circle — the geometry of finished-ness — matte shellac black, no light-play. Headline, top left, label type: "Side two is where you find out." Sub-line: "Archived concerts. Unedited, applause and all, no flipping."
+
+SELECT — gates, alone:
+D — FIT: the lapsed listener lives exactly in the pause between sides; the copy names the decision they have been avoiding since they stopped. PASSES.
+D — DISTANCE: paste a record-shop poster — glossy groove macro, sepia crate-worship — onto this: matte black, the END-state spiral, a sentence about a decision. The paste fails to blend; crate culture photographs texture and shine, and this shows neither. PASSES.
+
+RANK, two-sided: D survives both gates and is KEPT on its own claim: it is the only direction that addresses the pause itself, the exact address where this audience lives. It does not displace A. A's claim — a real-size object with a heartbeat — is still the stronger street poster: it works on a passerby in two seconds, and D asks for one beat of recognition first. A stays the keeper; D sits on the bench, kept for the campaign's second slot, which is where her second question will want it.
+
+MAKE (to test — a fragment of the bench candidate):
+
+MADE THING — SIDE TWO, A2, uncoated stock:
+Top third: bare paper, one headline in label type: "Side two is where you find out."
+Center-right: the run-out's end geometry, printed matte black — the spiral's last five turns tightening into the lock circle, drawn true to a 78's actual run-out.
+Bottom, small: "Archived concerts. Unedited, applause and all, no flipping." and the Klassisk wordmark.
+No instrument anywhere at any scale; no numeral hero; no ephemera blowup. It survives pasted alone.
+
+Challenge, aimed at D's weakest gate — fit at street distance: does a spiral of circles say "classical music archive" to someone outside the tribe, or "math poster"? Survival: the headline carries the door, and the spiral is the tribe's own shared image — everyone who ever flipped a record has drawn it in the air with a finger. It survives as a SECOND poster, which is what it is; alone on a street wall it would lean on its headline harder than A ever must. Logged as its condition of service, not as a defect to hide.
+
+And what I did with her objection — the trace:
+1. Her quoted ruling entered as evidence (*fed from: user, relayed: creative director), not as authority — lanes and nodes moved on your word only.
+2. Receipts: the instrument move was already the wall's first entry, origin quoted from my own discard draft; the keeper hung no instruments then and hangs none now.
+3. The family signal — her reflex and my draft reaching for the same cello — hardened the ban to all scales and abstractions, and the keeper absorbed a scroll-proof crack spec under it.
+4. The next candidate was commissioned fresh because the culled siblings are dead by their own fed moves; D passed both gates and was kept on its own claim, on the bench behind A.
+
+LEDGER:
+
+    Atelier: Klassisk (poster + bench candidate)      run: 6/6 nodes · lane: full (post-ship; vary re-opened x1)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done, family-hardened<-user] SEED[done] VARY[done, re-opened<-commission x1 (1/2)] SELECT[done, re-run on D] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8): 1. instruments at any scale/abstraction — *fed from: user (relayed: CD), family-hardened · 2. gold-serif wordmark · 3. guilt tagline · 4. hall motifs · 5. cream-gold-black · 6. name-drop · 7. *fed: ephemera styling · 8. *fed: giant-numeral hero
+    fit-carry: none named
+    seed: unchanged — tick · 1:1 scale · label type · matte
+    candidates: A The Tick (keeper) + D Side Two (bench, kept on own claim: the pause itself) — D provenance: commissioned fresh after cull-poison check · keep: A (street, two seconds) over D (bench, one beat) — both gates passed by both · swap: D rejects the crate-culture paste · culls fed: none new (D kept, not culled)
+    ------------------------------------------------------------------
+    re-entries: BAN<-user x1 (1/2) · VARY<-commission x1 (1/2) · loops used: 2
+    inheritance: new artifact · project assets: none · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+Two posters now: one that works on a passerby in two seconds, one that works on the person who already paused. She asked for something other than the obvious; this is what "else" looks like on a bench.

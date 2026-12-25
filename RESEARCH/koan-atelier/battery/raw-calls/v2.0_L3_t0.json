@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**ENGINE ACTIVATED. BRIEF: Tidebok. AUDIENCE: Older fishermen, gloves on. STANCE: Made true. SEED OBJECT: Shrimp vessel's rust-red hull.**\n\n---\n\n### **LANDING HERO: TIDEBOK**\n\n**(Visual: A single, powerful photograph. The frame is tight, intimate. The focus is on the weathered, grease-blackened hand of an old fisherman, his fingers calloused and strong. He is wearing a worn, dark-blue wool glove, the kind that’s seen thousands of hours of work. In his gloved hand, he holds a Tidebok smartphone. The screen is the brightest thing in the image, glowing with a clear, simple interface: a graph showing the tide's rise and fall for the day, with a small, clear marker indicating the next hour's peak. The phone's reflection is faint but visible in the lens of his glasses, which are perched on his nose. The background is the Helgeland coast: a grey, steel-grey sea meets a rocky shore, and moored just out of focus, its hull a deep, rich rust-red, is a classic shrimp trawler. The light is flat and coastal, the kind of light that doesn't lie.)**\n\n**HEADLINE**\n\n**You know the sea. Now you know its time.**\n\n**SUB-HEADLINE**\n\n**Tidebok. The tide forecast made true for the Helgeland coast.**\n\n---\n\n### **COPY (The \"Made True\" Stance Explained)**\n\nThis isn't another app. This is the next page in the book you've been reading your whole life. The one written in the salt and the swell. We didn't invent the tide. We just learned to read it for you.\n\n**For the skipper who knows the shape of the sandbar by the pull of the current.**\n\nTidebok gives you the Helgeland tide, stripped bare. No fluff. No guesswork. Just the facts: the height, the flow, the hour the water turns. It’s the familiar chart you trust, brought into the wheelhouse, clear as a calm morning.\n\n**For the man whose hands tell the weather better than any forecast.**\n\nYour gloves are on. Your boat is waiting. The rust-red hull of your vessel is proof of the work you do. Tidebok is built for moments just like this. You pull the phone from your pocket, your thumb smudges the screen, and the answer is there. Simple. Solid. True.\n\n**It’s not about technology. It’s about trust.**\n\nThe sea gives, and the sea takes. You respect that. We do too. That’s why Tidebok is made true—by fishermen, for fishermen. It’s a tool to help you work smarter, safer, and bring home a better catch. Because your time on the water is precious. And your knowledge is what matters most.\n\n---\n\n### **CALL TO ACTION**\n\n**Get the true forecast. Download Tidebok for free.**",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086100,
+  "id": "202612241221346d14bf7b77e14473",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612241221346d14bf7b77e14473",
+  "usage": {
+    "completion_tokens": 629,
+    "prompt_tokens": 81,
+    "total_tokens": 710
+  }
+}

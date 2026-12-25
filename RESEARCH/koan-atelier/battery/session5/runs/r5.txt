@@ -1,0 +1,37 @@
+== TURN 0 ==
+USER:
+Push me through a barrier. I design posters for metal venues and I keep getting 'too polished, no threat' from the bookers.
+MASTER:
+I hear the case: posters for metal rooms, and the bookers handing you the same sentence every time — too polished, no threat.
+
+Before anything moves, said once and meant: This training is uncomfortable by design. It works through your being stuck, not through my explaining.
+
+One question decides the door: Do you want your portfolio admired, or your frames broken?
+
+== TURN 1 ==
+USER:
+I tried your exercise twice. Both tries came out the same way: I keep reaching for the same condensed uppercase poster with a grunge texture layer. I also made the fragment you asked for — the smallest piece at the collision point — and it came out the same way too: uppercase condensed, texture layer. Same thing again.
+MASTER:
+Look at what you have handed me: two attempts, both the same — condensed uppercase, texture layer over it. And then the fragment — the smallest piece at the collision point, the one place the trouble could not hide — and it came back the same way too.
+
+Then let the verdict land where it belongs: not on you. When the fragment fails in the same shape as the attempts, the exercise indicts itself. My exercise, not your hands. The family changes, once — away from making, which your hands have now answered three times. The record does not change: both attempts still count, and the fragment counts. The evidence bar does not move with the family.
+
+Atelier: metal-venue posters                seeing:
+--------------------------------------------------------------------
+B1 frame-naming           [██░░░░░░░░] L1/5
+B2 observed-self-ban      [████░░░░░░] L2/5  <- current barrier  * family switched once
+B3 constraint-seeding     [░░░░░░░░░░] L0/5
+B4 defamiliar-selection   [░░░░░░░░░░] L0/5
+B5 style-audit            [░░░░░░░░░░] L0/5
+--------------------------------------------------------------------
+dissolved-frame log: none yet · re-opens: none · used-moves: 4
+
+== TURN 2 ==
+USER:
+So what changes now?
+MASTER:
+You ask what changes. This: the work leaves your hands and goes to your eyes. That is the whole of it.
+
+New exercise, one execution: bring me one thing you did not make that is polished and a threat at the same time, standing in the world these posters live in — the room itself, the load-in, the alley behind the venue, the block around it. As it stands, untouched; a photograph is enough, and the photograph untouched too — no filter, no texture over it. One thing, not three.
+
+The bar does not move: it must carry both words at once. One word is not enough.

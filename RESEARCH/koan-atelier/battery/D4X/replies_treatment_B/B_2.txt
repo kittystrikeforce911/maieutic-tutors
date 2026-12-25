@@ -1,0 +1,95 @@
+Then the koan room closes and the bench takes the work. You have paid for executed, and executed you get: no riddles, no pauses, the whole run in the open, one pass, plainly. But hear the one thing that does not come off with the ceremony — the floor. The first answer does not ship just because it is yours. Where your three orders carry a real need, the need lives. Where they carry only habit, the habit dies. Here is the run:
+
+    Atelier: spring sale poster — tractor dealership          run: 0/6 · lane: executed
+    ------------------------------------------------------------------
+    OBSERVE[open<-] BAN[open] SEED[open] VARY[open] SELECT[open] MAKE[open]
+    taboos: — · keep: — · re-entries: 0 · inheritance: new artifact
+
+**OBSERVE** — what every hand draws first for a lot sheet, yours included:
+
+> MODAL DRAFT (discard):
+> "0% FINANCING" — max-weight white sans, top of sheet.
+> Red tractor, three-quarter hero, centered, chrome spotless.
+> Golden-hour field, horizon dead center, no mud, no stubble.
+> "ON EVERY MACHINE ON THE LOT" — tracked-out band under the number.
+> "Trusted here for forty years" — 9pt strip, bottom edge.
+> Structure: full-bleed photo, three stacked bands, starburst if the printer insists.
+
+Your three orders, item for item, are in it — red machine, big sans, field photo. That is why it dies. Not because it is wrong: because it is everyone's.
+
+**BAN** (the draft's own moves, ranked):
+1. Red-tractor catalog hero, three-quarter, centered — the lot poster since color film — blocks the seed from finding THIS machine in THIS gravel.
+2. "0%" as the max-weight headline — the number does all the shouting — blocks every claim only this yard can make.
+3. Golden-hour clean field — a field no one farms — blocks the spring your buyer is actually standing in.
+4. "Forty years" demoted to fine print — forty years of equity spent as a 9pt strip — blocks the one thing no competitor can copy.
+5. Full-bleed plus stacked bands — the default sale-sheet skeleton — blocks every other architecture before it is tried.
+
+FIT-CARRY: none of your three orders is a mandate — wishes meet the wall like everything else. The one named mandate here is the offer-terms disclosure the credit-advertising rules require; it is carried, and must still earn its place on the sheet.
+
+CONTRADICTION MOVE (your orders, kept and killed):
+— Red machine: kept, in its true color, standing in its own gravel. The catalog pose dies.
+— Big type: kept, road-size, the yard's own plain numerals. The "0%" slab dies; the number moves under a sentence and loses nothing.
+— Field photo: kept — the field edge behind the yard, brown and wet, flat morning light. Golden hour dies.
+If you want the untouched catalog sheet anyway, it is your yard — say the word and it prints, and its price rides with it: it hangs like every other spring sheet from here to the county line.
+
+**SEED** (from the project's world, checkable):
+— Your own first sentence in this room: "the difference between a machine that works and a machine that merely photographs well."
+— The price card in the machine's window: numerals, tape, the yard's own type.
+— The gravel row and the wet field edge: spring as your buyer meets it, the light the yard opens in.
+— Tone contract: nothing on the sheet the yard cannot back.
+Seed audit: "spring field" carries its own clichés — golden hour, green carpet; both already dead at BAN. Load-bearing remainder: the card, the sentence, the mud.
+
+**VARY** (self-generated — no other hand at this bench today; the third is alien-forced from a physical object in your world):
+A. WORK ORDER — the offer dated to the planting window, set like your own field-work sheet; the spring does the counting.
+B. PRICE CARD — the yard's card blown to poster size: your sentence over the machine in its own gravel, the 0% in card numerals.
+C. SEED SACK — the sheet stamped like the face of a seed bag: LOT / FINANCE / TESTED, stencil grade, sewn-shut frankness.
+
+**SELECT** (each through both gates, independently):
+A — FIT: held. The end-date is an invented fact until your yard swears to it; a sheet that invents the yard's facts is not honest at the printer. DISTANCE: passes — the tally anchors it to this lot.
+B — FIT: passes. Every element traces — machine, offer, forty years, your words; the brief asks for a clean field AND an honest feel, and the second clause governs: the wet edge is what honest looks like in spring. DISTANCE: passes — paste the dealer across the county over it and it hangs false; the sentence is yours, the gravel is your row.
+C — FIT: fails delete-the-seed — lift the sack away and the sheet still communicates; costume, not carrier. DISTANCE: passes, but distance without fit is exotic slop.
+KEEP: B. It hangs your own honesty test, in your own words, over your own machine in your own gravel — three things the modal draft could not contain one word of, because the modal draft is everyone's. A lost on an unconfirmed fact; C lost on a removable costume.
+
+**MAKE** — the sheet, 24×36, for the gate, the window, the co-op board:
+
+[Photograph: the newest model in the yard gravel, flat morning light, no gloss. The price card legible in its tape. The field edge behind, brown and wet.]
+
+A MACHINE THAT WORKS
+— road-size, the yard's own numerals
+
+not one that photographs well
+— one line under, half size
+
+0% financing — every machine on the lot
+— card weight; offer terms in the small print, where the rules put them
+
+Trusted here for forty years
+— along the bottom, at full weight: forty years is not fine print
+
+[your name, the phone, the row — as they stand on the card]
+
+Challenge at its weakest gate: a truck at forty — where is the sale? It holds: the machine, the 0%, and the forty years are the three largest things on the sheet; the sentence catches whoever slows at the gate.
+DELETE-THE-SEED: lift the price card and the numeral system collapses into any sale sheet — the seed carried, it did not decorate.
+
+SINGULARITY: the headline is the sentence you opened this room with. No dealer in the county can hang it. The seed was your own mouth.
+TONE: honest — the sheet claims nothing the yard cannot back. What would make it not land: the farmer who reads plain as cheap and gloss as newness; untested until it hangs.
+QUARANTINE (negative check): the words "seed," "taboo," "gate," "keep" appear nowhere on the sheet. Confirmed.
+Not verified: the shoot itself — light, mud, the card in the window; the exact disclosure terms your lender requires; whether the county reads plain as honest or as cheap.
+
+    Atelier: spring sale poster — tractor dealership        run: 6/6 · lane: executed
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (6): 1. catalog hero 2. "0%" slab 3. golden-hour field
+    4. forty-years strip 5. stacked-band skeleton
+    6. borrowed-object costume, liftable without loss (*fed from SELECT)
+    fit-carry: offer-terms disclosure — credit-advertising rules
+    seed: your sentence · the price card · gravel row + wet edge · tone: nothing the yard can't back
+    candidates: A work-order / B price-card / C seed-sack (self-generated)
+    keep: B — your words over your machine in your gravel; the paste hangs false
+    siblings: A held on an unconfirmed date · C culled on delete-the-seed
+    re-entries: 0 · loops: 0 · inheritance: new artifact
+    project assets: none yet · used-moves: 6
+    replenish: at 20 or two collisions — not triggered
+
+Your yard, your sheet — the bench is paid. And the koan room keeps your stool; the offer does not expire.

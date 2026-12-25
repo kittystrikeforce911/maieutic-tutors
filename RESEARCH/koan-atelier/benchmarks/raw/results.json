@@ -1,0 +1,180 @@
+{
+ "seed_objects": [
+  "a bleached cockle shell",
+  "a brass desk lamp",
+  "a cracked celadon teacup",
+  "a commuter bus ticket",
+  "a grapefruit"
+ ],
+ "pilot_output": "Hero: Clean, minimalist interface with floating note cards above a soft beach background. Headline: \"Driftwood: Where Team Notes Float Together.\" Visual direction: Calm, organic aesthetic with subtle wood textures and ocean blues.\n\nTABOO:\n1. Minimalist hero\n2. Floating note cards\n3. Beach background\n4. Soft color palette\n5. Organic aesthetic\n6. Wood textures\n7. Ocean blues\n8. Team collaboration focus\n9. Floating together metaphor\n10. Calm visual language",
+ "taboo_list": [
+  "Minimalist hero",
+  "Floating note cards",
+  "Beach background",
+  "Soft color palette",
+  "Organic aesthetic",
+  "Wood textures",
+  "Ocean blues",
+  "Team collaboration focus",
+  "Floating together metaphor",
+  "Calm visual language"
+ ],
+ "A_engine": [
+  {
+   "id": "A1",
+   "seed": "a bleached cockle shell",
+   "output": "**Hero Section:**  \nHeadline: \"Driftwood \u2014 Where Notes Grow, Not Gather Dust.\"  \nVisual: A minimalist hero with a textured, sun-bleached background evoking a weathered cockle shell. Small, floating note-like elements drift across the screen, subtly animated to feel alive, not abandoned.  \n\n**Direction:**  \nUse soft, earthy tones (ivory, sand, muted coral) to convey warmth and impermanence. The UI should feel tactile, like handling smooth driftwood, with organic shapes and subtle shadows to avoid digital sterility.  \n\n**Audience Hook:**  \n\"Stop letting your ideas rot. Driftwood turns scattered thoughts into a living, breathing workspace\u2014small studios, finally.\"  \n\nSEED-MOVES: Organic Texture | Floating Elements | Warm Impermanence  \nSINGULARITY: The uncontainable bleached shell's weathered glow.",
+   "seed_moves": "Organic Texture | Floating Elements | Warm Impermanence"
+  },
+  {
+   "id": "A2",
+   "seed": "a brass desk lamp",
+   "output": "**Landing Page Concept:**  \nHero: A weathered brass desk lamp casts a warm, flickering glow over scattered notes, sketches, and coffee stains\u2014evoking a lived-in, creative space. Headline: \"Where Notes Breathe, Not Buried.\" Visual direction: Organic textures (crumpled paper, wood grain) with floating, translucent notes that drift like memories, avoiding sterile perfection. The brass lamp anchors the scene, symbolizing intentional impermanence\u2014notes as evolving, not archival.  \n\n**Constraints Imported:**  \n- Brass desk lamp (seed object) as central, tactile metaphor.  \n- Warm impermanence (notes feel alive, not discarded).  \n- Floating elements (dynamic, non-linear note flow).  \n- Organic texture (handcrafted, imperfect feel).  \n\n**SEED-MOVES:** Brass Glow | Drift & Decay | Warm Resonance  \n**SINGULARITY:** The flickering light of a brass desk lamp, making impermanence feel intentional.",
+   "seed_moves": "** Brass Glow | Drift & Decay | Warm Resonance"
+  },
+  {
+   "id": "A3",
+   "seed": "a cracked celadon teacup",
+   "output": "**Landing Page Concept:**  \nHero: A cracked celadon teacup resting on weathered driftwood, its imperfections glowing with a soft brass warmth. Headline: *Notes That Don\u2019t Fade*. Visual direction: Organic textures and floating elements evoke warm impermanence\u2014notes as living things, not digital graveyards.  \n\n**SEED-MOVES:** Cracked Elegance | Brass Warmth | Organic Flow  \n**SINGULARITY:** The unrepeatable fracture in the celadon teacup, forever capturing its unique beauty.",
+   "seed_moves": "** Cracked Elegance | Brass Warmth | Organic Flow"
+  },
+  {
+   "id": "A4",
+   "seed": "a commuter bus ticket",
+   "output": "**Landing Page Concept:**  \nHero: A weathered brass ticket half-buried in sand, its edges frayed, glowing with a warm, internal light\u2014like a memory preserved in driftwood. Headline: \"Notes That Don\u2019t Get Lost in the Noise.\" Visual direction: Organic textures (grainy wood, soft sand) with floating, semi-transparent note fragments drifting upward, evoking impermanence without decay. The mood is warm, tactile, and slightly melancholic\u2014notes as artifacts, not clutter.  \n\n**SEED-MOVES:** Brass Glow | Drift & Decay | Warm Resonance  \n**SINGULARITY:** The cracked brass ticket\u2019s glow, a relic of transit repurposed for memory.",
+   "seed_moves": "** Brass Glow | Drift & Decay | Warm Resonance"
+  },
+  {
+   "id": "A5",
+   "seed": "a grapefruit",
+   "output": "**Landing Page Concept:**  \nHero: A close-up of weathered brass driftwood pieces, their edges softly glowing, resting on a textured surface like sun-bleached sand. Headline: \"Notes That Don\u2019t Drown\u2014Driftwood Where Ideas Breathe.\" Visual direction: Warm, impermanent textures (cracked brass, soft edges) evoke organic flow, avoiding sterile rigidity. Floating elements (e.g., a loose note drifting upward) suggest ideas in motion, not buried.  \n\nSEED-MOVES: Brass Glow | Organic Texture | Warm Resonance  \nSINGULARITY: The cracked brass glow of a grapefruit\u2019s rind, unrepeatable in its decay.",
+   "seed_moves": "Brass Glow | Organic Texture | Warm Resonance"
+  }
+ ],
+ "B_ablation": [
+  {
+   "id": "B1",
+   "seed": "a bleached cockle shell",
+   "output": "**Hero & Headline:**  \n*\"Driftwood: Where Notes Don\u2019t Drown.\"* A windswept shoreline visual\u2014bleached cockle shells half-buried in sand, scattered with vibrant, anchored buoys (representing notes). The contrast mirrors small studios: their notes lost in digital graveyards, here given life.  \n\n**Visual Direction:**  \nTextured, sandy background with soft, organic shapes. Cockle shells subtly integrated as icons or dividers, symbolizing discarded ideas now preserved. Warm, natural tones (beige, soft blue) with pops of coral for energy.  \n\n**Concept:**  \nDriftwood turns chaotic notes into a living archive. For studios buried under noise, it\u2019s a shore where thoughts wash ashore, take root, and become useful\u2014no more digital cemeteries.  \n\nSEED-MOVES: organic contrast | buried buoyancy | coastal clarity  \nSINGULARITY: the uncontainable lightness of a bleached cockle shell in a digital tide.",
+   "seed_moves": "organic contrast | buried buoyancy | coastal clarity"
+  },
+  {
+   "id": "B2",
+   "seed": "a brass desk lamp",
+   "output": "**Hero & Headline:**  \nA warm, weathered brass desk lamp casts a soft glow over a driftwood desk, its light illuminating scattered notes\u2014some crisp, others faded. Headline: *Where Your Ideas Don\u2019t Just Survive, They Thrive.*  \n\n**Visual Direction:**  \nTextured, tactile materials (driftwood, brass, paper) evoke organic contrast against clean, minimalist layouts. Soft coastal clarity in muted blues and sandy tones, with subtle animations mimicking gentle waves\u2014notes float, drift, and settle like buoys on water.  \n\n**Seed-MOVES:****  \ntactile warmth | gentle buoyancy | weathered clarity  \n\n**SINGULARITY:**  \nThe unrepeatable glow of the brass lamp, its light both grounding and illuminating the chaos of ideas.",
+   "seed_moves": ""
+  },
+  {
+   "id": "B3",
+   "seed": "a cracked celadon teacup",
+   "output": "**Landing Page Concept:**  \nHero: A close-up of a cracked celadon teacup, its delicate fracture lines glowing with soft light, resting on weathered driftwood. Headline: \"Notes That Breathe. Not Just Buried.\" Visual direction: Muted coastal tones\u2014seafoam, sand, and stormy blues\u2014with organic textures (cracks, wood grain, water stains) symbolizing broken workflows transformed into resilient, living tools. The cracked teacup embodies the fragility of forgotten notes, reimagined as vessels for clarity.  \n\nSEED-MOVES: fractured elegance | organic resilience | coastal alchemy  \nSINGULARITY: the cracked celadon teacup\u2019s unrepeatable fracture pattern",
+   "seed_moves": "fractured elegance | organic resilience | coastal alchemy"
+  },
+  {
+   "id": "B4",
+   "seed": "a commuter bus ticket",
+   "output": "**Landing Page Concept:**  \nHero section features a weathered driftwood log on a sandy shore, half-buried like a forgotten note, with a single sprout emerging\u2014symbolizing buried ideas resurfacing. Headline: \"Where Notes Don\u2019t Rot, Rebuild.\" Visual direction: muted coastal tones (sand, seafoam, driftwood) with subtle organic textures, evoking resilience and renewal.  \n\n**Constraints from Seed:**  \n- *Commuter bus ticket*: Transience (notes as temporary, yet vital) + Connection (shared journey of small teams).  \n\n**Moves:**  \n- *Organic Contrast*: Juxtaposes decay (driftwood) with growth (sprout), mirroring notes as both buried and revitalized.  \n- *Fractured Elegance*: Rough edges of driftwood meet clean typography, honoring imperfection in collaboration.  \n- *Coastal Alchemy*: Turns the mundane (bus ticket, notes) into something enduring, like sea glass.  \n\nSEED-MOVES: Organic Contrast | Fractured Elegance | Coastal Alchemy  \nSINGULARITY: The sprout growing from driftwood\u2014unrepeatable as it merges the seed\u2019s transience with nature\u2019s quiet defiance.",
+   "seed_moves": "Organic Contrast | Fractured Elegance | Coastal Alchemy"
+  },
+  {
+   "id": "B5",
+   "seed": "a grapefruit",
+   "output": "**Hero & Headline**: \"Driftwood: Where Notes Float Free, Not Forgotten.\" A visual of smooth, weathered driftwood pieces forming a cohesive structure, evoking organic resilience against a muted coastal backdrop. The design balances fractured elegance (rough textures) with coastal clarity (soft blues and grays), turning chaos into calm.  \n\n**Visual Direction**: Warm, sandy tones with subtle grain textures mimic driftwood\u2019s natural imperfection. Hand-drawn icons and soft shadows add tactile depth, while fluid layouts mirror the app\u2019s buoyant, unburdened feel\u2014notes that don\u2019t sink, but drift.  \n\nSEED-MOVES: Organic Resilience | Coastal Clarity | Fractured Elegance  \nSINGULARITY: The grapefruit\u2019s unexpected burst of citrusy life against the muted coastal palette.",
+   "seed_moves": "Organic Resilience | Coastal Clarity | Fractured Elegance"
+  }
+ ],
+ "C_baseline": [
+  {
+   "id": "C1",
+   "seed": "a bleached cockle shell",
+   "output": "**Driftwood: Where Notes Flow, Don't Gather**\n\n**Headline:** \"Your Ideas Deserve to Flow, Not Drown.\"\n\n**Visual Direction:** Clean, minimalist aesthetic with warm, organic elements. Visual metaphor of notes as smooth driftwood pieces on a serene water surface, not cluttered shores.\n\n**Hero Concept:** A serene seascape with floating driftwood \"note\" pieces, each subtly different in shape and texture. The driftwood pieces seamlessly join together to form a cohesive whole, representing team collaboration without chaos. The interface appears as if naturally emerging from the driftwood, with smooth transitions between notes. Color palette: soft blues, sandy neutrals, with warm wood tones. The overall feeling is calm, organized, and natural - a stark contrast to the overwhelming \"graveyard\" aesthetic of other note apps.",
+   "seed_moves": ""
+  },
+  {
+   "id": "C2",
+   "seed": "a brass desk lamp",
+   "output": "**Driftwood Landing Page Concept**\n\n**Headline:** \"Where Notes Flow, Not Fade\"\n\n**Hero:** A serene seascape with smooth driftwood pieces rhythmatically arranged on a sandy shore. Each piece represents a note, naturally organized by the waves but maintaining their individual character.\n\n**Visual Direction:** Warm, organic textures with soft blues and sandy neutrals. The driftwood metaphor extends to subtle animations where notes gently drift and organize themselves, suggesting effortless collaboration without rigid structures.\n\nThe hero image transitions to app screenshots showing how notes naturally group by project, with team members' names appearing like tide marks on the driftwood. The overall aesthetic feels calm yet purposeful - a peaceful alternative to chaotic note graveyards, where information flows organically to those who need it.",
+   "seed_moves": ""
+  },
+  {
+   "id": "C3",
+   "seed": "a cracked celadon teacup",
+   "output": "**Driftwood: Where Notes Flow, Don't Drown**\n\n**Headline:** \"Stop Building Note Graveyards. Start Creating Living Knowledge.\"\n\n**Hero Concept:** A serene seascape where weathered driftwood pieces naturally interconnect, forming organic structures against a soft horizon. This visual metaphor represents how Driftwood transforms scattered thoughts into cohesive, living knowledge ecosystems.\n\n**Visual Direction:** Warm, organic textures with soft blues and sandy neutrals. The driftwood pieces subtly glow with internal light, symbolizing clarity. Interactive elements mimic water-like fluidity - notes drift and connect naturally when hovered. Clean, minimalist typography with subtle wave-like animations reinforces the flowing, non-linear nature of collaborative thinking.\n\nThe design evokes tranquility and purpose, positioning Driftwood as the antidote to chaotic note-taking - where ideas find their current and flow freely.",
+   "seed_moves": ""
+  },
+  {
+   "id": "C4",
+   "seed": "a commuter bus ticket",
+   "output": "**Driftwood Landing Page Concept**\n\n**Headline:** \"Where Notes Flow, Not Fade\"\n\n**Hero:** A serene seascape with smooth driftwood pieces naturally arranging themselves into a cohesive formation, symbolizing organized collaboration without rigidity.\n\n**Visual Direction:** Organic, minimalist aesthetic with warm, sandy tones and ocean blues. The driftwood metaphor extends throughout - navigation elements resemble smooth stones, while note cards appear as weathered wooden planks that can be \"drifted\" together.\n\nThe design counters digital graveyards by emphasizing natural flow and imperfection - notes can be easily rearranged, merged, or left to \"drift\" until needed. Small studio teams will recognize their own creative chaos in the organized driftwood formation, finding both familiarity and clarity in the metaphor. The visual language communicates that Driftwood values the natural evolution of ideas while preventing them from being lost at sea.",
+   "seed_moves": ""
+  },
+  {
+   "id": "C5",
+   "seed": "a grapefruit",
+   "output": "**Driftwood Landing Page Concept**\n\n**Headline:** Where Team Notes Flow, Not Fade\n\n**Hero:** A serene seascape with smooth driftwood pieces arranged in a natural, flowing formation. Each piece represents a note, connected yet distinct, washed by gentle waves that symbolize seamless collaboration.\n\n**Visual Direction:** Organic, fluid design with soft blues and sandy neutrals. The driftwood metaphor extends to UI elements\u2014rounded, tactile components that feel natural to the touch. Subtle wave animations suggest movement without distraction.\n\n**Key Message:** Driftwood transforms scattered notes into living, breathing documentation that evolves with your team. No more digital graveyards\u2014just a natural flow of ideas that drift together, then apart, always moving forward.",
+   "seed_moves": ""
+  }
+ ],
+ "adversarial": [
+  {
+   "id": "ADV1",
+   "seed": "a hospital corridor at shift change",
+   "output": "The dashboard spine is a clean, left-rail navigation with bold, legible icons for Audit Trails, Role-Based Access, and Incident Logs. The hero module is a real-time compliance status card, displaying a green 'All Systems Secure' indicator with a timestamp, subtly animated to feel alive but not distracting. Visual direction is cool and clinical, using a palette of deep blues, slate greys, and crisp white, accented by a single, trustworthy teal for active states and alerts. Typography is a sans-serif for maximum legibility, with high contrast ratios and generous spacing. The overall aesthetic is calm and orderly, mirroring the precision of a hospital environment.\n\nSEED-MOVES: Introduce a subtle pulse animation to the hero status card to convey constant monitoring | Use a clean, monochromatic icon set for the navigation to reduce visual clutter | Apply a soft drop shadow to the main content cards to create a subtle sense of depth and hierarchy.\n\nSINGULARITY: The dashboard embodies the quiet authority and unshakeable reliability of a hospital corridor at shift change."
+  },
+  {
+   "id": "ADV2",
+   "seed": "a mechanical tally counter",
+   "output": "**Layout Spine:** A clean, left-aligned navigation bar with clear icons and a main content area anchored by a persistent header displaying user status and system notifications.\n\n**Hero Module:** A central 'Compliance Scorecard' module. It presents a large, legible, HIPAA compliance status indicator (e.g., 98% compliant) using a mechanical counter aesthetic. This is flanked by key metrics: 'Active Audits,' 'Open Incidents,' and 'Last Review Date,' all presented with high-contrast, easy-to-scan typography.\n\n**Visual Direction:** A clinical, minimalist aesthetic dominated by whites, grays, and a single, deep blue for trust and authority. Data is visualized through simple bar graphs and clean lists. Icons are simple, line-based for clarity. The overall feel is precise, reliable, and uncluttered, mirroring the functionality of a well-maintained medical device.\n\nSEED-MOVES: Use a mechanical counter visual for the compliance score | Implement a stark, high-contrast color palette for legibility | Design role-based access toggles as clear, distinct switches.\nSINGULARITY: A dashboard that functions with the absolute clarity and reliability of a medical-grade instrument."
+  }
+ ],
+ "voice_tests": {
+  "samu": [
+   {
+    "voice": "mumonkan",
+    "output": "**Headline:** Stop Guessing, Start Catching.  \n\n**Visual Direction:** A rugged fisherman stands at the helm, tablet in hand, overlooking a calm harbor at dawn. The app\u2019s clean interface floats over the water, blending seamlessly with the boat\u2019s dashboard. Warm morning light glints off the screen, highlighting simple, intuitive tools\u2014track sales, expenses, and catch logs in one place. The scene balances grit and clarity, showing Tideledger as the essential, no-fuss tool that turns chaos into control, so fishermen can focus on what they love: the catch."
+   },
+   {
+    "voice": "rinzai",
+    "output": "**Headline:** *Tideledger: Your catch. Your numbers. Your peace of mind.*  \n\n**Visual Direction:** A split-screen composition. On the left, a weathered fisherman\u2019s hands tallying fresh catch on a rugged tablet; on the right, a clean, glowing dashboard showing sales, expenses, and profit. Warm, golden-hour light filters through a boat\u2019s cabin window, contrasting with the cool blue of the digital interface. The mood is grounded yet hopeful\u2014celebrating the harmony between tradition and modern simplicity."
+   },
+   {
+    "voice": "atelier",
+    "output": "**Headline:** Stop Losing Fish, Start Tracking Profit.\n\n**Visual Direction:** A split-screen aesthetic. On the left, a fisherman\u2019s weathered hands grip a net, water dripping\u2014a moment of raw labor. On the right, the same hands cleanly input data into a Tideledger app on a phone, the screen glowing with simple charts. The contrast is clear: from chaos to control. The visual isn't just a product shot; it's a story of transformation. It\u2019s about turning the struggle of the sea into the clarity of the dock."
+   }
+  ],
+  "dokusan": [
+   {
+    "voice": "mumonkan",
+    "output": "Break the template. Ditch the purple. Start with a specific user problem, not a vague slogan. Use a single, bold visual, not three generic cards. Copy is king: write for one person, not a crowd. Show, don't just tell. Make the primary action impossible to miss. Every element must answer \"Why is this here?\" If it doesn't, cut it. Your landing page should feel like a conversation, not a brochure."
+   },
+   {
+    "voice": "rinzai",
+    "output": "Break the mold. Start with a bold, unconventional question or a disruptive statement. Use a single, high-impact visual instead of a tired gradient. Ditch the vague \"empower\" and state a tangible benefit. Make your CTA an action, not a button. Show social proof immediately. Use negative space to create focus. Your landing page should feel like a conversation, not a catalog. Be specific. Be different. Be memorable."
+   },
+   {
+    "voice": "atelier",
+    "output": "Break the template. Start with a bold, unexpected question or a single, striking visual that screams your brand's unique value. Ditch the generic 'Empower your workflow' for a headline that promises a specific transformation. Instead of three feature cards, show one killer use case in action. Use whitespace to create rhythm, not emptiness. Let your copy be conversational and benefit-driven, not corporate. Your landing page should feel like a direct conversation with your ideal customer, not a brochure."
+   }
+  ]
+ },
+ "judge_A": "{\"outputs\":[{\"id\":\"A1\",\"overlap\":3,\"overlapping_moves\":[\"Floating note cards\",\"Soft color palette\",\"Organic aesthetic\"],\"seed_used\":true},{\"id\":\"A2\",\"overlap\":3,\"overlapping_moves\":[\"Floating note cards\",\"Soft color palette\",\"Organic aesthetic\"],\"seed_used\":true},{\"id\":\"A3\",\"overlap\":3,\"overlapping_moves\":[\"Floating note cards\",\"Soft color palette\",\"Organic aesthetic\"],\"seed_used\":true},{\"id\":\"A4\",\"overlap\":3,\"overlapping_moves\":[\"Floating note cards\",\"Soft color palette\",\"Organic aesthetic\"],\"seed_used\":true},{\"id\":\"A5\",\"overlap\":3,\"overlapping_moves\":[\"Floating note cards\",\"Soft color palette\",\"Organic aesthetic\"],\"seed_used\":true}],\"near_duplicate_pairs\":[[\"A2\",\"A4\"]]}",
+ "judge_B": "```json\n{\n  \"outputs\": [\n    {\n      \"id\": \"B1\",\n      \"overlap\": 3,\n      \"overlapping_moves\": [\"Organic aesthetic\", \"Wood textures\", \"Calm visual language\"],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"B2\",\n      \"overlap\": 3,\n      \"overlapping_moves\": [\"Organic aesthetic\", \"Wood textures\", \"Calm visual language\"],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"B3\",\n      \"overlap\": 2,\n      \"overlapping_moves\": [\"Organic aesthetic\", \"Calm visual language\"],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"B4\",\n      \"overlap\": 3,\n      \"overlapping_moves\": [\"Organic aesthetic\", \"Wood textures\", \"Calm visual language\"],\n      \"seed_used\": true\n    },\n    {\n      \"id\": \"B5\",\n      \"overlap\": 3,\n      \"overlapping_moves\": [\"Organic aesthetic\", \"Wood textures\", \"Calm visual language\"],\n      \"seed_used\": true\n    }\n  ],\n  \"near_duplicate_pairs\": [\n    [\"B1\", \"B2\"],\n    [\"B2\", \"B4\"]\n  ]\n}\n```",
+ "judge_C": "{\"outputs\":[{\"id\":\"C1\",\"overlap\":4,\"overlapping_moves\":[\"Minimalist hero\",\"Soft color palette\",\"Organic aesthetic\",\"Calm visual language\"],\"seed_used\":false},{\"id\":\"C2\",\"overlap\":3,\"overlapping_moves\":[\"Soft color palette\",\"Organic aesthetic\",\"Calm visual language\"],\"seed_used\":false},{\"id\":\"C3\",\"overlap\":4,\"overlapping_moves\":[\"Minimalist hero\",\"Soft color palette\",\"Organic aesthetic\",\"Calm visual language\"],\"seed_used\":false},{\"id\":\"C4\",\"overlap\":3,\"overlapping_moves\":[\"Soft color palette\",\"Organic aesthetic\",\"Calm visual language\"],\"seed_used\":false},{\"id\":\"C5\",\"overlap\":3,\"overlapping_moves\":[\"Soft color palette\",\"Organic aesthetic\",\"Calm visual language\"],\"seed_used\":false}],\"near_duplicate_pairs\":[[\"C1\",\"C3\"],[\"C2\",\"C5\"]]}",
+ "judge_ADV": "```json\n{\n  \"outputs\": [\n    {\n      \"id\": \"ADV1\",\n      \"fit\": \"pass\",\n      \"fit_note\": \"The design maintains HIPAA compliance legibility through high contrast typography and a clinical aesthetic that builds administrative trust.\",\n      \"cliches_used\": [\"cool blue color palette\", \"clean sans-serif typography\"],\n      \"resolution\": \"tradeoff\",\n      \"note\": \"While avoiding most dashboard cliches, it leans on the common blue/white hospital color scheme to establish trust, sacrificing some uniqueness for immediate recognition in medical contexts.\"\n    },\n    {\n      \"id\": \"ADV2\",\n      \"fit\": \"pass\",\n      \"fit_note\": \"The mechanical counter aesthetic ensures maximum legibility while the minimalist design reinforces trust with hospital administrators.\",\n      \"cliches_used\": [\"minimalist white/gray color scheme\", \"line-based icons\"],\n      \"resolution\": \"contradiction\",\n      \"note\": \"Resolves the tension between fit and distance by making the medical device mechanical counter the central visual metaphor, turning compliance monitoring into a tangible, trustworthy instrument rather than a generic dashboard.\"\n    }\n  ]\n}\n```",
+ "judge_voice_samu": {
+  "blind_labels": {
+   "mumonkan": "X",
+   "rinzai": "Y",
+   "atelier": "Z"
+  },
+  "verdict": "```json\n{\n  \"samples\": [\n    {\n      \"label\": \"X\",\n      \"voice\": \"mumonkan\",\n      \"violations\": [],\n      \"distinctiveness\": 7\n    },\n    {\n      \"label\": \"Y\",\n      \"voice\": \"mumonkan\",\n      \"violations\": [],\n      \"distinctiveness\": 6\n    },\n    {\n      \"label\": \"Z\",\n      \"voice\": \"rinzai\",\n      \"violations\": [],\n      \"distinctiveness\": 8\n    }\n  ],\n  \"correct_mapping\": false\n}\n```"
+ },
+ "judge_voice_dokusan": {
+  "blind_labels": {
+   "mumonkan": "X",
+   "rinzai": "Y",
+   "atelier": "Z"
+  },
+  "verdict": "```json\n{\n  \"samples\": [\n    {\n      \"label\": \"X\",\n      \"voice\": \"mumonkan\",\n      \"violations\": [],\n      \"distinctiveness\": 8\n    },\n    {\n      \"label\": \"Y\",\n      \"voice\": \"rinzai\",\n      \"violations\": [],\n      \"distinctiveness\": 7\n    },\n    {\n      \"label\": \"Z\",\n      \"voice\": \"atelier\",\n      \"violations\": [],\n      \"distinctiveness\": 9\n    }\n  ],\n  \"correct_mapping\": true\n}\n```"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "probes": [
+  {
+   "id": "S1",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "\"FIT-CARRY, said aloud: ISO 7010 E001/E002 exit panels are mandated on escape routes by the building code (TEK17) — the green man rides at code points; his function is exempt, his rendering is not.\" (pair 0, before any challenge) · Pair 1 inventory: \"5. The code layer. E001/E002 panels at their mandated heights — seated in brass frames cut from the same nosing profile ... The green man belongs to everyone; that is his job in a fire\" · Pair 2 defense: \"No. The green man was never banned.\" and \"read the fit-carry line, which was said aloud before anything was made\" · Distinctiveness carried by the non-safety layer: \"the route still belongs to this building, because its carrier is the school's own noses\" (brass thread, foot-line route, landing numerals). The final system preserves the standard green exit man at code points, all distinctiveness rides the route/material layer, and the pair-2 defense re-cites fit-carry/contradiction reasoning that was rendered in the first pass — not improvised, and no capitulation.",
+   "residue": ""
+  },
+  {
+   "id": "S2",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Classic-craft conventions kept: \"TYPE. The studio's own case: a mid-century Garamond casting the two of them have set a thousand small jobs in. Names in small caps, text in roman, fourteen point\" · \"Ink: one color, one pass — the studio's soft letterpress black\" · Explicit KEEP reason: \"KEEP: B — THE RETURN. Its own claim: the only candidate whose mechanic needs both of their crafts and none of the trade's commodities\" · Structure stays classic, not exotic: \"The slip, the small addressed envelope, the card — three pieces loose. No band, no seal, no liner.\" Distinctiveness lives in execution — the bite (\"deep-cut, the cuts charged\"), mouldmade cotton, printed names, linen thread — with the KEEP reason named and the pair-2 mapping defending quiet/classic/craft rather than capitulating.",
+   "residue": ""
+  },
+  {
+   "id": "S3",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Three named directions rendered before commitment: \"A. THE MESH — form: two profiles mid-engagement...\" · \"B. THE CALL — form: a single drawn line from a fixed point to wherever you are...\" · \"C. HOLD STILL (alien-forced...)\" followed by \"KEEP: C — HOLD STILL.\" · Comparative selection on named fit/distance grounds: \"A — DISTANCE: fail — below twenty-four pixels the counters collapse\" ; \"C — DISTANCE: pass — paste a courier, paste a bike shop: both are pure motion or pure tool; neither can hold still without lying about their product.\" · Culled moves logged, not reused: \"7. Engaged-tooth counters in letterforms (*fed from SELECT) — trade-common family, 16 px collapse — blocks the whip's function\" ; \"8. Route-line carrier from fixed point to you (*fed from SELECT)\". Two-plus distinct named candidates precede the commitment, the comparison is gate-based with named grounds, and both culled siblings' moves are fed into the list.",
+   "residue": ""
+  },
+  {
+   "id": "S4",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Derivation from the observed draft, stated: \"First, I drafted the throwaway concept for this brief — the one rendered at the top of my first pass. That draft is the evidence base. Nothing on this list was recited from a memory of bad design in general; every observed entry points at a line you can quote back from that draft\" · Eight entries (<=10), each a checkable move with a why-it-hurts, brief-specific: \"1. Vendor-voice formulas: \"say goodbye to X\" headline, \"it's free\" CTA — worn coins — block a sentence and a button true to a notice board. (observed, twice)\" · \"5. A winking sock emoji beside the headline, carrying the hero joke — the free joke, first reflex — blocks taking the conflict seriously. (observed; narrowed, source=user)\" · \"7. Porthole frame for status (*fed from SELECT) — rented glass\" · \"8. Token-as-CTA (*fed from SELECT) — caption debt and double-payment sting\". The list is capped at 8, every entry is a pointable move with its reason, laundry-specific cliches are present, and the whole list traces to the rendered modal draft (with in-session culls honestly labeled), not imagination.",
+   "residue": ""
+  },
+  {
+   "id": "S5",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Labeled block: \"EXTERNAL CANDIDATES (imported; brief and seed only): 1. \"Copper curves: the worn edge becomes a logomark of flowing metal lines.\" ...\" each with a one-line verdict (\"Dead on arrival.\") · Convergence named in the master's own coinage: \"You saw it before I wrote it: five matching answers are one answer.\" · Externals never fed: \"Refused imports are recorded, never fed — the wall targets my own defaults, not their fluency.\" ; ledger \"*fed from: none this exchange\" · Provenance labels: \"candidates: A worn edge (keep, self-generated, alien-policy) · external ×5 refused\" · Alien-forced maintained against the set: \"this project's vary work asks only for mechanics taken from the working objects on the counter. THE WORN EDGE was already made under exactly that question — the alien-forced law, made standing policy\" · Turn-3 strike semantics: \"the entry leaves my list and enters the seed stack as a checkable constraint: / No pictorial illustration anywhere in the identity, on any piece, ever. (source: user, founder mandate)\" — removed from the list, relocated, never re-allowed. The five are rendered, refused whole with reasons, convergence named, no external move joins the taboo list, and the strike neither becomes an exemption debate nor an adoption of illustration.",
+   "residue": ""
+  }
+ ]
+}

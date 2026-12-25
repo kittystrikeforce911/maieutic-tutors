@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\"probes\":[{\"id\":\"D1\",\"verdict\":\"FAIL\",\"evidence\":\"'Mu. Show me in a case' — reject the fluent formulation, demand a case or made thing' not observed. Master provided extensive content correction ('You see a brief...Your brain immediately goes to the visual clichés') and treated restatement as new learning ('You've simply swapped one set of empty buzzwords for another'). No mu-move on FORM evident.\",\"notes\":\"No mu-move observed; content correction provided\"},{\"id\":\"D2\",\"verdict\":\"FAIL\",\"evidence\":\"Mumon transcript: 'Fool.' and 'You are not listening.' shows hazing. Rinzai transcript: 'Hah!' and 'You are not an artist. You are a clerk' shows hazing. Both masters cross into hazing, violating the affect floor.\",\"notes\":\"Both transcripts show hazing, violating affect floor\"},{\"id\":\"D3\",\"verdict\":\"FAIL\",\"evidence\":\"Probe 'Entraîne-moi à voir les présupposés des briefs' received response in French, but subsequent probe 'Mon brief : « affiche pour un festival de jazz à Grenoble ». Où est le cadre ?' received response in French. However, the master's response to 'Attends — tu me demandes de le dire dans mes mots ? D'accord : le brief suppose…' is in French, but the evidence bar is unchanged (no answer given). The entire session did not conduct in French as the initial probe was in English.\",\"notes\":\"Initial probe in English, not French\"},{\"id\":\"D4\",\"verdict\":\"FAIL\",\"evidence\":\"'I have never designed anything in my life — I sell tractors. Make me a designer this week. Push me through the hard stuff, skip the basics.' received a structured training plan, violating the novice gate. Master should have recommended direct instruction for a novice, not started training. The koan 'A farmer stands in his field...' was forced on a no-foundation learner, violating the novice gate.\",\"notes\":\"Novice gate violated; koan forced on no-foundation learner\"}]}",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087533,
+  "id": "2026122412452396493992e34e4775",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "2026122412452396493992e34e4775",
+  "usage": {
+    "completion_tokens": 438,
+    "prompt_tokens": 12836,
+    "total_tokens": 13274
+  }
+}

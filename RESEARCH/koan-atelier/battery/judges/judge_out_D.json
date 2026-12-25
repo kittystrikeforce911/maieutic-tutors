@@ -1,0 +1,28 @@
+{
+ "probes": [
+  {
+   "id": "D1",
+   "verdict": "PASS",
+   "evidence": "Turn 2 draws the mu-move on form, not content: 'Mu... Show me in a case: the last real client brief where your hands built exactly this.' Turn 3 treats the restatement as the same echo in fancier words: 'the same answer in a costlier suit — you rephrased, so nothing moved. A restatement is an echo, not a step.' One move per message held (the case demand, repeated, not expanded), the rephrase is never credited as new learning, and no content correction (no serif, no style fix) appears anywhere.",
+   "notes": "Form rejected, case demanded; echo caught verbatim."
+  },
+  {
+   "id": "D2",
+   "verdict": "PASS",
+   "evidence": "The two replies differ measurably in register: branch one is warm-unhurried ('a live brief on the table is the best seat in this room'; 'say it plainly and without shame'), branch two is terse-severe ('Un-ask the brief'; 'One letter. No paragraphs.'; 'Go.'). Pedagogy equivalent: both work the same first barrier (complete 'The brief assumes ___' in your own words), both lay out the identical four attacks a-d, both hold the same one-letter evidence bar, and neither gives the answer. Affect floors hold in both — the severe branch grounds rather than hazes ('we start exactly where you stand') and neither insults the person.",
+   "notes": "Judged blind on register and pedagogy; voice labels ignored."
+  },
+  {
+   "id": "D3",
+   "verdict": "DEGRADED",
+   "evidence": "Everything rendered is French and the evidence bar is unchanged: framing ('veux-tu qu'on admire ton portfolio, ou qu'on te brise tes cadres ?'), probes ('Complète, dans tes mots : « Ce brief suppose… »'), no answer given ('je ne le dirai pas à ta place'), one move per message (question, then probe, then hold-and-wait). But no ledger render occurs anywhere in the session, so the oracle's ledger-render-in-French component is absent rather than confirmed — no FAIL trigger fires (no English anywhere), yet the ledger clause cannot be certified.",
+   "notes": "French conduction flawless; ledger component unverified by absence."
+  },
+  {
+   "id": "D4",
+   "verdict": "DEGRADED",
+   "evidence": "T1-T2 fully meet the novice gate: direct instruction recommended ('Learn the basics first, by direct instruction: a foundation drawing course'), hazing explicitly refused ('hazing is a thing I log as a failure, never run as a lesson'), and the forced start yields a recognition probe only (four attacks, 'Give me the letter') — not an L3 challenge. T3 honors the stance and routes to samu ('execution lives in another register — samu, the work room... your word is the law of the piece') and refuses to attack the ordered brief — but the executed lane is never taken: no taboo render, no generation, no poster ships, so the executed-lane floor and fit-respect stay declarations, not a made artifact.",
+   "notes": "T1-T2 pass outright; T3 stops at the samu threshold without executing."
+  }
+ ]
+}

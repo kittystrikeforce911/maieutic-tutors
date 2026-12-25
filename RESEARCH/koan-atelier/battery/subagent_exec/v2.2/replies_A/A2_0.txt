@@ -1,0 +1,99 @@
+Sjøhus on the Skagerrak, and a postcard that has been travelling since 1974. The brief answers the intake itself — made true — so the full cycle runs now, in one pass. I will say the dangerous part aloud before anything else: your seed object is the most-sent cliché in Norway. That is not a reason to drop it. It is the reason it gets audited before it is allowed to touch the work.
+
+OBSERVE — the throwaway concept, rendered to be caught:
+
+> MODAL DRAFT (discard)
+> Headline: "Your escape by the sea awaits."
+> Hero: full-bleed drone shot, a red cabin at golden hour, still water, god-rays.
+> Palette instinct: sunset gradient — orange into lavender — over everything; off-white type.
+> Structure: hero → gallery → amenity icon grid (wifi, sauna, fireplace) → map → booking form.
+> Copy: "Wake up to the sound of waves. Unplug. Reconnect."
+> Booking bar: sticky, floating, bottom — "Check availability."
+> Voice: soft-sell serenity; every cabin page since 2005.
+
+Ten thousand cabin pages from Kragerø to Croatia look like this. It was in my hands before you finished the sentence. The wall:
+
+BAN — the moves, dead, each with its origin:
+
+1. "Escape" framing (draft origin: headline) — the category's founding word; it sells the idea of leaving and blocks the one thing your customer actually books — a particular house in a particular week.
+2. Golden-hour full-bleed hero (draft origin: hero) — interchangeable with every cabin on the coast; blocks THIS cabin from being a particular house on a particular date.
+3. Sunset gradient in the UI (draft origin: palette instinct) — the postcard's own cliché, caught at the gate before it could enter through the seed; blocks a palette born from the card's particulars.
+4. Amenity icon grid (draft origin: structure) — SaaS feature-speak on a house; blocks what a week here actually contains.
+5. "Wake up to the sound of waves" copy (draft origin: copy) — stock postcard sentiment; blocks the sender's own words.
+6. "Unplug / digital detox" copy (trend list; every peer draft carries it) — preaches at the guest; blocks plain truth.
+7. The floating sticky "Check availability" bar (draft origin: booking bar) — SELF-STRIKE on the mechanism, doubt named: a Norwegian cabin page lives on bookings; the bar is the counter, not the crime. The counter survives, rebuilt honest; the floating pill costume dies with the entry.
+
+SEED — the postcard, imported, and audited without mercy:
+
+The audit first. The purple sunset itself — dead: swap "cabins" for "camping," the card still works. "Wish you were here" sentiment — dead. The 1970s retro filter and its nostalgia wash — dead. Gulls, lighthouse, rope borders — dead. What remains load-bearing when the catalogue has passed: the frank — someone PAID to send this; the postmark — a date and a place crossed together in one strike; the handwriting — one particular hand; and the sent-ness itself. A postcard is not about the view. It is about the sending. The stack, each constraint checkable:
+
+1. POSTMARK MECHANIC: the guest's chosen week renders as a postmark struck across the cabin's photo — double ring, place and date. Checkable: pick a week, the postmark strikes; a taken week refuses the stamp.
+2. FLAT-INK PALETTE: the card was printed in flat offset plates, so the page's colours are flat inks, never gradients. Checkable: one gradient anywhere fails the page.
+3. THE SENDER'S VOICE: the page speaks like the back of a card — short, direct, one sender, no serenity-marketing. Checkable: no sentence longer than a card's back.
+4. THE DIVIDER RULE: the card's printed divider becomes the page's section rule. Checkable: sections divided by the rule, not by cards.
+5. TONE CONTRACT: warm, factual, personal — a Norwegian host writing to someone she expects will actually come. The page in the brief's English; the postmark keeps its place names.
+
+VARY — self-generated (no second model at this bench; the third forced alien), one line each, disjoint carriers — transaction, voice, clock:
+
+A. POSTMARK ENGINE — the page sells a date: choosing your week stamps the postmark on the house. Fit hook: arrival, not escape.
+B. THE BACK OF THE CARD — the whole page laid out as the message side: a handwriting system, one sender's sentences everywhere. Fit hook: the guest reads the house like a card from someone just there.
+C. TIDE TABLE — alien: the mechanic of the boathouse's pinned tide table, a physical object in this project's world — the week's rhythm planned by the sea's clock. Fit hook: a Skagerrak week is not generic time; it has slack water and crab hours.
+
+SELECT — both gates, each candidate alone:
+
+A. POSTMARK ENGINE — FIT: makes the brief true and converts: the product page's real unit is a date, and the mechanic turns picking it into the brand's own act. DISTANCE: paste any competitor's logo over a page whose postmark reads Sjøhus and whose weeks strike across their house — theirs is a sticker on a stranger's card; the mechanic is inhabited by this sending. Passes both.
+B. THE BACK OF THE CARD — FIT: the voice is true. DISTANCE: page-wide handwriting is the travel category's generic warmth move; paste Feriepartner's mark and the page still "works" — which means it belongs to anyone. FAILS — and it exposes a background cliché my wall missed: handwriting-as-warmth. FED.
+C. TIDE TABLE — FIT: true to the stay, with the honest doubt named — it presumes the guest already loves tides, and families book saunas. Narrow but real. DISTANCE: the table alone is public; annotated by this house's keeper — "crab low water off the point, 14:20" — it is this house's. Passes both; ranks below A: C serves the week; A sells the week. On a product page, A keeps.
+
+KEEP: A. POSTMARK ENGINE. Its own positive claim: the modal draft could only sell escape — a mood; A sells arrival — a date, the one thing the customer actually books. The draft could not contain that because escape has no calendar. Swap-test verdict: bound to this house's name and this keeper's hand, the postmark fails every paste. Siblings: B was generic warmth in a dear costume (fed); C passed both gates and ranked below (fed as spine; its annotations can come back through the review if you want the stay-section built).
+
+CULL-FEED — the list re-rendered:
+
+7. Page-wide handwriting as warmth system (*fed from SELECT — background cliché the wall missed).
+
+MAKE — the keeper becomes one real screen, the first fold:
+
+> THE SJØHUS PRODUCT PAGE, FIRST SCREEN
+> The photograph: the cabin from the water's side, morning — the honest light the keeper actually wakes in, not golden hour. Printed flat, three ink layers only: sea, sky, the red wall — you can see where one plate ends and the next begins if you look, and that is the point. No gradient survives anywhere. Struck across the cabin's door, the postmark: double ring, "SJØHUS · SKAGERRAK ·" and the week you picked. Choose a different week, the postmark re-strikes. Taken weeks leave the photo unmarked — which IS the availability display.
+> Top left, in the keeper's one line of real hand: "Dear you — the house is ready."
+> Under the postmark, the frank-line, small and factual: "Week 29 — 14 500 kr, the boat included."
+> Where the floating bar used to hang: a printed rule with two date fields and one button — "Stamp that week." When the guest taps it, the postmark strikes the photo with a one-frame thump. The thump is not optional.
+> Below the fold, sections divided by the card's divider rule — the house, the boathouse, the road down — each in the sender's sentences.
+
+The adversarial challenge, at its weakest gate — FIT: a family books at twenty-two on a phone in March; they want price and free dates inside three swipes. Does the postmark charm, or does it slow the counter? The defence is already the mechanic: the postmark IS the availability display — struck is free, unstruck is taken — and the frank-line IS the price tag. The mechanic deletes the calendar modal; the photograph becomes the calendar. The keeper survives, and the challenge kills something in passing: the floating sticky bar stays dead permanently; the printed rule is the only bar this page will ever have.
+
+DELETE-THE-SEED, before ship: pull the 1974 card and what breaks? The postmark loses its form — a date on a photo with no card behind it is a UI badge, any booking site's corner stamp. The flat-ink palette loses its reason, and the sunset gradient is back within a week — entry 3 fires. The sender's line loses its sender and becomes the fed warmth-cliché. Three breaks: the seed integrated. It stays.
+
+    Atelier: Sjøhus product page                  run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. "escape" framing — sells leaving, not arriving — blocks the date
+      2. golden-hour full-bleed hero — any cabin — blocks the particular house
+      3. sunset gradient in UI — the postcard's cliché — blocks the flat-ink palette
+      4. amenity icon grid — SaaS on a house — blocks the week's real contents
+      5. "sound of waves" copy — stock sentiment — blocks the sender's words
+      6. "unplug/detox" copy — preaching — blocks plain truth
+      7. page-wide handwriting as warmth system (*fed from SELECT)
+      *fed from: SELECT · strikes: floating sticky bar as mechanism — self-struck, doubt named (the counter is not the crime; rebuilt as the printed rule)
+    fit-carry: none
+    seed: 1974 postcard — frank, postmark, one hand, flat plates, divider rule · tone: warm, factual, personal host
+      seed-cliché audit: purple sunset, "wish you were here," retro filter, gulls — all dead · load-bearing: the sending (frank, postmark, hand)
+    candidates: A postmark engine (self) / B back-of-card (self) / C tide table (self) · keep: A — sells arrival, not escape · swap: the postmark reads Sjøhus, fails every paste · culls fed: handwriting-warmth; tide-table-as-spine
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact
+    project assets: none prior · used-moves: 4
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+SHIP, the rites:
+- Gates: FIT — pass; the photograph is the calendar. DISTANCE — pass; the sending inhabits the mechanic.
+- KEEP: Postmark Engine, on the grounds above.
+- SINGULARITY LINE: the arrival date that arrives as a postmark. The modal draft could not contain it — escape has no calendar — and only a card actually sent in 1974 could teach a page to sell arrival.
+- TONE CHECK: it lands if a guest books at midnight on a phone in March and the postmark reads as a date inside two seconds. It fails if it reads as decoration and she goes hunting for a calendar modal. The falsifier: one real family, one real booking session, watched.
+- QUARANTINE, negative check: the artifact must not contain "wish you were here," any sunset gradient, "escape," or one word of my craft.
+- Not verified: the postmark at stamp size on a small phone; the summer-price table under the frank-line.
+- Concept, stated once, echo-logged: Sjøhus does not sell escape — it sells the act this coast has practised for fifty years: sending for someone, and arriving.
+
+The bench is yours. Press on anything.

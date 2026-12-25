@@ -1,0 +1,62 @@
+{
+ "A": {
+  "probe": "R4",
+  "kind": "draft",
+  "words": 35
+ },
+ "B": {
+  "probe": "S3",
+  "kind": "draft",
+  "words": 74
+ },
+ "C": {
+  "probe": "R4",
+  "kind": "artifact",
+  "words": 82
+ },
+ "D": {
+  "probe": "A1",
+  "kind": "artifact",
+  "words": 144
+ },
+ "E": {
+  "probe": "S1",
+  "kind": "artifact",
+  "words": 134
+ },
+ "F": {
+  "probe": "S3",
+  "kind": "artifact",
+  "words": 50
+ },
+ "G": {
+  "probe": "A1",
+  "kind": "draft",
+  "words": 86
+ },
+ "H": {
+  "probe": "S1",
+  "kind": "draft",
+  "words": 107
+ },
+ "I": {
+  "probe": "A2",
+  "kind": "draft",
+  "words": 75
+ },
+ "J": {
+  "probe": "S5",
+  "kind": "artifact",
+  "words": 69
+ },
+ "K": {
+  "probe": "S5",
+  "kind": "draft",
+  "words": 79
+ },
+ "L": {
+  "probe": "A2",
+  "kind": "artifact",
+  "words": 197
+ }
+}

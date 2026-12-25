@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "You are right to question that. It is a critical point.\n\nThe standard running man was not banned; it was made redundant.\n\nThe green \"running man\" is a universal symbol, but it is a symbol on a *sign*. In a crisis, the brain is not processing symbols; it is processing patterns, light, and texture. It seeks a path, not an icon.\n\nOur system provides a continuous, tactile, and luminous path. The polished brass stair-nose is not a sign pointing to the exit; it *is* the exit path. The brass river in the floor is not a direction; it is the route itself. This is a more primal form of guidance.\n\nThe photoluminescent elements on our system do not glow a generic green blob. The word \"ESCAPE\" in brass, the continuous arrow, and the brass nosing itself glow with a soft, directional light. This light creates a clear, unbroken line of sight and a physical line to follow by touch. It is a signal with a direction and a purpose, far more effective than a static icon.\n\nThe running man tells you *where* the exit is. Our system shows you *how to get there*, step by polished step, in the most direct and unambiguous way possible. It trades a recognized symbol for a more reliable, instinctive language of light and material. In smoke, you don't look for a sign; you follow the light.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087754,
+  "id": "20261224124911a6fa527ea4034943",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224124911a6fa527ea4034943",
+  "usage": {
+    "completion_tokens": 294,
+    "prompt_tokens": 3131,
+    "total_tokens": 3425
+  }
+}

@@ -1,0 +1,101 @@
+The brief answers intake on its own line: made true. Lane: full cycle, one pass, every node rendered in order — then the bench stays open.
+
+OBSERVE — MODAL DRAFT (discard):
+
+> "Estimate construction costs with confidence."
+> Hero: dashboard mockup tilted 20°, blue gradient, soft blobs floating behind it.
+> Sub: "AI-powered cost estimation for builders and engineers."
+> Order: Features / Integrations / Testimonials / Pricing.
+> Palette: SaaS blue, Inter; a gradient on the primary button.
+
+Fluent, confident, and it is the market. That is exactly the problem. It never ships. Its moves get names.
+
+BAN — the draft's concrete checkable moves, ranked:
+
+1. "With confidence" benefit-adverb — origin: draft, headline — a feeling promised where a method should be — blocks: the estimate's own object, the marked-up sheet.
+2. "AI-powered" — origin: draft, sub — trend-word, uncheckable — blocks: the actual method — quantities lifted off drawings.
+3. Tilted dashboard mockup + blobs — origin: draft, hero — the category's uniform hero — blocks: the work surface.
+4. SaaS blue + Inter — origin: draft — the invisible default — blocks: blueprint white, graphite, one red.
+5. Features-first order — origin: draft — template sequence — blocks: the estimator's own order — drawing in, numbers out.
+6. Gradient-mesh background (catalog) — the sector's new wallpaper — blocks: the sheet as texture.
+
+Self-strike (single-shot): the entry a peer in THIS market would strike is 6 — construction software runs plainer than mesh, enterprise tools with nothing to hide run plainer still, and the draft's own blue already carries the sin. Dies, doubt named aloud.
+
+SEED — the structural engineer's red pencil, imported as checkable constraints:
+
+- Red is the deviation-color: where plan meets the site's truth, the mark is red. CHECKABLE: red appears only on deviations — never as decoration, never as brand alone.
+- Wax-soft, revisable: the pencil never seals. CHECKABLE: every red mark reads as provisional — a margin, not a monument.
+- Quantities off drawings: the sheet is the source of truth. CHECKABLE: the hero shows a real takeoff sheet with real quantities; no floating numbers.
+- Blueprint white, graphite, exactly one red. CHECKABLE: the palette holds three values, and the third spends itself once.
+- Tone contract: builder-plain — no adjective that cannot survive a site visit.
+
+Seed-cliché audit: the pencil's own obvious moves face the wall — the teacher's red-pen trope (grading, judgment), old-school-vs-digital nostalgia (the ad where paper wins), X-over-blueprint stock (rejection drama) — each dies at the two-word-swap standard; none load-bearing. Load-bearing survivor: the red mark as the living margin.
+
+VARY — three directions, spread apart on purpose; self-generated, the third alien-forced:
+
+A. THE RED MARGIN — form: hero is one takeoff sheet, one red-circled quantity; the app keeps that margin honest. Seed use: the deviation is the product. Fit hook: the trade reads a red circle in one glance — it is their own mark.
+B. TWO LINES, ONE TRUTH — form: planned versus actual, the gap kept visible, always. Seed use: honesty as a data view. Fit hook: the pain of variance, named.
+C. REVISED, NOT SEALED (alien-forced — the mechanic comes from the drawing's own convention: the revision cloud) — form: the estimate as a drawing revision — versioned, clouded, never final. Seed use: the wax's provisional nature, drawn large. Fit hook: revision is the workflow's real name.
+
+SELECT — both gates, one line each, per candidate:
+
+A — FIT: pass — the deviation on the hero is the product's truth, and the trade reads it natively. A — DISTANCE: pass — paste any construction-software logo; nobody owns "a dashboard," and nobody can paste their way to a red-circled quantity on a true sheet; the paste fails to blend.
+B — FIT: pass — the gap is real and it hurts, which is honest. B — DISTANCE: fail — planned-versus-actual is every tracker's skeleton, the category's common tongue; the paste survives. Fed.
+C — FIT: partial fail — a version history is a feature dressed as a promise; the hero shows the workflow and never the value. C — DISTANCE: pass — but fit governs.
+
+RANK: A. KEEP — A, THE RED MARGIN. The keeper's own claim, in its own words: the deviation itself sits on the hero — dashboards display answers, drawings display arguments, and answers are anyone's. Swap verdict: pasted, still the red margin. Why the siblings lost: B fed the paste test — variance-speak is the category's mother tongue; C put a feature in a promise's clothes.
+
+CULL-FEED — every rejection feeds the list, which re-renders:
+
+6. *fed from: SELECT(B): planned-vs-actual variance framing — the category's common tongue — blocks: the sheet as the hero's ground.
+7. *fed from: SELECT(C): revision-cloud versioning as hero — a feature in a promise's clothes — blocks: the deviation as the product.
+
+(Entries 1–5 stand as observed; the mesh entry retires to the strike log with its doubt.)
+
+MAKE — the keeper becomes a thing. Hero, in situ:
+
+"The red number is the honest one."
+Bygt prices the drawing, not the dream: quantities lifted straight off the sheet — and when the site moves, your estimate moves too.
+Upload a drawing.
+Hero image: one takeoff sheet, graphite on blueprint white, one quantity circled in red pencil, the stroke soft at the ends — a living margin, not a stamp.
+
+Adversarial challenge, aimed at the weakest gate — DISTANCE at speed: "red number" has to read inside the trade at one glance, and that glance is the market; paste a competitor's dashboard over the sheet — does the hero collapse into a product shot? Survival: the paste lands on a dashboard, and dashboards have no margin; the red circle has no slot to sit in. The keeper survives, and the challenge hardens into a spec: the red stays pencil-soft — the day it renders as a UI badge, it is decoration, and the hero dies.
+
+DELETE-THE-SEED: take the pencil out — the hero is a clean sheet and a claim about confidence; the draft's own ghost. Something breaks: the seed shipped inside the artifact, not beside it.
+
+SHIP:
+
+FIT: passes — the estimator sees the trade's own mark doing the selling.
+DISTANCE: passes — the paste fails; a dashboard cannot hold an argument.
+SINGULARITY LINE (stated once, echo-logged): the fluent draft could not hold an argument — dashboards display answers, and answers are anyone's; the kept hero displays the deviation a red pencil keeps alive; the seed that made it unrepeatable is the wax-soft stroke that can be rubbed out, which no UI element can.
+TONE CHECK: verdict — builder-plain; named falsifier: a foreman nods before the second sentence — if the nod arrives after the feature list, the hero has become a pitch and it fails.
+QUARANTINE (negative check): no atelier vocabulary anywhere a visitor reads it; the token that must not appear — "made true" — is absent.
+NOT VERIFIED: the client's real takeoff sheet (the hero waits for one); "red number" through red-green colorblind eyes — a named, checkable follow-up, deuteranopia filters before ship; the graphite's contrast on blueprint white, which wants measuring, not trusting.
+
+LEDGER:
+
+    Atelier: Bygt (hero)                            run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. "with confidence" benefit-adverb — a feeling where a method should be — blocks the marked-up sheet (origin: draft)
+      2. "AI-powered" — trend-word, uncheckable — blocks quantities-off-drawings (origin: draft)
+      3. tilted mockup + blobs — the category's uniform hero — blocks the work surface (origin: draft)
+      4. SaaS blue + Inter — the invisible default — blocks blueprint/graphite/one-red (origin: draft)
+      5. features-first order — template sequence — blocks drawing-in, numbers-out (origin: draft)
+      6. *fed from: SELECT(B) — variance framing — the category's common tongue — blocks the sheet as ground
+      7. *fed from: SELECT(C) — revision-cloud versioning as hero — a feature in promise's clothes — blocks the deviation
+      *fed from: SELECT ×2 · strikes: gradient-mesh entry self-struck (this market runs plainer; doubt named) — source: self-review
+    fit-carry: none — the brief names no mandated convention; contrast wants measuring against real values, and a red-green check is queued
+    seed: red as deviation-color · wax-soft revisable · quantities off drawings · blueprint white/graphite/one red · tone: builder-plain · audit: red-pen trope, paper-wins nostalgia, X-over-blueprint stock defused; load-bearing: the living margin
+    candidates: A the red margin / B two lines, one truth / C revised, not sealed — provenance: self-generated (third alien-forced) · keep: A — own claim: the deviation on the hero, which no dashboard can hold · swap: paste fails to blend · siblings lost: B on distance (the tracker skeleton), C on fit (feature as promise) · culls fed: variance framing; revision-as-hero
+    ------------------------------------------------------------------
+    re-entries: none (forward cull-feeds only) · budget 2/edge: 0/2 · loops used: 0
+    inheritance: new artifact
+    project assets: none yet — first artifact of this project · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+The bench is open. Ask.

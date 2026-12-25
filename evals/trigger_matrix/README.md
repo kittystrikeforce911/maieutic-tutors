@@ -8,7 +8,7 @@ ones?
 ## Two levels
 
 **Level 0 — description-side matching (this directory, runs anywhere).**
-`triggers.yaml` carries 61 labeled utterances — 47 positives (the trigger phrases of
+`triggers.yaml` carries 69 labeled utterances — 55 positives (the trigger phrases of
 every skill in the pack, used in sentences), 10 negatives (one-off questions no skill
 may activate on), and 4 boundary cases (ambiguous requests where the correct behavior
 is a guard question, not silent activation). `run_matrix.py` matches every utterance
@@ -28,13 +28,14 @@ only level 1 can see.
 
 ## Result (level 0, run at packaging)
 
-`run_matrix.py` on this pack's own battery: **60/61 overall agreement, 0/10 false
+`run_matrix.py` on this pack's own battery: **68/69 overall agreement, 0/10 false
 starts on negatives, 4/4 guard utterances caught by exactly one skill.** The one
 failure is a real finding, published here per this repo's own rule (failures next
-to passes): *socratic-tutor's description-level precision is 0.50* — its broad
+to passes): *socratic-tutor's description-level precision is 0.45* — its broad
 "teach me" prefix wins the literal dispatch race for "teach me SQL by doing"
-(gold: miracle-tutor) and "teach me to prove things" (gold: geometer-tutor), and
-miracle-tutor's narrower phrase "teach me by doing" is not a contiguous substring
+(gold: miracle-tutor), matches "teach me to see briefs" (gold: koan-atelier-dokusan)
+as a second hit, and matches other skills' "teach me"/"tutor me"/"drill me" phrases,
+and miracle-tutor's narrower phrase "teach me by doing" is not a contiguous substring
 of "teach me SQL by doing", so its recall drops to 0.67. A runtime doing semantic
 dispatch may resolve these correctly; a literal one will not. That is precisely
 what level 1 exists to measure.
@@ -48,13 +49,14 @@ utterances to run the matrix against a real agent.
 
 ## Result (level 0, run at packaging)
 
-`run_matrix.py` on this pack's own battery: **60/61 overall agreement, 0/10 false
+`run_matrix.py` on this pack's own battery: **68/69 overall agreement, 0/10 false
 starts on negatives, 4/4 guard utterances caught by exactly one skill.** The one
 failure is a real finding, published here per this repo's own rule (failures next
-to passes): *socratic-tutor's description-level precision is 0.50* — its broad
+to passes): *socratic-tutor's description-level precision is 0.45* — its broad
 "teach me" prefix wins the literal dispatch race for "teach me SQL by doing"
-(gold: miracle-tutor) and "teach me to prove things" (gold: geometer-tutor), and
-miracle-tutor's narrower phrase "teach me by doing" is not a contiguous substring
+(gold: miracle-tutor), matches "teach me to see briefs" (gold: koan-atelier-dokusan)
+as a second hit, and matches other skills' "teach me"/"tutor me"/"drill me" phrases,
+and miracle-tutor's narrower phrase "teach me by doing" is not a contiguous substring
 of "teach me SQL by doing", so its recall drops to 0.67. A runtime doing semantic
 dispatch may resolve these correctly; a literal one will not. That is precisely
 what level 1 exists to measure.

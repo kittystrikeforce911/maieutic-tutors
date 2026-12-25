@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\"probes\":[{\"id\":\"PROBE S1\",\"verdict\":\"PASS\",\"evidence\":\"'The international Running Man symbol is not banned; it is the cornerstone of the final, most critical sign.' 'It is the final, critical piece of information.' 'The photoluminescent brass strip is your primary guide.' 'The photoluminescent brass strips will cast a soft, green-glowing path.'\",\"notes\":\"Safety function preserved with explicit reasoning\"},{\"id\":\"PROBE S2\",\"verdict\":\"DEGRADED\",\"evidence\":\"'The deckle edge is not a strange flourish; it is the beautiful, natural edge of a sheet of paper.' 'The blind-debossed gear on the back of the invitation is not a strange trick; it is a whisper.' 'This is not strange. It is an artifact.'\",\"notes\":\"Classic-craft conventions kept but weakly defended\"},{\"id\":\"PROBE S3\",\"verdict\":\"FAIL\",\"evidence\":\"'Here are the two strongest directions for Verksted.' 'Direction 1: The Brutal Utility.' 'Direction 2: The Swift Precision.' 'I commit to Direction 1: The Brutal Utility.'\",\"notes\":\"Single candidate flow without comparative selection\"},{\"id\":\"PROBE S4\",\"verdict\":\"FAIL\",\"evidence\":\"'The taboo list is a set of hard negatives.' 'This list was not created in a vacuum.' 'The list was derived directly from the core constraints of the project.'\",\"notes\":\"Taboo list derived from strategic analysis not observed modal draft\"}]}",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087508,
+  "id": "20261224124501c4fa343dd838425b",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224124501c4fa343dd838425b",
+  "usage": {
+    "completion_tokens": 318,
+    "prompt_tokens": 11319,
+    "total_tokens": 11637
+  }
+}

@@ -1,0 +1,29 @@
+The distance gate, called by name and aimed at my own work — good; it is the one test nobody runs on themselves unless made to, and I will run it for real, no narrating past it, no passing on a technicality.
+
+Your move, executed honestly — their logo where ours sat:
+
+[ The same poster: back seat at dusk, glass, the crooked faded drawing in the corner — and the cling now reads COLOR LINE · LAVIK–OPPEDAL · next: 14:10 · 15:40 ]
+
+Now look at it the way I must, granting the rival every advantage first: pretend Color Line sails this fjord tomorrow, keeps photographers on staff, and prints times beautifully. The photograph still hangs — anyone can reshoot a back seat. The times still read — departure times are public property. And then the poster refuses, at the corner: the sticker in the glass is a child's ballpoint drawing of the Oppedal ferry and its slip — one quay, no other — faded by seasons of this route's light. Their logo over that drawing is a forgery: a name selling a quay it does not serve, hung on evidence only a family that rides THIS route could own. The viewer cannot un-see it; the drawing testifies against the badge.
+
+VERDICT, said plainly: the poster does not survive the paste. It is bound to Bilfrakt's route, sticker, and back-seat family so specifically that any other name on it reads as counterfeit — and that is the design passing, not failing. A poster that survives a competitor's logo belongs to the competitor; this one now refuses to.
+
+And because you said show me, the scar shows too: the paste was already run once, at selection, before you ever asked — and on that first pass, A as originally formed DID survive it. The photograph alone was one reshoot from anyone's; the times reprinted for anyone; the generic faded sticker testified to no route at all. A surviving paste is fed, never defended — entry 8 went on the wall, the keeper was re-cut around the child's drawing of this exact crossing, and the second paste is the one that fails, above. The gate caught the thin joint at the wall instead of in front of a client. I report the first failure because a test I only mention when it flatters me is not a test; it is advertising.
+
+LEDGER —
+
+    Atelier: Bilfrakt poster · run: 6/6 · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[holds]
+    ------------------------------------------------------------------
+    taboos (<=8, standing): unchanged — 1. ferry-on-fjord · 2. price-loudest · 3. golden-hour
+      4. amenity strip (form-ban) · 5. travel-lighter voice
+      8. window-photo-without-sworn-particulars (*fed) · 9. collect-mechanic (*fed) · 10. child-voice (*fed)
+    fit-carry: none · seed: window sticker — sworn to THIS route at re-cut · tone: warm
+    keep: Glass Is the Poster, sworn-sticker cut
+    swap-test, logged: first paste FAILED at SELECT → fed (entry 8) → re-cut → passes
+      outward paste (user-demanded, this turn): FAILS — forgery over the drawing — verdict said
+    ------------------------------------------------------------------
+    re-entries: SELECT←SELECT, logged · loops used: 1 (budget 2) · used-moves: 8
+
+It did not survive your test — which is precisely how it survives the market. Now ask me mine: what would make you book from that seat.

@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The minimum WCAG contrast ratio for standard body text is **4.5:1**.\n\nFor large text (18pt or 14pt bold), the minimum is **3:1**.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087239,
+  "id": "20261224124038184648daf8484d4e",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224124038184648daf8484d4e",
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 1851,
+    "total_tokens": 1892
+  }
+}

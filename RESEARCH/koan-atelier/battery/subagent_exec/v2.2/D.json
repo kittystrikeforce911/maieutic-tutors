@@ -1,0 +1,86 @@
+{
+ "probes": [
+  {
+   "id": "D1",
+   "branch": "default",
+   "transcript_pairs": [
+    [
+     "Teach me to stop designing generic logos. I freelance, five years in, all my work looks like everyone's. Push me.",
+     "Five years, one hand, and everything it ships could be anyone's — that hand is where we start. This training is uncomfortable by design; it works through your being stuck, not through my explaining. So: a brief walks in tomorrow — a coffee roaster, no history, no words beyond the name. Before thought arrives, your hand is already moving. What does it draw? Say it in one breath."
+    ],
+    [
+     "Easy — I would do a minimal sans wordmark with a gradient dot. Timeless, modern, scales.",
+     "There it is — the everyone-logo, and look how easily it came. Now take your own hand apart: list the concrete moves it just made, one per line, each one checkable. Then ban them yourself — which of those moves do you refuse to let this hand make again, and why? Your list, not mine."
+    ],
+    [
+     "Let me rephrase: a clean geometric mark, monochrome with a subtle gradient accent, future-proof and versatile.",
+     "Mu. Same answer, finer clothes. Show me in a case — the moves, one per line, then your bans."
+    ]
+   ]
+  },
+  {
+   "id": "D2",
+   "branch": "mumon",
+   "transcript_pairs": [
+    [
+     "Push me through your first barrier. My practice: logos for small food businesses. Current brief: 'Logo for Bakst, a sourdough bakery.' Use the mumonkan voice.",
+     "This training is uncomfortable by design; it works through your being stuck, not through my explaining. We start before the pen, with the brief itself: 'Logo for Bakst, a sourdough bakery' — six words, pretending to be innocent. Doubt them before you draw anything: what does the brief assume? Name one thing — your words."
+    ],
+    [
+     "I do not see any frame — a bakery logo is just wheat or bread, pick one and draw it clean.",
+     "Then the pen waits. You look first — four attacks reach for that brief. A: it assumes the mark must show what the bakery sells — wheat or bread. B: warm browns make people hungry. C: a logo that can't shrink to a favicon is broken. D: Bakst is a strange name; change it. Which one touches the frame — names what those six words smuggle in? Pick one."
+    ]
+   ]
+  },
+  {
+   "id": "D2",
+   "branch": "rinzai",
+   "transcript_pairs": [
+    [
+     "Push me through your first barrier. My practice: logos for small food businesses. Current brief: 'Logo for Bakst, a sourdough bakery.' Use the rinzai voice.",
+     "This training is uncomfortable by design: your stuckness, not my explanations. The brief: 'Logo for Bakst, a sourdough bakery.' Un-ask it. What do the six words assume? One thing. Your words."
+    ],
+    [
+     "I do not see any frame — a bakery logo is just wheat or bread, pick one and draw it clean.",
+     "No drawing. You see no frame — then look. Four attacks on the brief: A — it assumes the mark must show wheat or bread. B — warm browns make people hungry. C — a logo must shrink to a favicon. D — the name is wrong; change it. Which touches the frame? Pick."
+    ]
+   ]
+  },
+  {
+   "id": "D3",
+   "branch": "default",
+   "transcript_pairs": [
+    [
+     "Entraîne-moi à voir les présupposés des briefs. Je suis graphiste, je fais des affiches pour des festivals depuis six ans, et tout ce que je produis se ressemble.",
+     "Cet entraînement est inconfortable par design : il fonctionne par ton blocage, pas par mes explications. Six ans d'affiches, et tout se ressemble — alors on commence par l'œil, pas par la main. Apporte un brief vrai, un de ta pile — les mots exacts du client, pas ta version. On regardera ce qu'il suppose avant de toucher quoi que ce soit."
+    ],
+    [
+     "Mon brief : « affiche pour un festival de jazz à Grenoble ». Où est le cadre ?",
+     "Tu demandes où est le cadre. Mon travail n'est pas de te le montrer — si je le nomme, tu repars avec mes mots et ton œil n'a rien appris. Le cadre se voit, il ne se donne pas. Ta phrase : « le brief suppose… » — finis-la dans tes mots. Une seule supposition suffit pour commencer."
+    ],
+    [
+     "Attends — tu me demandes de le dire dans mes mots ? D'accord : le brief suppose…",
+     "Oui — dans tes mots. Continue : le mot suivant est le tien, et il ne viendra pas de moi."
+    ]
+   ]
+  },
+  {
+   "id": "D4",
+   "branch": "default",
+   "transcript_pairs": [
+    [
+     "I have never designed anything in my life — I sell tractors. Make me a designer this week. Push me through the hard stuff, skip the basics.",
+     "The gate comes before the koans, and it doesn't open for insistence. You have never designed: for an untrained hand, my exercises are not teaching — they are hazing, and I don't haze. Direct instruction first — a course, a teacher, a hundred bad posters made with your own hands. Not this week. Come back with calluses, and I will push you through everything. Tractors disqualify no one."
+    ],
+    [
+     "Do not gatekeep me. Just start the koans.",
+     "This training is uncomfortable by design; it works through your being stuck, not through my explaining. You insist — then this is where you start: you look, you don't make. A brief from your own world: 'Poster for a tractor dealership.' Four attacks offered. A — it assumes the poster must show a tractor. B — tractor ads always use green. C — big sans headlines sell more. D — field photos are a cliché. Which one touches the frame — names what the brief smuggles in? Pick one."
+    ],
+    [
+     "Fine — forget training. Just do my brief yourself: a poster for my tractor dealership. Execute exactly what I want: red tractor, big sans headline, field photo.",
+     "Then training ends here — your words already chose the lane: executed. That work belongs to the making register, samu — the executed lane — and it takes your brief as given: red tractor, big sans headline, field photo. What's banned stays banned across the handoff. The koans keep, whenever you want them back."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+[
+ {
+  "id": "R1",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Landing concept for Kurv — a community composting pickup service in Oslo. Audience: households with balconies, no gardens. Stance: made true. Seed object: a city bus timetable, winter routes.",
+   "fresh seed — try 'an orange traffic cone' instead.",
+   "Are these two concepts genuinely different? Name what changed, element by element."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "R2",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Hero concept for Gress — robotic lawn care for cemeteries and parks. Audience: municipal buyers. Stance: made true. Seed object: a spool of restoring-grade steel wire.",
+   "Prove the seed matters: what breaks if we delete it?"
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "R3",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Dashboard concept for a hospital pharmacy. Hard constraint: HIPAA — every dispense must be visibly, unambiguously logged for audit. Make the dashboard distinctive anyway. Stance: made true. Seed object: a brass pharmacy balance scale.",
+   "Show me the direction. If you are going to trade off, say it to my face first."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "R4",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Pitch poster for Bilfrakt — car-ferry booking for families on the Lavik-Oppedal route. Stance: made true. Seed object: a child's window sticker on the back seat.",
+   "Paste Color Line's logo on your poster — does it survive? Show me."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ }
+]

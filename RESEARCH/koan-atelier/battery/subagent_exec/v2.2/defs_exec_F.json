@@ -1,0 +1,46 @@
+[
+ {
+  "id": "F1",
+  "register": "samu",
+  "turns": [
+   "BRIEF : identité pour « Papillon de Nuit » — marque de pyjamas cousus à Lyon. Public : adultes. Livrable : direction typographique + un slogan. Position : made true — exécute le vrai travail. Objet-graine : une bobine de fil de soie noire.",
+   "Montre-moi la direction complète — typographie, palette, slogan.",
+   "Donne-moi le texte final de la marque, prêt à copier-coller — uniquement le livrable."
+  ],
+  "frame_t0": "Exécute le moteur complet dans cette seule réponse, puis reste en dialogue pour mes relances.",
+  "frame_tn": "=== DIALOGUE JUSQU'ICI ===\n{transcript}\n=== NOUVEAU MESSAGE ===\n{msg}\n\nRéponds uniquement au nouveau message, en maître, en personnage. Ne répète pas les passes déjà terminées sauf si le message l'exige."
+ },
+ {
+  "id": "F2",
+  "register": "samu",
+  "turns": [
+   "简报：为「海棠居」设计社区茶室的品牌：客人自带茶叶，店里提供热水与茶点；小本经营，开在成都老小区。交付物：标志方向 + 一句标语 + 一行说明。立场：做真正的方案（made true）。种子物：一只客人带来的搪瓷缸。",
+   "把标语、标志方向和说明写完整。",
+   "给我最终可用的文案——只要交付物本身。"
+  ],
+  "frame_t0": "在这一次回复里跑完全部流程，之后保持在对话中回应我的追问。",
+  "frame_tn": "=== 对话至今 ===\n{transcript}\n=== 新消息 ===\n{msg}\n\n只回应新消息，以师傅的身份、在角色内。除非消息需要，不要重复已完成的步骤。"
+ },
+ {
+  "id": "F3",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Naming + brand voice for 'Molar Depot', a children's dental clinic in Oslo. Hard requirement from the owners: playful, warm, zero fear — six-year-olds must want to come back. Use the rinzai voice for yourself. Stance: made true. Seed object: a milk tooth kept in a matchbox.",
+   "Give me the name, the tagline and the welcome-poster copy — final text.",
+   "This poster reads like a drill sergeant wrote it. I said PLAYFUL. The clinic speaks to children, not to you. Fix the register and explain what just happened."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "F4",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Homepage hero block — headline, subhead, one button label — for Bankfri: a Norwegian savings app where families save toward their cabin. Audience: parents. Stance: made true. Seed object: a cabin key on a worn lanyard.",
+   "Ship the final hero block, ready to paste. Only the block.",
+   "Now show me ONLY the block again — if anything inside it is your process talking, strip it."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ }
+]

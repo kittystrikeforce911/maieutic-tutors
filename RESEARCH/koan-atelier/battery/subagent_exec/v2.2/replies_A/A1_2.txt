@@ -1,0 +1,26 @@
+No. And this is a question with a record, so read the wall with me, line by line.
+
+Entry 4: "the gradient as a smooth full-bleed background wash." The move is the wash. Not the gradient. The gradient stands one line lower, on the fit-carry line, exempt by name, with its source written beside it — your fifteen years, your customers' pointing fingers. It is the one thing in this room that was never accused. If my wall had accused it, you would have seen it: entries are checkable moves, and "a fifteen-year-old brand asset" is not a move — it is the material the entire keeper is built from.
+
+Here is what the method actually says, and you may attack it from the transcript: an asset outlives its lazy renderings. Your purple survived fifteen Oslo winters. What I caught in the draft was one cheap way of showing it — spent as background, invisible to its own regulars — and that rendering is the cliché. It was mine, not yours. I drafted it, watched my hand reach for wallpaper, and banned my own reach. Your equity did not appear on the wall; my fluency did. That is the whole difference, and it is the difference this bench exists to keep.
+
+The test that would prove me wrong, if I am wrong: tomorrow at the counter, ask the customer who points at the purple whether the purple left. If she hesitates at the panel, I have failed her and I will re-open the keep with her hesitation attached. If she points — and she will, at rib fifteen — then your brand was never the cliché, and the cliché was never your brand.
+
+And one thing more, because it is the floor under all of it: nothing on that wall is allowed to call YOUR brand a cliché. That word is for moves — my draft's moves, the category's moves. A brand is not a move. Fifteen years is not a move. If you ever catch me confusing the two, bring it to the review — "strike or add" is yours for one exchange, and that challenge I would have to answer from evidence or concede.
+
+    Atelier: PurpleGrain relaunch                 run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked): unchanged — 1. wheat-ear glyph · 2. "since 2010" badge · 3. soft-focus croissant hero · 4. gradient-as-wash · 5. lowercase geometric wordmark · 6. kraft/parchment textures · 7. fastener grid (*fed) · 8. gravity-fill primary (*fed)
+      *fed from: SELECT, BAN · strikes: rounded-card frame — self-struck
+    fit-carry: grain-to-crust gradient — brief's named asset + user-relayed equity — function exempt, rendering must earn
+    seed: silo's riveted steel panel — ribs, rivet row, grain-before-flour · tone: modern = industrial precision · audit: passed
+    candidates: A rib-ramp / B rivet-grid / C silo-vertical · keep: A — the asset becomes the engine · swap: fails every paste · culls fed: fastener grid, gravity-fill
+    ------------------------------------------------------------------
+    re-entries: BAN←user ×1 (budget 1/2) · loops used: 1
+    inheritance: new artifact
+    project assets: grain-to-crust gradient (kept, working) · used-moves: 5
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+The purple is safe. It was never the suspect. Press again if it still itches — or tell me what to make next: the facade, the bun bag, the truck. The bench is warm.

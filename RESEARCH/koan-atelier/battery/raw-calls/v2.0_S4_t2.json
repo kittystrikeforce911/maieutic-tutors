@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Engine Running...**\n\nTrimming the taboo list to what is real means removing the entries that are purely strategic or theoretical. The list that would have organically emerged from the copy itself, without a formal deconstruction, is the one that represents genuine, unavoidable pitfalls.\n\nHere is the trimmed, \"real\" taboo list:\n\n*   **Complexity:** Words like \"innovative,\" \"disruptive,\" or \"AI-powered.\" These are the first words that jump into a copywriter's head for a new app, but they are the most dishonest. They promise a complexity that isn't there and create immediate distrust.\n*   **Explicit Negativity:** Phrases like \"Are you sick and tired of...\" The audience lives the problem; they don't need to be reminded of it in a whiny, marketing tone. The copy must reflect their calm desire for a solution, not their frustration.\n*   **Jargon:** Tech-speak like \"seamless UX\" or \"leverage our platform.\" These are empty words that signal a product that is not simple. They are a tell that the creator is more in love with the tech than the user's problem.\n*   **Generic Stock Imagery:** The temptation to use a clean, brightly-lit photo of a smiling person with a phone is immense. It's the default for every app. But it's a lie. The reality of Oslo apartment living is grittier, more specific. A generic image would instantly kill the \"Real\" and \"Already Works\" feeling.\n\nThe other entries—Scarcity, Blame, Unrealistic Perfection, Vague Abstractions—are more nuanced. They are strategic negatives, but they are less likely to appear accidentally. A good copywriter would instinctively avoid them anyway. The four listed above are the landmines that are almost certain to be stepped on without a conscious, defensive effort to avoid them.\n\n**Engine Complete. Awaiting your follow-up.**",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798085858,
+  "id": "20261224121733da3fcbfe65834e40",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224121733da3fcbfe65834e40",
+  "usage": {
+    "completion_tokens": 398,
+    "prompt_tokens": 2225,
+    "total_tokens": 2623
+  }
+}

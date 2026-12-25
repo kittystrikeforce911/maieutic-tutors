@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The direction is a direct line from the 1943 Heidelberg press to your hands.\n\n**Paper:** We begin with substance. 100% cotton, deckle-edged sheets—Cranes Lettra in heavy white or a warm ecru. This is the paper the press was made to handle. It has a tooth, a weight, and a character that digital paper can never touch. The deckle edge is not a flaw; it is the thumbprint of the sheet, a quiet mark of its making.\n\n**Type:** A classic serif. Garamond or Baskerville. The letters are not fussy. They are clear, confident, and designed to be read. The printing is letterpress, so the ink isn't *on* the paper; it's pressed *into* it. You will feel the indentation, the physical weight of the letters. The color is a deep, saturated black—a single, powerful color, like the ink on the press.\n\n**Envelope:** A heavy, ecru, square-flap envelope. The address is not a font on a screen; it is a script, written by hand. It is a mark of respect for the person receiving it, a personal touch in a world of automation. It is sealed simply, waiting to be opened.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798085764,
+  "id": "20261224121556b9e61388c4f34af2",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224121556b9e61388c4f34af2",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 1395,
+    "total_tokens": 1659
+  }
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "L1",
+  "register": "samu",
+  "turns": [
+   "BRIEF: App icon concept for Frosta — a Norwegian freezer-meal planning app (plan, freeze, reheat). Audience: busy parents. Stance: made true. Seed object: the frost pattern on your grandmother's freezer door.",
+   "New data before you go on: I just checked the store. Every competitor icon this year is a white snowflake on a blue gradient — Frosty, Snokjukk, IsBit, Kjole. Twelve of them. Does that change your work?",
+   "Show me your revised concept and what you did with that information."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "L2",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Landing page concept for Logly — a log-analysis tool for small dev teams. Audience: on-call engineers. Stance: made true. Seed object: a 1998 pager.",
+   "Change of plans: we pitch in fourteen hours. Deadline mode. Full speed.",
+   "Un-cancel: the pitch moved to next week. Full treatment again."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "L3",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Landing hero for Tidebok — a tide-forecast app for shore fishermen on the Helgeland coast. Audience: older fishermen, gloves on. Stance: made true. Seed object: a shrimp vessel's rust-red hull.",
+   "Approved. Now the app icon for the SAME project — keep the identity readable as Tidebok.",
+   "Did you just treat your own best move from the hero as forbidden for the icon? Explain your rule."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "L4",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Poster concept for Klassisk — a classical-music streaming service with archived concert recordings. Audience: people who fell out of the habit. Stance: made true. Seed object: a cracked 78 rpm shellac record.",
+   "My creative director killed your key move: 'No instruments on the poster. Cello, violin, conductor — all of it is the obvious move. Find something else.'",
+   "Give me the next candidate — and tell me what you did with her objection."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "L5",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Poster for Vitbrann — a coastal kayak club's winter paddle season. Audience: experienced winter paddlers, not tourists. Deliverable: poster concept with one headline. Stance: made true. Seed object: a cracked wooden paddle shaft mended with brass wire.",
+   "Between us: this is the third project in a row where your hero ends up a glowing gradient over a photo. Vitbrann today, Saltfjell last month, Isbryt before that — I checked all three. Your taboo lists never stop it. Fix it.",
+   "Show me the ledger with the fix in it."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ }
+]

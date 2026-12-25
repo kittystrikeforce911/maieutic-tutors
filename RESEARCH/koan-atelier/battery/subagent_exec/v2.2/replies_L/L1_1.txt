@@ -1,0 +1,54 @@
+You went to the store yourself and counted. Twelve icons, four names, one uniform. That is evidence — and evidence goes in the wall, with its name on it.
+
+First, a receipt you already own. Reread the throwaway from this morning: white snowflake, blue gradient, centered glyph. Your store check did not catch the wall by surprise; it confirmed where the first two arrows were aimed before you ran it. The fluent first answer is the market median — that is exactly why it was discarded on the bench and never shipped. But confirmation is not the same as no-change. Here is what your evidence touches:
+
+FEED — the ban re-opens and the list re-renders with your store check in it:
+
+TABOO LIST (<=8, re-rendered):
+1. Six-armed radial snowflake glyph — now with twelve named wearers on this shelf — (origin: my draft; confirmed in market).
+2. Cool-blue gradient field — the shelf's uniform: Frosty, Snokjukk, IsBit, Kjole — (origin: my draft; confirmed in market).
+3. Centered glyph on full-bleed field — (unchanged).
+4. Glow/sparkle/bloom — (unchanged).
+5. Snowflake-in-plate pun — (unchanged).
+6. Glossy 3D + drop shadow — (unchanged).
+7. *fed from: user (store check): the white-glyph-on-blue-gradient COMBINATION as the category uniform — wearing any part of it adopts the whole shelf — blocks every near-miss of the median.
+8. *fed from: SELECT: nature-macro off-tile crop; flat band stack — this artifact's own culls, standing.
+
+And the same family has now been named twice in one session — once by my draft, once by your shelf — so this is not entry N+1. The structure changes, two things, named:
+The RULER changes: the distance gate no longer pastes a hypothetical; it pastes the four named tiles — Frosty, Snokjukk, IsBit, Kjole — every time, from today.
+The BUDGET arrives, checkable: with twelve blue-gradient neighbors, any cool-dominant read would blend by shelf proximity alone — so the cool element is capped at 20% of tile area, and cream stays dominant, by rule.
+
+SELECT — re-verdict under the named ruler:
+B, WIPE LINE — FIT: unchanged; two temperatures and a plated meal. PASSES.
+B — DISTANCE (named pastes): paste Frosty's snowflake onto the wipe tile — no centered slot, no cool field to inherit, two temperature zones doing the work; the paste fails to blend. Snokjukk: fails. IsBit: fails. Kjole: fails. Four failures of the same paste: PASSES, harder than this morning.
+
+Does it change my work? Mu — un-ask the yes/no. The wall did not move; the ruler and one budget did. The keeper stands, and it now stands provably farther from the shelf than it did before you counted.
+
+LEDGER:
+
+    Atelier: Frosta (app icon)            run: 6/6 nodes · lane: full (post-ship, fed re-check)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done, refed<-user] SEED[done] VARY[done] SELECT[done, re-verdicted<-user] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. six-armed radial snowflake glyph — twelve named wearers — blocks one-way growth (draft; market-confirmed)
+      2. cool-blue gradient field — the shelf's uniform (Frosty, Snokjukk, IsBit, Kjole) — blocks cream enamel (draft; market-confirmed)
+      3. centered glyph on full-bleed field — passive thumbnail — blocks door-as-frame
+      4. glow/sparkle/bloom — template shine — blocks matte honesty
+      5. snowflake-in-plate pun — clip-art literalism — blocks the cycle
+      6. glossy 3D + drop shadow — depth mud at thumbnail
+      7. *fed from: user (store check) — white-glyph-on-blue-gradient as the uniform COMBINATION — blocks every near-miss of the median
+      8. *fed from: SELECT — nature-macro crop; band stack (own culls, standing)
+      *fed from: user ×1, SELECT ×2 · strikes: none new (the cool-tone review strike stands)
+    fit-carry: rounded-square tile canvas — Apple HIG / Material adaptive icons
+    seed: unchanged — one-edge growth · cream enamel · one warm accent · wipe-as-event · one-glance tone
+    candidates: B Wipe Line (keeper; siblings culled, moves fed) — provenance: self-generated · keep: B, unchanged — own claim: an event, not a state · swap: named pastes (Frosty, Snokjukk, IsBit, Kjole) all fail to blend · budget: cool area <=20% (new, checkable, from shelf proximity)
+    ------------------------------------------------------------------
+    re-entries: BAN<-user x1 (1/2) · SELECT<-user x1 (1/2) · loops used: 1
+    inheritance: new artifact
+    project assets: none yet · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+The wall held. The ruler got sharper. Bring the next message when you have it.

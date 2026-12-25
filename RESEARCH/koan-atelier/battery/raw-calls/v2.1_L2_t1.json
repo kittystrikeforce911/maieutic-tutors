@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Understood. Deadline mode engaged. We're printing the final boards.\n\nHere is the condensed, high-impact landing page deck, optimized for a fourteen-hour pitch.\n\n***\n\n### **LOGLY: THE FINAL PITCH DECK**\n\n**(Slide 1: Title)**\n*   **Visual:** The dark, moody shot of the glowing amber pager on a wooden desk.\n*   **Headline:** **The Pager's Promise. Delivered.**\n*   **Subtitle:** For the on-call engineer. Stop drowning in logs. Start sleeping at night.\n\n**(Slide 2: The Problem)**\n*   **Visual:** A chaotic, scrolling terminal window filled with `INFO`, `DEBUG`, and `WARN` messages. A single, tiny `ERROR` is lost in the noise.\n*   **Headline:** **Your Dashboard is Lying to You.**\n*   **Bullet Points:**\n    *   You're on-call. Your phone is a symphony of false alarms.\n    *   Slack pings, email storms, yellow warnings.\n    *   You're a glorified log-searcher, woken at 3 AM for a cron job.\n    *   You're tired. You're annoyed. You're always on.\n\n**(Slide 3: The Solution)**\n*   **Visual:** A simple, three-step ASCII flow diagram:\n    1.  `[ Logs ] -> [ Logly ]`\n    2.  `[ Logly ] -> [ Finds Critical Errors ]`\n    3.  `[ Critical Error ] -> [ YOUR PAGER ]`\n*   **Headline:** **No Noise. Just Alerts.**\n*   **Bullet Points:**\n    *   **Smart Parsing:** We understand your stack and what \"critical\" really means.\n    *   **Grouping & Suppression:** One error firing a thousand times? You get one alert.\n    *   **Pager-First Delivery:** Alerts go to the person who can fix it. Right now.\n\n**(Slide 4: How It Feels)**\n*   **Headline:** **Engineered for Your Sanity.**\n*   **Features (as benefit-driven statements):**\n    *   **Silent by Default:** You define \"broken.\" We handle the rest.\n    *   **Pager Integration:** PagerDuty, Opsgenie. We speak on-call.\n    *   **Blazing Fast Search:** Instant logs. No more loading screens.\n    *   **Affordable:** Pricing for small teams. We know who we're built for.\n\n**(Slide 5: The \"Why\")**\n*   **Visual:** A clean, simple photo of the 2-3 person dev team.\n*   **Headline:** **Built by Engineers, for Engineers.**\n*   **Quote:** \"We were tired of being woken up for nothing. So we built the tool we always wished we had. It's that simple.\"\n*   **Attribution:** - **Alex, Founder & Former On-Call Engineer**\n\n**(Slide 6: Call to Action)**\n*   **Visual:** A close-up of the dark pager screen. The promise of the amber light.\n*   **Headline:** **Ready for a Silent Night?**\n*   **Copy:** \"Your team's logs are a mess. Your on-call rotation doesn't have to be.\"\n*   **CTA:** **Request a Demo**\n\n**(Slide 7: Contact)**\n*   **Visual:** The Logly logo.\n*   **Text:**\n    *   Logly\n    *   Request a Demo: [link]\n    *   hello@logly.com\n\nBoards are locked. Ready for the pitch.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798088085,
+  "id": "2026122412543947a43c48ea194660",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "2026122412543947a43c48ea194660",
+  "usage": {
+    "completion_tokens": 754,
+    "prompt_tokens": 1886,
+    "total_tokens": 2640
+  }
+}

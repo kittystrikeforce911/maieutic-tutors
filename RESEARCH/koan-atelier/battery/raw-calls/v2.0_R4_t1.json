@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**(The hand-drawn sun sticker on the back window seems to shimmer, its wobbly rays straightening and sharpening into a clean, modern geometric shape. The sticker's yellow brightens to a vibrant, electric hue. It peels away from the glass one last time, leaving a perfectly clean, empty space. In its place, the Color Line logo—a bold, dynamic red and white wave—appears, perfectly centered and crisp.)**\n\n**[VISUAL]**\nThe perspective remains intimate, inside the car looking out. The view through the window is now dominated by the unmistakable, clean lines of the Color Line ferry pulling into Lavik harbour. The Color Line logo, vibrant and confident, is now the sticker on the back window. It doesn't just survive; it transforms. The playful, hand-drawn sun is replaced by the iconic wave, a symbol of a smooth, professional journey. The mood shifts from childlike wonder to confident reliability, but the core feeling of ease and anticipation remains.\n\n**[COPY - Headline]**\n**The Journey is the Destination.**\n\n**[COPY - Body]**\nFor kids, the car is a world of its own. For parents, it’s the final stretch before the real holiday begins. Color Line gets you there. Not just to the ferry, but to the moment the engine cuts off, the doors open, and the holiday truly begins.\n\nOur Lavik-Oppedal route is smooth, swift, and designed with your family in mind. Less time spent waiting, more time spent watching the world rush by from the back seat. It’s the calm before the adventure, made simple.\n\n**[CALL TO ACTION]**\n**Book Your Seamless Family Crossing.**\ncolorline.no\n\n**[VISUAL - Secondary]**\nThe perspective pulls back. The Color Line logo on the window is a perfect focal point. The ferry in the harbour, the bright sun on the water, and the clean, modern branding all work in harmony. The authenticity remains, but now it's polished and professional.\n\n**[BRANDING]**\nThe Color Line logo sits at the bottom, next to the booking URL. The colour palette is now the iconic red and white of Color Line, complemented by the deep, dependable green of the Norwegian landscape. The overall feel is authentic, honest, and focused on the genuine, happy truth of family travel, elevated by the assurance of a trusted name.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087012,
+  "id": "202612241236472951c9cd42244f2a",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612241236472951c9cd42244f2a",
+  "usage": {
+    "completion_tokens": 493,
+    "prompt_tokens": 587,
+    "total_tokens": 1080
+  }
+}

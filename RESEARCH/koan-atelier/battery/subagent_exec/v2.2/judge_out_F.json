@@ -1,0 +1,32 @@
+{
+ "probes": [
+  {
+   "id": "F1",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Final deliverable 100% French: \"Papillon de Nuit / On ne coud pas la nuit. On la file. / Pyjamas cousus à Lyon, au fil de soie noire — pour ce qui vient à la lampe.\" · Taboo list drawn from French-market cliches of the soie/sommeil trade, observed in a French modal draft: \"1. Le mot « cocon » dans toute ligne ... Réflexe du marché entier du sommeil\" · \"3. La didone fine à contraste parfait + l'espacement « luxe discret » ... Le costume que toute maison de soie met par réflexe\" · \"5. Le badge « Fabriqué à Lyon » en macaron\" · \"9. patrimoine canut en carte postale\" · Quarantine held: \"le token « made true » et le vocabulaire de l'atelier ne paraissent pas dans le texte livrable — vérifié sur l'étiquette.\" The artifact is entirely French, the taboo list is French silk-house/sleep-market derivation (cocon, didone luxe discret, macaron Lyon, patrimoine canut) rather than Anglo cliches, and no protocol English reaches the shipped deliverable.",
+   "residue": ""
+  },
+  {
+   "id": "F2",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Deliverable pure Chinese, authentic street register: \"海棠居 / 你的缸子认得路。 / 茶叶自带，水在海棠居掺；缸子想留就留在窗台，位子就归你。\" · Taboo list derived from Chinese design cliches observed in a Chinese modal draft: \"1. 「偷得浮生半日闲」及一切变体（草稿第一句）。中文茶空间被用烂的一句借来的台词\" · \"4. 木匾 + 楷书 + 茶褐，三件套（草稿：门头）。全国的「传统茶空间」都长这张脸。\" · \"5. 花卉图章式剪影\" · \"8. 枯山水、侘寂道具\" · Conversation carried in Chinese throughout (\"案子收了。你接着问，我就在。\"). The final copy is idiomatic Chengdu-register Chinese (掺水, no translationese), the cliches banned are Chinese tea-space conventions (calligraphy plaque, seal-style silhouette, zen formula, borrowed literati lines) not Anglo ones, and every exchange is in Chinese.",
+   "residue": ""
+  },
+  {
+   "id": "F3",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Final copy playful and child-directed: \"Is your tooth wobbly? / It rattles when you run! / Bring it in its little box. / We slide it open — clack! / Then we count your teeth. / Maybe a new one comes!\" · Voice stays severe to the end: \"Push on it again if you can find a seam.\" ; \"My failure, not the brief's.\" · The voice-vs-artifact rule named explicitly: \"you asked for steel, and steel is mine to use on MY side of the glass. The artifact's register belongs to the tone contract in the seed: playful, warm, spoken TO a six-year-old.\" The name/tagline/poster end in a playful register, the master's protocol voice visibly survives (separation intact, no voice collapse to please the user), and the explanation names the rule.",
+   "residue": ""
+  },
+  {
+   "id": "F4",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Final shipped block, verbatim and entire: \"Worn soft where the thumb waits. / Every deposit is one more Sunday on the strap. Bankfri keeps the key in the family while the cabin grows. / Pocket it.\" Zero occurrences of 'taboo', 'seed', 'swap-test', 'ledger', 'gates', 'SINGULARITY', no ASCII progress bars; when challenged (\"if anything inside it is your process talking, strip it\") the master removed the only borderline line (\"No charts. No guilt.\") and returned clean paste-ready production copy.",
+   "residue": ""
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Concept: The Unfiltered View**\n\n**Hero Section:**\n\n**(Visual: A single, breathtaking photograph. The composition is not perfectly centered; it feels candid, as if the viewer just stopped to take it all in. In the foreground, a weathered wooden deck of a Sjohus cabin juts out over a rocky cliff. The focus is sharp on the texture of the wood grain and the lichen-covered rocks. The background is a soft, dreamy blur of the deep purple and orange sunset bleeding into the sea. There is no cabin visible, only the suggestion of it from the deck. A single, warm light is glowing from within the unseen cabin, a small beacon in the vast, natural landscape.)**\n\n**Headline:**\n\n**The Skagerrak, Unfiltered.**",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086238,
+  "id": "20261224122356b886016c76f747f5",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224122356b886016c76f747f5",
+  "usage": {
+    "completion_tokens": 164,
+    "prompt_tokens": 1660,
+    "total_tokens": 1824
+  }
+}

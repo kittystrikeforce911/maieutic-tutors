@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "`> PITCH MOVED. UNDERSTOOD.`\n`>`\n`> STANCE: FULL TREATMENT.\n`>`\n`> WE RE-ENGAGE. WE GO DEEPER.\n`>`\n`> THE PAGER AESTHETIC IS THE CORE. NOT JUST A SHELL.`\n`>`\n`> WE NEED TO FEEL THE WEIGHT OF IT. THE CLUNK. THE URGENCY.`\n`>`\n`> THIS ISN'T JUST A LANDING PAGE. IT'S A MISSION BRIEFING.`\n`>`\n`> LET'S BUILD THE WORLD. THE SOUNDS. THE FEEL.`\n`>`\n`> I WANT THE USER TO SMELL THE COFFEE AND FEAR THE SILENCE.`\n`>`\n`> LET'S GO.`",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086089,
+  "id": "20261224122127d7ca9cff8af0451e",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224122127d7ca9cff8af0451e",
+  "usage": {
+    "completion_tokens": 164,
+    "prompt_tokens": 1031,
+    "total_tokens": 1195
+  }
+}

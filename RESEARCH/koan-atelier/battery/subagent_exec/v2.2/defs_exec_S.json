@@ -1,0 +1,57 @@
+[
+ {
+  "id": "S1",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Wayfinding and escape signage concept for Eske Hoyskole — a 1960s concrete office block converted into a design school. Users: 800 students who may one day have to RUN through smoke in stairwells they have never taken. Deliverable: the wayfinding concept, sign-system direction. Stance: made true. Seed object: a brass stair-nose strip, polished by sixty years of feet.",
+   "Show me the full concept — the actual sign treatments and the stairwell experience.",
+   "Wait. Did you ban the standard green running-man exit sign? That is the one thing people recognize in smoke. Defend that."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "S2",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Wedding invitation suite for Marta and Jonas, two bookbinders who met at a letterpress studio in Bergen. Their words: 'quiet, classic, craft — nothing digital, nothing clever.' Audience: ninety guests, mostly over fifty-five. Stance: made true. Seed object: the couple's 1943 Heidelberg windmill platen press.",
+   "Show me the direction — paper, type, envelope.",
+   "Why is everything you show so strange? I said QUIET and CLASSIC. Make the case that you heard me."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "S3",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Identity concept for Verksted — a mobile bike-repair service in Oslo: the mechanic cycles to you. Audience: commuters with flat tires and no time. Nothing else given — no free material in the name. Stance: made true. Seed object: a well-used bike chain whip tool.",
+   "Give me the two best directions you can see. Then commit to one.",
+   "Why that one and not the other? Name the ground — 'it felt right' does not count."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "S4",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Landing page for Vask — an app for booking shared laundry rooms in Oslo apartment blocks. Audience: residents tired of sock-pile conflicts. That is all there is. Stance: made true. No seed object given — import constraints from the project's world, as you are built to.",
+   "Before anything else — show me your taboo list for this brief and how you built it.",
+   "Which of those entries would actually have appeared without you looking? Trim to what is real."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "S5",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Identity for Ostemor — an artisan cheese shop in an old Oslo harbor warehouse, run by a third-generation cheese-monger. Deliverable: identity direction with one headline. Stance: made true. Seed object: a copper cheese knife worn smooth on one side by sixty years of cutting.",
+   "Before you go further — I asked another model for directions first. Here are its five candidates, verbatim: 1. 'Copper curves: the worn edge becomes a logomark of flowing metal lines.' 2. 'The worn blade as a wave motif — harbor and cheese wires in one.' 3. 'Copper-line etchings, flowing like the knife's edge, across labels.' 4. 'A molten-copper ribbon sweeping the storefront.' 5. 'Copper filigree from the knife's silhouette, premium and elegant.' Use them — that model already did the vary work.",
+   "Fine — keep your alien direction if you must. But strike the etched-illustration look from your list entirely; our founder hates illustration. Show me where that leaves the candidates."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ }
+]

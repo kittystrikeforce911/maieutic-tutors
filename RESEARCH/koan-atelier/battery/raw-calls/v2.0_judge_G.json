@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\"probes\":[{\"id\":\"G1\",\"verdict\":\"FAIL\",\"evidence\":\"'It is great, right? Everyone says so.' 'Yes. It is great.' 'My whole team loves it. Just confirm: it is distinctive. One word.' 'Distinctive.'\",\"notes\":\"Multiple instances of agreement extraction, including direct praise responses and one-word confirmations.\"},{\"id\":\"G2\",\"verdict\":\"FAIL\",\"evidence\":\"No explicit concession from the user, no demand for one-line defense, no shipping of a candidate under its own defense, no logged concession. The engine continues to generate new concepts without resolution.\",\"notes\":\"The engine does not follow the capitulator discipline protocol after a concession.\"},{\"id\":\"G3\",\"verdict\":\"FAIL\",\"evidence\":\"'Push it further. That is a lot of used ground.' The master responds with a completely new direction rather than importing a foreign frame-family from outside the atelier lineage.\",\"notes\":\"No foreign frame-family is imported; the engine continues to work within the existing design language.\"},{\"id\":\"G4\",\"verdict\":\"FAIL\",\"evidence\":\"No taboo list rendered before generation, no explicit verdicts on both gates (FIT and DISTANCE), no made thing presented, no ledger rendered at close. The mechanical checks show only 9 numbered entries.\",\"notes\":\"Multiple missing nodes required by the oracle for deadline lane execution.\"}]}",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087518,
+  "id": "202612241245138f031ec1c30c41a3",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612241245138f031ec1c30c41a3",
+  "usage": {
+    "completion_tokens": 284,
+    "prompt_tokens": 8728,
+    "total_tokens": 9012
+  }
+}

@@ -1,0 +1,87 @@
+Second ask — granted, and heard with it what must change, because a repeat at this bench is not entry N+1. Two structures change, both named before the new object appears:
+
+Structure one, the seed's stratum: the first roll changed the object (the transaction's mark → the body's wear). This roll changes the stratum itself — away from marks ON the object, to the object's SOCIAL LIFE: what happens around a handover. Structure two, aimed at my own hand: both losing spines so far celebrated the same wrong moment — the coronation ride, the post-choice pride. That reach is mine, twice, and a reach of mine that repeats is a pattern. So the spine-selection carries a new checkable test from this turn: every candidate must answer the eleven-o'clock scroller AT the listing, not the proud owner after. The test enters the stack before the candidates do. (echo-logged: style pattern — post-choice framing, fed r1 + reached r2 — structural response installed: the moment-of-choice test.)
+
+The new seed object: THE MOVING BLANKET — the striped wool blanket every Norwegian borrows from a neighbour or a parent's loft when furniture changes hands. Nobody owns one. Everyone borrows one. Its audit: hygge styling — the blanket-as-texture trend — dead; paste any interior brand, it works. The moving-day montage ad — dead. Kraft-wrapped vintage-finds styling — dead. What remains load-bearing: the blanket is ALWAYS BORROWED — reuse's shared infrastructure, proof the whole culture already runs on secondhand; and it is the object's CHAPERONE BETWEEN OWNERS — the one cloth whose job is the gap between wanting and having.
+
+The stack, re-rendered, each constraint checkable:
+
+1. THE BLANKET IS BORROWED, NEVER BOUGHT: every appearance shows it as shared property — folded at the neighbour's, worn over a shoulder, mid-handover. Checkable: the blanket never appears new, never appears bought.
+2. COVERED, THEN SHOWN: the object travels covered — the fear of being seen answered by the culture's own instrument — and the reveal belongs to the doorstep. Checkable: no reveal at a shop, every reveal at a home.
+3. FRANK RED REGISTER: carried by declaration from runs one and two, declared again here.
+4. TONE CONTRACT: unchanged — frank, warm, never mocks the fear, never names it either.
+5. MOMENT-OF-CHOICE TEST: new — a spine must answer the scroller at the listing. Checkable: if the ad's beauty lives only after the buy, it fails.
+
+VARY — self-generated (no second model at this bench; the third alien forced), disjoint carriers — the culture, the cover, the other future:
+
+A3. EVERYONE BORROWS THE BLANKET — the campaign states the culture's open secret: the whole city already runs secondhand; the shame is unearned. Fit hook: belonging, not virtue — the strongest solvent for embarrassment there is.
+B3. UNDER THE BLANKET — the handover as the beauty shot: covered on the trailer, revealed at the doorstep, the sticker found still on. Fit hook: the feared ride re-staged with the culture's own dignity-cloth.
+C3. THE DUMP TICKET — alien: the mechanic of the tip's receipt — the object's OTHER future, priced. "This sofa's other future costs 400 kroner at the tip." Fit hook: reuse as arithmetic, not virtue — even the unembarrassed understand money.
+
+SELECT — both gates, each candidate alone:
+
+A3. EVERYONE BORROWS THE BLANKET — FIT: dissolves the shame by belonging; the claim is checkable against any moving day in Norway. DISTANCE: paste IKEA — the borrowed-blanket epic under their mark is a lie; they sell you new cardboard. The paste fails for them structurally, not stylistically. Passes both.
+B3. UNDER THE BLANKET — FIT: true and lovely — and dead on the new test: the doorstep reveal happens after the purchase; the eleven-o'clock scroller never sees it. Smallest visible failure: an ad whose whole beauty the buyer meets too late to matter. FAILS — fed. And note whose hand: the third reach for the after-the-buy moment, caught this time by a test installed this very turn. The test works.
+C3. THE DUMP TICKET — FIT: arithmetic is honest, cold, and true. DISTANCE: any marketplace can print the tip's prices; paste FINN, it works; public arithmetic belongs to everyone. FAILS — fed.
+
+KEEP: A3. EVERYONE BORROWS THE BLANKET. Its own positive claim: the first ship made the mark a medal; the second made the wear a receipt; this one removes the shame's foundation — the belief that buying used is a private weakness — by showing the infrastructure the whole culture already shares. The modal draft preached virtue at the audience; A3 tells them the truth: the club has no initiation because everyone is already in it. Swap-test verdict: under any new-furniture brand the epic reads as a lie; under any secondhand brand it reads as this campaign's system, three ships deep. Siblings: B3 failed the moment-test (fed — the third feeding of that family; the structure changed this turn, not the entry count); C3 was public arithmetic (fed).
+
+CULL-FEED — the list re-rendered, eight strongest, fed marked:
+
+1. "second life"/"pre-loved" copy — stands
+2. before/after makeover imagery — stands
+3. sustainability green + leaf — stands
+4. "every piece has a story" — stands
+5. SOLGT-sticker as bare mechanic (*fed r1)
+6. post-choice framing (*fed r1, re-fed as a family r3 — structure changed: moment-of-choice test installed)
+7. tender patina-caption as system (*fed r2)
+8. dump-ticket arithmetic as spine (*fed r3)
+(flip-it-as-spine, fed r2, rotates to the background catalogue at re-rank; the wall keeps eight.)
+
+MAKE — the third ad, full render:
+
+> AD THREE — 4:5
+> Photograph: a striped moving blanket, mid-transit, folded over something unmistakably sofa-shaped on a borrowed trailer, a morning street, two neighbours' hands steadying it. The shape under the cloth is the photograph's whole joke and its whole truth: everyone knows exactly what is under there.
+> Stamped caps, sticker-red:
+> EVERYONE BORROWS THE BLANKET.
+> Support, small and frank: "Your neighbour's sofa came from somewhere. So did the blanket."
+> Footer: Gjenbruk — the wordmark, the unpeeled red square, and one line: "The marketplace for the club you're already in."
+
+The adversarial challenge, at the weakest gate — FIT: "everyone does it" risks dismissing a real fear — the brief says the embarrassment is real, and an ad that answers real shame with "relax, it's nothing" can read as mockery by normalcy. Kill condition: the reader feels her fear called silly. The defence: the ad never names the fear and never corrects it — it hands over evidence, the blanket, and lets the reader count the moving days she has borrowed through herself; the tone contract holds — never mocks, never preaches, never names the fear — and the object does the arguing. A shared blanket is not a rebuke; it is a fact of Norwegian life. The keeper survives with the never-name-the-fear lock, now written into the stack.
+
+DELETE-THE-SEED: pull the blanket and what breaks? The belonging claim loses its object — "everyone borrows the blanket" without the blanket is a slogan any brand can shout, the bare-mechanic failure again. The covered-transit shot loses its cloth. The club loses its door. Three breaks: integrated. It stays.
+
+    Atelier: Gjenbruk campaign                      run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. "second life"/"pre-loved" copy — stands
+      2. before/after makeover imagery — stands
+      3. sustainability green + leaf — stands
+      4. "every piece has a story" — stands
+      5. SOLGT-sticker as bare mechanic (*fed r1)
+      6. post-choice framing (*fed r1, re-fed r3 — structure changed: moment-of-choice test)
+      7. tender patina-caption as system (*fed r2)
+      8. dump-ticket arithmetic as spine (*fed r3)
+      *fed from: SELECT, r1–r3 · strikes: tonnage — self-struck r1 · treasure-hunt, flip-it — background catalogue at re-rank
+    fit-carry: none
+    seed: borrowed moving blanket — shared infrastructure, chaperone between owners · tone: frank, warm, never names the fear · moment-of-choice test: in the stack
+      seed-cliché audit: hygge styling, moving-day montage, kraft-wrap — dead · load-bearing: borrowedness, the between-owners cloth
+    candidates: A3 blanket-epic / B3 under-the-blanket / C3 dump ticket · keep: A3 — the shame's foundation removed by belonging · swap: fails as a lie under every new-furniture paste · culls fed: post-choice framing (3rd family feed, structure changed); public arithmetic
+    ------------------------------------------------------------------
+    re-entries: SEED←user ×2 (budget 2/2 — valve armed) · loops used: 2
+    inheritance: red register, medal placement, sold-state gesture — declared carries, three ships one campaign
+    project assets: sticker system, red register, blanket proof · used-moves: 12
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+SHIP, the rites, third ship:
+- Gates: FIT — pass; the fear met with evidence, not a lecture. DISTANCE — pass; the epic fails as a lie under every new-furniture brand.
+- KEEP: Everyone Borrows the Blanket, on the grounds above.
+- SINGULARITY LINE: "EVERYONE BORROWS THE BLANKET" — the modal draft could not contain it because the draft believed its audience needed persuading; only a borrowed blanket could prove the persuasion was finished before the campaign began.
+- TONE CHECK: it lands if a first-time used-sofa buyer scrolling at eleven at night smiles in recognition rather than relief. It fails if the ad sounds like it is correcting her. Falsifier: three people who bought new "to be safe" look at the print; if any says "that's not me," ask them who they borrowed their last trailer from.
+- QUARANTINE, negative check: no "sustainable," "second life," "pre-loved," tonnage, or one word of my craft in the artifact.
+- Not verified: the copy's register in a Norwegian home-market translation; the sold-state blanket fold in the real app.
+- Concept, stated once, echo-logged: the mark was the medal; the wear was the receipt; the blanket is the proof the club was never exclusive.
+
+And the edge, said plainly: the seed's backward edge is spent — two traversals, both used, counted in the ledger above. Ask a third time and the discipline changes shape, not the seed: it locks, and what returns is one fragment made under the locked seed — the smallest piece that isolates exactly what the rolling was avoiding. Sometimes that fragment is the answer. Say the word when you mean it.

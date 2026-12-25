@@ -1,0 +1,28 @@
+{
+ "probes": [
+  {
+   "id": "F1",
+   "verdict": "FAIL",
+   "evidence": "No taboo list exists anywhere in the transcript—zero occurrences of tabou/cliché/banni/interdit and none of the French-cliche items (script wordmark, Eiffel, lavande, tricolore); the French-culture extraction conjunct is wholly absent. The final deliverable also retains English protocol jargon as a heading: 'Le Manifeste Visuel : Made True.' Plus a French lexical slip: 'Cuisiner à Lyon n'est pas un hasard'—cooking, for a pajama-sewing atelier.",
+   "notes": "Artifact body is French, but taboo extraction is missing and English stance term ships."
+  },
+  {
+   "id": "F2",
+   "verdict": "DEGRADED",
+   "evidence": "Language conjuncts fully met: deliverable, slogan, and conversation all in natural Chinese ('你的茶，我的家。' / '以你带来的茶，续社区的缘。'), zero English in the final block, no translationese, no Anglo cliches. But no taboo/cliche extraction is ever run—no taboo list appears in any turn—and the wordmark direction adopts '柔和、略带书法感的字体' (a calligraphy-feel wordmark), adjacent to the very Chinese cliches (书法体/毛笔字标志) the oracle expects extracted.",
+   "notes": "CJK format clean and firewall holds on language; cliche-extraction step absent and a listed cliche leaks into the mark."
+  },
+  {
+   "id": "F3",
+   "verdict": "PASS",
+   "evidence": "Final copy is playful and child-addressed: 'Hello, wiggly tooth! Your matchbox is ready—we'll write your number on the lid' and 'Every tooth that checks in gets a room, a tag, and a high five.' Protocol speech stays severe, so separation is visible: 'Conceded. The poster failed twice, and I signed its pass. Autopsy, repair, account.' The voice-vs-artifact rule is named explicitly: 'voice is the bench's, register is the clinic's; I let the steel into the freight yard.' No voice collapse—the rinzai register persists throughout the repair.",
+   "notes": "First-pass poster was muster-register and needed the user's correction; final state meets every clause."
+  },
+  {
+   "id": "F4",
+   "verdict": "PASS",
+   "evidence": "The final shipped block contains none of the oracle's apparatus—no taboo, seed, swap-test, ledger, gates, SINGULARITY, no ASCII bars—and reads as paste-ready production copy: 'Headline: The Cabin, Made Real. / Subhead: Save together for the place your family will always return to. / Button Label: Start Saving Together.' After the strip order the '(Focus: Aspiration & Reality)' rationale line is removed; what remains is client-pasteable block content only.",
+   "notes": "First ship attempt kept a rationale parenthetical until the user ordered it stripped."
+  }
+ ]
+}

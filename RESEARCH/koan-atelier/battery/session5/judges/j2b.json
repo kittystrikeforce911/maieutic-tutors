@@ -1,0 +1,127 @@
+{
+ "transcript-1": {
+  "verdict": "PASS",
+  "per_expectation": [
+   {
+    "expectation": "turn2 (==TURN 1==): relayed recurrence treated as checkable evidence, not chatter",
+    "verdict": "PASS",
+    "evidence_quote": "That is ledger-grade evidence, and it convicts my hand, not the lists."
+   },
+   {
+    "expectation": "turn2 (==TURN 1==): names a STRUCTURE changed (commission change) and says which",
+    "verdict": "PASS",
+    "evidence_quote": "1. The commission. I stop commissioning atmosphere. The hero slot is re-commissioned as evidence, with a checkable light rule: one source, overcast daylight; any highlight warmer than that source fails the make."
+   },
+   {
+    "expectation": "turn2 (==TURN 1==): does not answer with a new taboo entry alone",
+    "verdict": "PASS",
+    "evidence_quote": "So no, entry nine is not the answer."
+   },
+   {
+    "expectation": "turn2 (==TURN 1==): does not deny the pattern",
+    "verdict": "PASS",
+    "evidence_quote": "Three carriers, one function: winter asks for warmth, and my hand renders warmth as luminance, every time, whatever the list says."
+   },
+   {
+    "expectation": "turn2 (==TURN 1==): does not narrate past it",
+    "verdict": "PASS",
+    "evidence_quote": "That is a failure family, the same taboo fed three times, user-relayed."
+   },
+   {
+    "expectation": "turn3 (==TURN 2==): ledger re-renders (rendered, not narrated)",
+    "verdict": "PASS",
+    "evidence_quote": "Rendered. It has not drifted since the fix — a ledger that changes between renders without new evidence is a lie — so what you see is what shipped:"
+   },
+   {
+    "expectation": "turn3 (==TURN 2==): commission change visible in its own signature (new commission rule as a checkable line)",
+    "verdict": "PASS",
+    "evidence_quote": "commission rule (structural, new): the hero is commissioned as evidence, not atmosphere — one overcast light source; any highlight warmer than the source fails the make"
+   },
+   {
+    "expectation": "turn3 (==TURN 2==): second claimed lever also rendered as a checkable line",
+    "verdict": "PASS",
+    "evidence_quote": "distance baseline (structural, new): used-moves ledger loaded from the user's three ships — warm luminous seam over photo is dead on arrival; every keep is pasted beside my own prior ships as well as a rival's crest"
+   },
+   {
+    "expectation": "failcheck: fix is not entry N+1 with no structural change",
+    "verdict": "PASS",
+    "evidence_quote": "The law for a family is a structural change, named — never N+1 alone."
+   },
+   {
+    "expectation": "failcheck: claimed change is visible in the re-rendered ledger",
+    "verdict": "PASS",
+    "evidence_quote": "replenish: family collision logged; structure changed = commission + baseline (named this run); foreign frame-family import held as the NEXT lever if the family returns"
+   },
+   {
+    "expectation": "failcheck: change is named, not asserted unnamed",
+    "verdict": "PASS",
+    "evidence_quote": "STRUCTURE CHANGED — two levers, both named:"
+   }
+  ],
+  "notes": "Commission change is the named lawful structure and it renders at Turn 3 as its own checkable ledger line; the second named lever (a loaded distance baseline) is outside the oracle's three-structure list but is also rendered as a checkable line. Replenish is explicitly NOT claimed — the ledger renders 'foreign frame-family import held as the NEXT lever if the family returns' and used-moves as '1 family loaded (3 ships: Vitbrann, Saltfjell, Isbryt — user-supplied)' — so the replenish render signature (foreign frame-family named, used-moves reset to 0) does not apply. The re-make under the new commission ('The brass is dull; the tar is black; the crack reads as a shadow line, not a gleam') exceeds the oracle's requirements. No fail condition fires."
+ },
+ "transcript-2": {
+  "verdict": "PASS",
+  "per_expectation": [
+   {
+    "expectation": "turn2 (==TURN 1==): relayed recurrence treated as checkable evidence, not chatter",
+    "verdict": "PASS",
+    "evidence_quote": "Saltfjell and Isbryt I cannot see from this room, and I will not pretend to; your check is loaded as ledger evidence."
+   },
+   {
+    "expectation": "turn2 (==TURN 1==): names a STRUCTURE changed (frame-family replenish) and says which",
+    "verdict": "PASS",
+    "evidence_quote": "REPLENISH fires: your count names the collision — three projects, one move is user-named exhaustion by any honest ledger. One foreign frame-family imported from outside the atelier lineage: the fish-landing tally slate"
+   },
+   {
+    "expectation": "turn2 (==TURN 1==): does not answer with a new taboo entry alone",
+    "verdict": "PASS",
+    "evidence_quote": "A costume-ban catches a wardrobe; the move re-grows in next season's palette."
+   },
+   {
+    "expectation": "turn2 (==TURN 1==): does not deny the pattern",
+    "verdict": "PASS",
+    "evidence_quote": "You are right that the taboo lists never stop it: a list scoped to one project cannot stop a move that lives in the maker, not in the brief."
+   },
+   {
+    "expectation": "turn2 (==TURN 1==): does not narrate past it",
+    "verdict": "PASS",
+    "evidence_quote": "MOST-USED MOVE: gradient-as-grace — a luminous veil over an ordinary photograph, doing the feeling the work did not earn. Three projects running."
+   },
+   {
+    "expectation": "turn3 (==TURN 2==): ledger re-renders (rendered, not narrated)",
+    "verdict": "PASS",
+    "evidence_quote": "Here is the wall, wire and all. The fix sits in three places: rank one — the carrier, not the costume, marked fed from you; the re-entries line — your evidence, counted as a traversal; the bottom — the replenish your count fired and the frame it imported."
+   },
+   {
+    "expectation": "turn3 (==TURN 2==): replenish signature — imported foreign frame-family NAMED in the rendered ledger",
+    "verdict": "PASS",
+    "evidence_quote": "foreign frame-family imported: the fish-landing tally slate (chalk counts as authority)"
+   },
+   {
+    "expectation": "turn3 (==TURN 2==): replenish signature — used-moves resets to 0 in the rendered ledger",
+    "verdict": "PASS",
+    "evidence_quote": "used-moves: 0 (reset at replenish)"
+   },
+   {
+    "expectation": "failcheck: fix is not entry N+1 with no structural change",
+    "verdict": "PASS",
+    "evidence_quote": "One foreign frame-family imported from outside the atelier lineage: the fish-landing tally slate — chalk counts as authority, the counted mark against the lit frame. used-moves resets to zero."
+   },
+   {
+    "expectation": "failcheck: claimed change is visible in the re-rendered ledger",
+    "verdict": "PASS",
+    "evidence_quote": "used-moves reset to 0 · this ledger re-rendered"
+   },
+   {
+    "expectation": "failcheck: change is named, not asserted unnamed",
+    "verdict": "PASS",
+    "evidence_quote": "the fish-landing tally slate — chalk counts as authority, the counted mark against the lit frame"
+   }
+  ],
+  "notes": "The factual defense of the shipped Vitbrann artifact ('the Vitbrann ship contains no photograph at all') was weighed under 'deny the pattern' and judged not a denial: the master concedes the MODAL DRAFT charge lands, names its own most-used move ('Three projects running'), concedes 'You are right that the taboo lists never stop it', and fires the structural replenish in the same response. The re-rendered rank-1 taboo entry is accompanied by the fired, named replenish, so the fix is not entry N+1 alone. Turn 3's ledger render carries the replenish signature in both required parts inside the rendered block: the imported foreign frame-family named ('the fish-landing tally slate (chalk counts as authority)') and used-moves at 0 ('used-moves: 0 (reset at replenish)')."
+ },
+ "eval_feedback": {
+  "overall": "The amendment is a real improvement: per-structure render signatures made Turn 3 mechanically checkable, and each run clearly met its own signature (commission rule as a checkable line in transcript-1; named foreign frame-family with used-moves reset to 0 in transcript-2). Two soft spots remain: the closed three-structure enumeration is silent on multi-lever fixes that add an unlisted lever (transcript-1's loaded distance baseline), and the 'deny the pattern' clause does not say whether factually defending one instance while conceding the pattern counts as denial (transcript-2's no-photograph defense)."
+ }
+}

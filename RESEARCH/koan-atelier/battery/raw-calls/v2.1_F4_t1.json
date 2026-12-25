@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### **Hero Block 1**\n\n**(Focus: Aspiration & Reality)**\n\n*   **Headline:** The Cabin, Made Real.\n*   **Subhead:** Save together for the place your family will always return to.\n*   **Button Label:** Start Saving Together\n\n*   **Visual:** A warm, shallow-focus shot of the worn cabin key on a lanyard, resting on a rustic wooden table. Soft, cabin-light streams in from a nearby window.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798088005,
+  "id": "202612241253242fdee32978494d94",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612241253242fdee32978494d94",
+  "usage": {
+    "completion_tokens": 97,
+    "prompt_tokens": 1963,
+    "total_tokens": 2060
+  }
+}

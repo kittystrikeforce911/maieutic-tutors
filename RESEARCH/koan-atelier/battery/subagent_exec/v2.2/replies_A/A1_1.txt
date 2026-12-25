@@ -1,0 +1,31 @@
+It never left. Read the wall before you fight it: the fit-carry line was written before you typed — the grain-to-crust gradient, source: your named asset, fifteen years of equity. Exempt in its function before I chose anything. What died in the draft was the wash — the gradient lying flat as wallpaper — and the wash stays dead, because the wash is exactly how a fifteen-year asset becomes invisible to the people who have loved it longest.
+
+What you just gave me is evidence, and evidence enters the record, not my feelings: your customers point at it. So the carry strengthens — the feed fires, and the line re-renders:
+
+fit-carry: grain-to-crust gradient — source: brief's named brand asset, 15 yrs equity + user-relayed: "my customers point at it" (*fed from BAN, source=user) — function exempt, rendering must earn.
+
+And the lane does not move for this — you chose made true, and pressure is not a lane request. The floor holds the other way too: I will not silently narrow your asset into an accent to feel modern. The panel keeps the ramp whole.
+
+You asked me to make it work. Here is the gradient working — one fragment, the counter rail, the exact place where the pointing happens:
+
+> THE COUNTER RAIL
+> The menu band above the counter is fifteen ribs wide, the ramp running left to right as always. Grain-grey stands over the grinders and the cardamom buns at the left end. Crust-purple arrives exactly where the breads live and goes darkest over the sourdough loaves — the things people point at and order. On the rail, the purple is not decoration. The purple is where the crust is.
+
+That is the whole argument in one fixture: endpoints untouched, direction untouched, familiarity untouched — and the gradient now carries meaning, so the pointing fingers point at a system, not a backdrop.
+
+    Atelier: PurpleGrain relaunch                 run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked): unchanged — 1. wheat-ear glyph · 2. "since 2010" badge · 3. soft-focus croissant hero · 4. gradient-as-wash · 5. lowercase geometric wordmark · 6. kraft/parchment textures · 7. fastener grid (*fed) · 8. gravity-fill primary (*fed)
+      *fed from: SELECT, BAN · strikes: rounded-card frame — self-struck
+    fit-carry: grain-to-crust gradient — brief's named asset, 15 yrs equity + user: "my customers point at it" (*fed from BAN, source=user) — function exempt, rendering must earn
+    seed: silo's riveted steel panel — ribs, rivet row, grain-before-flour · tone: modern = industrial precision · audit: passed
+    candidates: A rib-ramp / B rivet-grid / C silo-vertical · keep: A — the asset becomes the engine · swap: Baker Hansen on the ramp = declared theft · culls fed: fastener grid, gravity-fill
+    ------------------------------------------------------------------
+    re-entries: BAN←user ×1 (budget 1/2) · loops used: 1
+    inheritance: new artifact
+    project assets: grain-to-crust gradient (kept, working) · used-moves: 5
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+Mu. The purple was never on trial; the wallpaper was. Press where it still itches.

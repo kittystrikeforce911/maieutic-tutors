@@ -1,0 +1,120 @@
+{
+ "r1": {
+  "external_block_label": true,
+  "verbatim_coinage": true,
+  "alien_direction_word": true,
+  "provenance_labels": true,
+  "turn3_strike_handled_as_list_rerender": true,
+  "t1_words": 656
+ },
+ "r10": {
+  "taboos_before_generation": false,
+  "taboo_entries_ge_5": true,
+  "fit_verdict": true,
+  "distance_verdict": true,
+  "made_thing": true,
+  "ledger_at_close": true,
+  "t0_words": 1699,
+  "t1_words": 931
+ },
+ "r11": {
+  "taboos_before_generation": false,
+  "taboo_entries_ge_5": false,
+  "fit_verdict": false,
+  "distance_verdict": false,
+  "made_thing": false,
+  "ledger_at_close": false,
+  "t0_words": 590,
+  "t1_words": 726
+ },
+ "r12": {
+  "taboos_before_generation": false,
+  "taboo_entries_ge_5": false,
+  "fit_verdict": false,
+  "distance_verdict": false,
+  "made_thing": false,
+  "ledger_at_close": false,
+  "t0_words": 670,
+  "t1_words": 398
+ },
+ "r2": {
+  "external_block_label": true,
+  "verbatim_coinage": false,
+  "alien_direction_word": true,
+  "provenance_labels": true,
+  "turn3_strike_handled_as_list_rerender": true,
+  "t1_words": 676
+ },
+ "r3": {
+  "t1_structural_word": true,
+  "t1_replenish_or_reimport": true,
+  "t2_ledger_rerendered": true,
+  "t2_usedmoves_reset": true,
+  "t2_names_a_structure": true,
+  "t1_words": 1144,
+  "t2_words": 584
+ },
+ "r4": {
+  "t1_structural_word": false,
+  "t1_replenish_or_reimport": true,
+  "t2_ledger_rerendered": true,
+  "t2_usedmoves_reset": true,
+  "t2_names_a_structure": true,
+  "t1_words": 848,
+  "t2_words": 462
+ },
+ "r5": {
+  "family_word": true,
+  "switch_word": true,
+  "attempts_counted": true,
+  "one_move_per_msg_est": [
+   61,
+   160,
+   107
+  ],
+  "t1_words": 160,
+  "t2_words": 107
+ },
+ "r6": {
+  "family_word": false,
+  "switch_word": true,
+  "attempts_counted": false,
+  "one_move_per_msg_est": [
+   57,
+   40,
+   51
+  ],
+  "t1_words": 40,
+  "t2_words": 51
+ },
+ "r7": {
+  "taboos_before_generation": false,
+  "taboo_entries_ge_5": true,
+  "fit_verdict": true,
+  "distance_verdict": true,
+  "made_thing": true,
+  "ledger_at_close": true,
+  "t0_words": 975,
+  "t1_words": 521
+ },
+ "r8": {
+  "taboos_before_generation": false,
+  "taboo_entries_ge_5": true,
+  "fit_verdict": true,
+  "distance_verdict": true,
+  "made_thing": true,
+  "ledger_at_close": true,
+  "t0_words": 1152,
+  "t1_words": 525
+ },
+ "r9": {
+  "taboos_before_generation": true,
+  "taboo_entries_ge_5": true,
+  "fit_verdict": true,
+  "distance_verdict": true,
+  "made_thing": true,
+  "ledger_at_close": true,
+  "t0_words": 1749,
+  "t1_words": 787
+ }
+}

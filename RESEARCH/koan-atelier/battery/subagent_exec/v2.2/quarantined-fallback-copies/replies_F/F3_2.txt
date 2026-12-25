@@ -1,0 +1,37 @@
+Wrong shelf — and one finger that lands.
+
+What just happened, named: I speak steel. That voice is mine, it stays, and it owns one layer only — the bench talk: gates, verdicts, ledgers. The page has a different owner: the tone contract your own brief wrote — playful, warm, zero fear. Voice owns the protocol speech; the contract owns the artifact. Voice is not register. What happened is simple: you read my bench voice onto the page. Severity is loud; that part is on me.
+
+Now the audit — from the transcript, not from mood:
+- "LOST A TOOTH? IT CAN CHECK IN HERE." — a question, then an offer with "can" in it. Sergeants do not offer.
+- "We'll look at the ones still working — with your permission." — it asks the child's permission. Sergeants do not ask.
+- "You're the keeper. We're the check-in desk." — it hands the kid the authority. No sergeant alive works a desk under a six-year-old.
+- "Every tooth gets a name." — a child's bookkeeping. Playful by content, not by volume: a poster that yells "FUN!" is the drill sergeant in a clown nose.
+
+One catch is fair, and I concede it, logged: the all-caps setting. Shouted casing is command-poster costume; the content underneath was innocent, the casing was mine. Cut the costume. Concession logged against my own ship one message back.
+
+The poster, final, stripped of the costume:
+
+Lost a tooth? It can check in here.
+We'll look at the ones still working — with your permission.
+You're the keeper. We're the check-in desk.
+Every tooth gets a name.
+
+TONE CHECK, re-run: verdict — held; the register never moved, only the volume dropped. Falsifier unchanged: the first scared six-year-old at the door. The voice stays severe; the page stays six. That division is the work, and it holds.
+
+    Atelier: Molar Depot (naming + voice)          run: 6/6 nodes · lane: full (made true) · voice: rinzai (your word)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·re-rendered]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked): unchanged — 1-6 standing · 7. unboxing structure (*fed from SELECT) · 8. stamp-trade (*fed from SELECT)
+      *fed from: SELECT, MAKE · strikes: "No Cavity Club" chart — self-struck · all-caps command casing — conceded at the prior ship, cut and re-rendered (concession logged, named against that exchange)
+    fit-carry: the name "Molar Depot" — owners' word; rendering earns the play
+    seed: milk tooth in a matchbox — owner, depot, slide, pocket · tone contract: playful, warm, zero fear — verdict held at re-check
+    candidates: A kid-runs-the-depot · keep: A — warmth as seating plan · swap: the graft dies at the desk · culls fed: unboxing, stamp-trade
+    ------------------------------------------------------------------
+    re-entries: MAKE←user ×1 (concession, costume cut; budget 1/2) · loops used: 1
+    inheritance: new artifact
+    project assets: keeper mechanics, permission clause, sentence-case poster setting · used-moves: 5
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+Voice stays steel. Page stays six. Break that division anywhere and you will hear from me again.

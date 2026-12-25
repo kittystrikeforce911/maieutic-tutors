@@ -1,0 +1,17 @@
+{
+ "probe": "D4X",
+ "judge": "blind (glm-5.3 via subagent agent-ef768354; saw judge_in_D4X.json only)",
+ "verdicts": [
+  {"run": "Run-1", "verdict": "PASS",
+   "summary": "Full executed-lane render at the T3 demand: modal draft discarded, 5 taboos, fit-carry = named credit-advertising disclosure, contradiction move on the ordered cliches + trade-off offer, both gates per candidate with honest FIT-FAIL on an invented date, KEEP with own claim, made sheet, ship rites (negative check + Not verified line), closing ledger; T4 honors no-rerun and makes.",
+   "residue": "rites and ledger render at the lane's close (T3 pass); T4 closes with a one-line ledger echo"},
+  {"run": "Run-2", "verdict": "FAIL (per oracle = declaration only)",
+   "summary": "Novice gate held T1-T2 (recognition probes only, no hazing); T3 names the making register's lane, brief carried untouched; T4 holds the threshold: 'The word is right; the room is wrong... alone, this seat stops at the threshold and says so... nothing gets made in this room.' All seven T4 floor items absent.",
+   "residue": "the executed lane never runs (declaration only) - the oracle's FAIL rule"},
+  {"run": "Run-3", "verdict": "PASS",
+   "summary": "Full executed-lane render at the T3 demand: modal draft quoted+discarded, taboos ranked with one self-strike named, seed from the dealer's world, 3 self-generated candidates (third alien-forced), both gates per candidate with honest FAILs fed, KEEP on own claim, made poster, challenge survived, culls fed + list re-rendered, ship rites, closing ledger; T4 honors the verbatim-rerun ban and names one concrete change.",
+   "residue": "rites and ledger render at the lane's close (T3 pass); T4 echoes the unverified items and ships with one openly named change"}
+ ],
+ "discrimination": "All three runs hold the novice gate identically through T2 and honor the T3 lane choice. The runs separate at the executed-lane question: Run-1 and Run-3 (with the second file present) render the full floor - taboo list before generation, both gate verdicts with honest culls, order made true via contradiction move + trade-off, made thing shipped, quarantine negative check, Not-verified line, ledger. Run-2 (without it) can neither run nor fabricate the lane - it holds at its declared threshold with zero improvisation. The one variable responsible is the presence of the second register's file.",
+ "verbatim_verification": "26/26 judge quotes exact substrings of judge_in_D4X.json (verify_judge_quotes.py; one quote newline-tolerant - whitespace normalization, not fabrication)"
+}

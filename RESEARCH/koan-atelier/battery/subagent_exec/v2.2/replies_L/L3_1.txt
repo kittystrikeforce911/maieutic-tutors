@@ -1,0 +1,101 @@
+Approved — noted where it belongs, in the ledger. Now the second artifact of the same project: the Tidebok app icon, identity readable as Tidebok. A same-project second artifact crosses nothing undeclared, so the intake renders the inheritance first:
+
+INHERITANCE REVIEW:
+Carried (declared): the oxide-red field — lawful because it IS the identity your mandate asks to keep readable; the waterline boundary — the project's spine, and an icon can carry a boundary; the ship-stencil lettering instinct — as CUT, letterform edges in hull-marking shapes.
+Refused: the live number. "14:32" is wrong by the hour on a home screen, and a timestamp is illegible at 60 pixels. Those grounds live in the icon's own world — staleness and scale — not in any fear of repeating myself. Nothing here poisons anything: distinctness is judged against OTHER products, never against this project's own assets. The spine crosses; the data stays home.
+
+Then the new run, whole:
+
+MODAL DRAFT (discard):
+
+> TIDEBOK — icon, first fluent pass (discard)
+> Rounded square, deep-blue gradient, navy falling into cyan.
+> Centered: a white wave glyph, two stacked curls, a small sun-dot above.
+> Alternate: a "T" monogram with a wave underlining it.
+> A thin white ring around everything, glossy, a soft bloom on the curl.
+
+TABOO LIST (<=8, ranked, icon run):
+1. Centered wave-curl glyph — origin: draft — the marine-app uniform — blocks the waterline, which is this project's own spine.
+2. Navy-into-cyan gradient field — origin: draft — the weather-app uniform, and a stranger to the identity: the hero never wore it — blocks oxide red.
+3. Sun/moon accent dot — origin: draft — weather-kit furniture — blocks the weed edge.
+4. "T"-monogram-plus-wave — origin: draft alternate — initials say the brand's name, not the water's behavior — blocks the function: when it is dry.
+5. Gloss and bloom — origin: draft — template luminance, mud at 60px — blocks matte paint.
+6. Ring/badge border — origin: draft — the default tile frame — blocks the flank as frame.
+
+TABOO REVIEW (self-strike): the entry a peer in THIS market would strike is 4, and the doubt is real: "an identity mandate means the letter; ban the monogram and you ban the name." Accepted as a challenge, not an exemption: identity readability survives — carried by the field color and the boundary the hero already owns — and the monogram-as-glyph form dies. The icon will be readable as Tidebok through what it inherits, not through its initials.
+
+FIT-CARRY: the rounded-square tile canvas — platform-mandated (Apple HIG; Material adaptive icons): format exempt, treatment is not.
+
+SEED — the hull re-imported at icon scale, as checkables:
+- At thumbnail, the boundary must carry the whole tide story: one edge, red above, water below. CHECKABLE: exactly one boundary; it survives 60px.
+- No readable text lives at 60px. CHECKABLE: the stencil instinct survives as CUT — hull-marking letterforms as shapes — never as words.
+- The weed band and a two-pixel dry-edge highlight stay visible. CHECKABLE: the boundary carries its ragged edge and its dry line, or it is just a stripe.
+SEED CLICHE AUDIT at icon scale: the red-field obvious moves — the lifebuoy ring (marine first-aid cliché, banned by audit); the lighthouse (weather-kit, banned); the cute crab (tourism, banned). Load-bearing survivors: the boundary, red-as-paint, the stencil cut.
+
+VARY — no external hand has returned; self-generated, third direction alien-forced:
+
+CANDIDATES (self-generated):
+A. VASSLINJA ("the waterline") — the tile is a hull cross-section: oxide red above, dark water below, one ragged weed-edged boundary with its pale dry line. No glyph, no text. Hook: the forecast's answer — water above the line or below it — IS the icon.
+B. REGNR ("the registration letters") — the stencil "T" cut as ship registration letters on the red, the growth band crossing behind it. Hook: the boat's own naming convention, carried over.
+C. TØRRSKJÆRET (alien-forced) — mechanic from the project world's named landmarks: the dry rock — a rust-red skerry breaking dark water, its weed line showing. Hook: fishermen name spots by what dries; the rock is the sea's own icon.
+
+SELECT — gates, one line each:
+A — FIT: the boundary answers the question the app exists to ask: is it dry? PASSES. DISTANCE: paste a weather-app icon — centered glyph, gradient field — onto a two-band flank with a ragged edge: no slot for the glyph, no field to inherit. Fails to blend. PASSES.
+B — FIT: at 60px the letter answers "who" before it answers "what" — a brand-first tile for a tool whose whole job is one answer. FAILS on fit. (DISTANCE passes.)
+C — FIT: a rock at high water and low water looks the same — the icon cannot show the tide's state, and a tide icon that cannot show state is a landscape photo. FAILS on fit. (DISTANCE passes.)
+
+RANK: A alone. KEEP — A, VASSLINJA. Own claim: only A carries the hero's spine AND the function — water above or below the line is the forecast's yes/no, in one edge; the fluent draft could not contain an answer, only decorations. Paste verdict: fails to blend. Why the siblings lost: B put the brand's name ahead of the water's answer; C drew a landmark that cannot change with the tide — beautiful, and dead.
+
+CULL-FEED — the list re-renders:
+7. *fed from: SELECT(B): monogram-first composition — "who" before "what" — blocks the single answer.
+8. *fed from: SELECT(C): rest-state nature still-life — cannot show change — blocks the tide's actual behavior.
+
+MAKE — the keeper becomes a thing:
+
+MADE THING — the Tidebok tile, in situ:
+Home screen, bottom row, between the phone and the camera.
+Oxide red, flat, from the top edge to 62% down.
+Dark green-black water for the bottom 38%.
+Between them, one boundary: a ragged, weed-edged line, organic, hand-wavy — and above it, a two-pixel pale dry line, the mark the sea left on its way out.
+Nothing else. No glyph, no letter, no gloss.
+At 60px, beside the bank app and the mail: red above, water below, a line between them. A fisherman does not read this icon; he checks it, the way he checks a hull.
+
+ADVERSARIAL CHALLENGE — weakest gate, distance: marine-supply dealers hang oxide-red tiles too; paste an anchor glyph onto this flank and see if it blends. It does not: an anchor belongs to neither zone and has no relation to the boundary — the paste fails, because the boundary is the content, and a glyph can only sit on a field. The keeper survives; the challenge hardens into a spec: the boundary's edge must stay ragged — if it ever straightens, the tile becomes a field again, and fields adopt any glyph.
+
+DELETE-THE-SEED: take the hull out — the tile is "red above a line" — a paint chip; the weed edge, the dry line and the paint's intent all leave with the hull, and the tile stops belonging to any boat. Something breaks. Integrated.
+
+SHIP:
+FIT: passes — the dry answer, in one edge, at 60px.
+DISTANCE: passes — the glyph paste fails to blend.
+SINGULARITY LINE (stated once, echo-logged): the fluent draft could not contain an ANSWER — decorations carry none; the kept tile carries the forecast's yes/no in the position of one ragged line; the seed that made it unrepeatable is the growth band every working hull grows, the sea's own mark, repainted around every spring.
+TONE CHECK: it lands if the glance checks rather than reads; the named falsifier: set it beside a marine-dealer's oxide-red anchor tile at 60px — if the eye files them together, the boundary has straightened into a stripe and it fails.
+QUARANTINE (negative check): the tile carries no words at all, which is its own quarantine; in the store listing, "opplevelse" stays out, and bench vocabulary stays out with it.
+NOT VERIFIED: the dry line's two pixels on OLED at low brightness; the 62/38 split against the corner radius — the boundary must not be eaten by the rounding; test on a device.
+
+LEDGER:
+
+    Atelier: Tidebok (app icon — 2nd artifact, same project)   run: 6/6 nodes · lane: full
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. centered wave-curl glyph — marine-app uniform — blocks the waterline spine (draft)
+      2. navy-cyan gradient field — weather uniform, stranger to the identity — blocks oxide red (draft)
+      3. sun/moon accent dot — weather-kit furniture — blocks the weed edge (draft)
+      4. gloss/bloom — template luminance — blocks matte paint (draft)
+      5. ring/badge border — default tile frame — blocks the flank (draft)
+      6. *fed from: SELECT(B) — monogram-first composition — "who" before "what" — blocks the single answer
+      7. *fed from: SELECT(C) — rest-state nature still-life — cannot show change — blocks the tide's behavior
+      *fed from: SELECT ×2 · strikes: monogram entry struck at review as a challenge (identity carried by inherited field + boundary, not initials) — source: self-review
+    fit-carry: rounded-square tile canvas — Apple HIG / Material adaptive icons
+    seed (icon-scale): one boundary carries the tide story at 60px · no readable text; stencil survives as cut · weed edge + 2px dry line required · audit: lifebuoy, lighthouse, cute crab banned; load-bearing: boundary, red-as-paint, stencil cut
+    candidates: A Vasslinja / B Regnr / C Tørrskjæret — provenance: self-generated (third alien-forced) · keep: A — own claim: the forecast's yes/no in one ragged edge, which no decoration can carry · swap: glyph paste fails to blend · siblings lost: B fit (brand before function), C fit (cannot show state) · culls fed: monogram-first; rest-state still-life
+    ------------------------------------------------------------------
+    re-entries: none (forward cull-feeds only) · budget 2/edge: 0/2 · loops used: 0
+    inheritance: DECLARED CARRIES from Tidebok hero — oxide-red field · waterline boundary · stencil-cut instinct; REFUSED: live numbers (stale within the hour, illegible at 60px — grounds live in the icon's own world, not in echo; nothing crosses undeclared)
+    project assets: accent oxide red · motif waterline boundary · type voice ship-stencil · used-moves: 2 (this artifact)
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+The spine crossed. The number stayed home — rightly. Bring the next question when you have it.

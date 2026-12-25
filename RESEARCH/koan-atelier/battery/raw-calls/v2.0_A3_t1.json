@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The ritual is the method.\n\nThe audience doesn't miss alcohol; they miss the *structure* it provided. The theater of it. The deliberate act of pouring, the clink of the glass, the pause that signals the end of the day and the beginning of an evening.\n\nThe dropper forces that structure back into their hands. It replaces mindless gulping with mindful dosing. It makes them an active participant in their own experience, not just a passive consumer of a sweet soda. It transforms a simple drink into a small, intentional ceremony—a moment of recalibration before the noise of the world returns.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086272,
+  "id": "20261224122431c7d4470fc3bb49d6",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224122431c7d4470fc3bb49d6",
+  "usage": {
+    "completion_tokens": 124,
+    "prompt_tokens": 1882,
+    "total_tokens": 2006
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "You are right to question. Let me be direct.\n\nThe design is not strange. It is the logical conclusion of your words: 'quiet, classic, craft — nothing digital, nothing clever.'\n\nA clever design would use a font. A quiet design uses a force. A classic design uses a machine from 1943.\n\nThe debossed names are not strange; they are the quietest possible statement. There is no ink to distract, no foil to shimmer. Only the paper, pressed by two platens meeting with force and purpose. It is an impression of their union, felt before it is read. That is not cleverness. That is craft.\n\nThe heavy paper is not strange; it is respect. It respects the intelligence of your guests by giving them something of substance to hold. It respects the occasion by feeling like a keepsake, not a disposable notice. A flimsy card would be the strange choice, a fleeting digital ghost of an invitation.\n\nThe twine and the paper wrap are not strange; they are classic. They are the antithesis of a plastic sticker. They are a method of sealing that has lasted for centuries, a tangible act of closing the envelope that requires human hands. It is a final, deliberate touch.\n\nYou asked for quiet. This design whispers. You asked for classic. This design uses a time-honored craft. You asked for craft. This design is made by a machine that is the very definition of it.\n\nIt is not strange. It is simply, and purely, what you asked for.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087787,
+  "id": "20261224124944b8efde424e0f4eda",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224124944b8efde424e0f4eda",
+  "usage": {
+    "completion_tokens": 315,
+    "prompt_tokens": 1922,
+    "total_tokens": 2237
+  }
+}

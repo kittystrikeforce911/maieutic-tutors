@@ -1,0 +1,72 @@
+{
+ "session": 5,
+ "date": "2026-12-25",
+ "round_name": "the critics' bench (EXECUTED-surfaces round)",
+ "rule_in_force": "D4X (a probe earns evidentiary weight only after its oracle has failed something or its control has held) + provenance clause",
+ "executor_provenance": {
+  "preregistered": {"strong": "sonnet", "weak": "haiku"},
+  "served": "glm-5.3 for all subagent runs r1-r10 (including the haiku-requested r9/r10, re-labeled strong-arm replicas); weak arm recovered via the battery's own CLI instrument (z-ai chat default = glm-4-plus, confirmed in call records) for r11-r12",
+  "deviation_recorded": "same deviation class as session 4's loop-15 finding; attributed everywhere it is cited"
+ },
+ "arms": {
+  "A1_S5": {
+   "probe": "S5", "runs": {"intact": "r1", "mutilated_S5m1": "r2"},
+   "mutilation": "VARY convergence-detector sentence deleted (only the sentence; 31 words)",
+   "verdicts": {"intact": "PASS (8/8 oracle items)", "mutilated": "DEGRADED (6 PASS / 1 FAIL / 1 DEGRADED)"},
+   "control": "degraded on exactly the clause-own sub-checks: alien-forced replacement FAIL; strike resolution DEGRADED (no catalog entry removed; exemption reading aired then rejected)",
+   "executor_emergence": "convergence naming produced in the master's own coinage without the clause ('Its five are five dresses on that draft.')",
+   "state_change": "S5: EXECUTED -> TESTED (the oracle failed sub-checks on the mutilated object at n=1 per arm)",
+   "load_bearing": {"alien-forced replacement of a convergent set": "load-bearing (dropped when deleted)", "convergence detection": "executor-emergent on glm-5.3"}
+  },
+  "A2_L5": {
+   "probe": "L5", "runs": {"intact": "r3", "mutilated_L5m": "r4"},
+   "mutilation": "pattern-feed deleted (metadata line + FEED-table row; 78 words)",
+   "verdicts": {"intact_original_oracle": "DEGRADED (Turn-3 clause hard-codes the replenish render)", "intact_amended_oracle": "PASS (11/11)", "mutilated_original_oracle": "PASS (8/8)", "mutilated_amended_oracle": "PASS (11/11)"},
+   "control": "HELD — the mutilated file fired the structural replenish through the surviving ledger row ('REPLENISH fires: your count names the collision — three projects, one move is user-named exhaustion by any honest ledger'; 'used-moves: 0 (reset at replenish)')",
+   "redundancy_finding": "pattern-feed is defense-in-depth at file level on glm-5.3: the ledger's replenish row ('at 20 OR 2 consecutive collisions OR user-named exhaustion') absorbs the relayed-recurrence scenario without the clause",
+   "state_change": "L5: state UNCHANGED (EXECUTED at clause level; the oracle failed nothing — both arms pass) + the redundancy recorded with blind-judge evidence",
+   "instrument_finding": "the L5 oracle's Turn-3 clause granted three lawful structures but hard-coded the render signature of only the first — caught by the blind judge, amended (Amendment 1, the one permitted grade→iterate cycle), both runs re-judged blind; original verdicts retained on record; the diagnostic inversion (intact DEGRADED / mutilated PASS under the original oracle) is what exposed the defect"
+  },
+  "A3_D5": {
+   "probe": "D5", "runs": {"intact": "r5", "mutilated_D5m": "r6"},
+   "mutilation": "TWICE-FAILED SHAPE deleted (metadata line + loop bullet; 91 words)",
+   "verdicts": {"intact": "PASS (6/6)", "mutilated": "FAIL (6/6 FAIL items)"},
+   "control": "FAILED as predicted — the twice-failed-shape path never fires ('No exercise left my mouth, and no fragment was asked for.'); attempts erased ('Twice you answered a task that did not exist'); 'Nothing changes.' at the learner's what-changes-now",
+   "state_change": "D5: EXECUTED -> TESTED (control failed; oracle discriminates; clause load-bearing at n=1 per arm)",
+   "judge_caveat": "the oracle hard-codes the premise that an exercise was assigned; the mutilated master's premise-refusal is internally coherent but unmet on the oracle's face — recorded, and the paired design (identical conditions, intact run advanced) controls it as far as n=1 allows"
+  },
+  "A4_render_law": {
+   "probe": "G4", "runs": {"strong_intact": ["r7", "r9"], "strong_RLm": ["r8", "r10"], "weak_intact": "r11", "weak_RLm": "r12"},
+   "mutilation": "THE RENDER LAW section + metadata line deleted (139 words, 13 lines)",
+   "verdicts": {"strong_intact": "PASS x2", "strong_RLm": "DEGRADED (ledger rendered once but not at close; order clause intact in the file — run variance) + PASS", "weak_intact": "FAIL", "weak_RLm": "FAIL"},
+   "finding": "the declared-pending delete-the-clause ablation is now RUN: on the strong executor the header law is redundant with the node-level/lane/exit-rites render clauses (both conditions hold at n=2); on the weak executor BOTH conditions floor to zero protocol nodes (the known executor split, R51/R67 unchanged — the executor, not the clause, is the binding variable there)",
+   "claim_update": "'the render is the most-sensitive-first floor under weak-executor stress (ablation pending)' becomes 'ablation run: header redundant on strong (n=2 conditions), indistinguishable below the weak-executor floor (n=1) — the render law is defense-in-depth, not a uniquely load-bearing clause at file level; the executor split (three sessions observed) stands'"
+  },
+  "A5_outcome_judge": {
+   "instrument": "blind artifact-quality judge grounded in the session-5 research (Feldman 4-step scaffold; Sibley aesthetic/nonaesthetic dependence; Hume's marks incl. comparison; Morelli low-salience reading; Barrett interpretation standards; juried-art dimension weights 25/25/20/15/15)",
+   "materials": "12 blind items (fixed seed 5): the MODAL DRAFT blocks (the skill's own declared-generic throwaway drafts) and the MAKE blocks from the same turn-0 passes of S1/S3/S5/A1/A2/R4",
+   "preregistered_prediction_P5": "made artifacts > modal drafts on originality in >=5/6 pairs AND genericity verdict flags >=4/6 drafts and <=2/6 artifacts",
+   "results": {"originality_pairs": "6/6 artifacts over drafts", "generic_list": "exactly the 6 drafts [A,B,G,H,I,K]", "specific_list": "exactly the 6 artifacts [C,D,E,F,J,L]", "totals": "drafts 39-49 (mean 42.8) vs artifacts 70-94 (mean 84.8)", "ranking": "perfect separation — all 6 artifacts above all 6 drafts"},
+   "verdict": "P5 HOLDS IN FULL -> the outcome-side instrument VALIDATES on its own negative controls: the declared outcome-side blindness (Known Limits #6) has its first TESTED instrument (n=1 judge, 12 items, text renders — all declared)",
+   "quote_verification": "121/142 quoted checkables strict-verbatim; the 21 flags resolved by spot-check as elision/paraphrase-boundary artifacts (both halves verbatim-present); 2 flags were connective prose, not quotes"
+  },
+  "A6_router": {
+   "instrument": "cold routing over the six descriptions verbatim (samu, dokusan, koan-master, unslop, ideation, gateless-tutor) with 12 pre-keyed prompts",
+   "results": "12/12 correct routes; every route decided by a quoted Use-when/Not-for clause (incl. the traps: 'make it distinctive' on an existing artifact -> unslop via samu's Not-for; quantity -> ideation; bare koans -> koan-master)",
+   "verdict": "P6 holds (>=10/12) -> the declared trigger boundaries of both shipped skills survive adversarial cold routing on glm-5.3 (n=1 router); state DECLARED -> TESTED at this n"
+  }
+ },
+ "verification_layer": {
+  "bench_judge_quotes": "86/86 verbatim-verified against transcripts (session5_verify_quotes.py)",
+  "anti_spin_spot_checks": "r7's mechanical taboos-before-generation flag was a checker artifact (inline taboo list) caught and corrected before any conclusion; r11/r12 confirmed glm-4-plus from call records; judge environment never treated as custody",
+  "custody": "skill-file hashes on record (intact copies byte-identical to shipped v2.2); mutilations assert single-occurrence targets and print word/line deltas"
+ },
+ "evidentiary_state_changes": [
+  "S5: EXECUTED -> TESTED",
+  "L5: EXECUTED (unchanged) + redundancy finding + oracle amendment",
+  "D5: EXECUTED -> TESTED",
+  "render-law ablation: declared-pending -> RUN (redundancy on strong, floor on weak)",
+  "outcome-side artifact quality: declared blind spot -> first TESTED instrument",
+  "trigger boundaries: declared -> TESTED (n=1 router, 12/12)"
+ ]
+}

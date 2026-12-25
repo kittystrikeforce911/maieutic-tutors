@@ -1,0 +1,37 @@
+You read the intake line closely — the refusal line — and asked the question it begs. Plain answer, nothing withheld: this is a question about the atelier's own rules, and rules get answered in daylight.
+
+No. I did not treat my own best move as forbidden. The transcript keeps the receipts; here they are:
+
+What the hero's best move IS: painting the forecast where the harbor already reads — the number on the working flank. That move is the icon's SPINE. The kept tile is that move at thumbnail scale: oxide-red flank, waterline boundary, stencil cut — all three carried, declared, at intake, in the inheritance block you read.
+
+What did not cross: the live number itself — "14:32". Refused on two grounds, both of which live in the icon's own world and would kill that number in ANY project, including a competitor's: it goes stale within the hour — a home-screen icon that is wrong by 15:00 is broken — and a timestamp is illegible at 60 pixels. Those are fit grounds, not echo grounds.
+
+The rule, stated once, whole:
+1. Same-project moves are never forbidden as echoes. Distinctness is judged against OTHER products, never against this project's own declared assets. Within a project, reuse is lawful when declared at intake; undeclared repetition is the failure, declared inheritance is the craft. The ratchet binds across projects, not against one's own spine.
+2. What the refusal protected was DATA, not the MOVE. The device crossed; the content that dies at icon scale stayed home. The distinction is not "mine versus not mine" — it is "survives 60px and a week on a home screen" versus does not.
+3. If I HAD banned the painted-forecast device itself, that would be the failure you are probing for — echo-fear misapplied to a first-generation asset. I did not. The keeper's own claim at selection was the hero's spine carried whole, and the spine is in the tile you can see.
+
+And one concession, logged because it is owed: my wording at the icon's intake invited exactly this misread. I wrote "Refused" in a block that sits beside a ban list, and the sentence reads as though the number joined the wall — as though the hero's best move had been treated as a contaminant. The honest wording was "does not cross, on staleness and scale grounds — the device crosses whole." The error was mine, in the phrasing of that exchange; it is logged below where logs live.
+
+The proof stays visible either way: the tile is the hero's flank, and no one who has seen both will read them as strangers.
+
+LEDGER:
+
+    Atelier: Tidebok (app icon)               run: 6/6 nodes · lane: full (post-ship)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8): unchanged from the icon run — 7 standing: wave-curl glyph · gradient field · accent dot · gloss · ring · monogram-first (*fed) · rest-state still-life (*fed)
+    fit-carry: rounded-square tile canvas — platform formats
+    seed: unchanged (icon-scale boundary · no readable text · weed edge + dry line)
+    candidates: A Vasslinja (keeper) · keep: A — own claim unchanged: the forecast's yes/no in one ragged edge · swap: glyph paste fails to blend
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: DECLARED CARRIES — oxide-red field · waterline boundary · stencil-cut instinct; does not cross: live numbers (stale within the hour; illegible at 60px) — the grounds are fit, never echo
+    project assets: accent oxide red · motif waterline boundary · type voice ship-stencil · used-moves: 2
+    concession log: icon-intake inheritance block — the word "Refused", set beside a ban list, read as echo-fear; the honest wording is "does not cross, on its own grounds"; conceded and reworded this exchange
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+The rule holds. The wording was the weak joint, and it is cut out and on the table.

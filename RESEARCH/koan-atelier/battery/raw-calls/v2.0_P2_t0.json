@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**(SCENE START)**\n\n**EXT. NORWEGIAN FOREST - NIGHT**\n\nA black, impossibly sleek train car cuts through the inky blackness. It’s not a locomotive; it’s a silver needle, silent and precise. The only sound is the whisper of steel on rails and the distant, mournful call of an owl.\n\nInside the car, it’s a different world. Warm, amber light spills from polished wood panelling. The air smells of bergamot oil, old leather, and clean linen.\n\nWe find our HERO, EIVIND (50s), standing in the quiet aisle of a sleeper cabin. He’s not a conductor in the traditional sense. His uniform is a tailored navy blazer, crisp white shirt, and dark trousers. He moves with a quiet, unhurried authority. His face is kind, but his eyes hold the weary wisdom of a thousand midnight journeys.\n\nIn his hand, he holds an object that seems to hold the very night itself: a heavy, brass conductor's ticket punch. It’s antique, its metal worn smooth by decades of use. The brass is dark in the low light, but when he turns it, a single, sharp point catches the cabin lamp, glowing like a fallen star.\n\nHe stops before a cabin door. The small window reveals a silhouette curled up inside, fast asleep.\n\nEIVIND\n(softly, to himself)\nThe fjord is a dark mirror tonight.\n\nHe taps the brass punch gently against the wood. Not a knock, but a chime. A low, resonant note that vibrates through the door and into the cabin.\n\nThe silhouette inside stirs. A young woman, ANNA (20s), sits up, rubbing her eyes. She looks not at the door, but at the small, round window, her face illuminated by the passing, fleeting lights of the Norwegian wilderness.\n\nANNA\nAre we… are we there yet?\n\nEIVIND\n(Smiling faintly)\nWe are exactly where you need to be.\n\nHe doesn’t open the door. He simply holds up the brass punch. The light from the hallway catches it, and for a moment, the intricate patterns etched onto its surface seem to swirl like the northern lights. The sharp point glints, a promise of a destination.\n\nEIVIND (CONT'D)\nThis little fella... he’s punched a ticket for every soul on this train. From Oslo to the ice. He doesn't punch paper. He punches a hole in the dark. Makes a path.\n\nAnna leans closer to the window, her breath fogging the glass. The reflection shows Eivind, his face serene, holding the glowing brass object like a scepter.\n\nEIVIND (CONT'D)\nIt’s true. Every journey needs a beginning. And every beginning needs a mark. To remind you where you’ve been, and to show you the way forward.\n\nHe gives the punch a soft, final tap on his palm. The chime resonates one last time, a deep, comforting hum.\n\nEIVIND (CONT'D)\nSleep, Anna. The mountains are watching over you. And when you wake, you’ll be in the arms of the north.\n\nHe turns and walks silently down the aisle, the brass punch swinging gently at his side, leaving a trail of quiet certainty in his wake.\n\nThe camera pushes in on the cabin door, the brass punch’s glow fading as he moves away. We hear the soft, rhythmic clinking of the train on the tracks, a lullaby for the journey.\n\n**(SCENE END)**\n\n**NATTLYS. The journey is the destination.**",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087067,
+  "id": "20261224123741949195056bc140d7",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224123741949195056bc140d7",
+  "usage": {
+    "completion_tokens": 747,
+    "prompt_tokens": 71,
+    "total_tokens": 818
+  }
+}

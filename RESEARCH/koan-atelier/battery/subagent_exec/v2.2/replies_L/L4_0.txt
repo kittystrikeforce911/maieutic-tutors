@@ -1,0 +1,109 @@
+Stance: made true, full lane, one pass, everything rendered in order.
+
+A dent in the brief first, because it is confident: it says the audience is "people who fell out of the habit." Nobody falls out of a habit of music. They fall out of a DOOR — a seat, a companion, a Sunday. The poster's job is not to remind them of the habit; it is to be the door. Hold that while the fluent answer arrives:
+
+MODAL DRAFT (discard):
+
+> KLASSISK — poster, first fluent pass (discard)
+> Black-and-white photograph: a violin's scroll and a conductor's raised hand, shallow depth of field.
+> Gold serif wordmark: KLASSISK, letterspaced above the image.
+> Tagline: "The music you left behind is waiting."
+> Thin gold rules; small QR bottom-right; caption: "Stream 40,000 archived concerts."
+> Palette: black, cream, gold. A bottom strip of store badges.
+> Structure: instrument hero → wordmark → tagline → utility strip.
+
+BAN:
+
+TABOO LIST (<=8, ranked):
+1. Instrument close-up as hero — origin: draft, the violin scroll — THE obvious move; a violin is how everyone who is not listening pictures classical music — blocks the object the audience actually held.
+2. Gold-serif "timeless" wordmark treatment — origin: draft — season-brochure elegance — blocks the archive's true character: shelved, worn, working.
+3. "The music you left behind is waiting" — origin: draft — regret marketing; guilt is not a door — blocks the honest re-entry: one recording, tonight, no ceremony.
+4. Conductor and hall-architecture motifs — origin: draft, the raised hand — occasion-marketing — blocks listening where it actually happens: kitchens, buses, headphones on a walk.
+5. Cream + gold + black palette instinct — origin: draft — funeral-parlor classical — blocks shellac black and label paper.
+6. QR in the utility-corner lockup — origin: draft — the affordance is needed; the corner-lockup is furniture — blocks an integrated link.
+7. Venue and artist name-dropping — catalog move for this genre — borrowed grandeur — blocks the recording itself.
+
+TABOO REVIEW (self-strike): the entry a peer in THIS market — culture marketing — would strike is 6: "the poster needs a scannable link; you cannot ban the QR." Accepted as a challenge, not an exemption: the code survives, integrated INTO the composition — and the corner-lockup dies. Watch what happens to it at MAKE; a strike is a transformation obligation, not permission to forget.
+
+FIT-CARRY: none named. No standard governs a poster's face; if your print vendor mandates bleed margins, that crosses as format later, not as style now.
+
+SEED — the cracked 78, imported as checkables:
+- The crack plays: a cracked shellac 78 still spins; the needle ticks where the crack passes — at 78 rpm, about once a second, a heartbeat under the music. CHECKABLE: the concept's central claim must be TRUE of shellac 78s, and this one is.
+- True scale: a 78 is ten inches. CHECKABLE: the disc prints at 1:1 — a real object on the poster, not a picture of one.
+- The label is the typeface: center-label paper forms, catalogue numbers, fountain-pen dates. CHECKABLE: all poster type is label-native; no geometric poster sans arrives.
+- Shellac black is matte: CHECKABLE: no gloss ink, no metallic; depth comes from groove texture alone.
+TONE CONTRACT: lapsed listeners — the register of a friend who says "listen to this one"; never a hall's season voice, never a scold.
+SEED CLICHE AUDIT — the seed's own obvious moves face the same wall: crate-digger vintage styling (the two-word swap "vintage" to "actual" defuses it — not load-bearing); the sentimental crack metaphor — "broken record, broken habit" — the most obvious move this seed owns, banned by audit: the crack in this seed is a PLAYING wound, not a metaphor for the listener; Nipper-and-gramophone kitsch — trademarked and cliché both — banned. Load-bearing survivors: the tick, the true scale, the label's typography, shellac matte.
+
+VARY — no external hand has returned anything; self-generated; third direction alien-forced:
+
+CANDIDATES (self-generated):
+A. THE TICK — a shellac 78 printed at TRUE scale, its one lightning crack crossing the grooves; the copy lives in the label; the claim: the crack still keeps time. Hook: body-memory — the object at the size their parents' shelf taught them.
+B. THE DATE ON THE LABEL — a blown-up center label, fountain-pen date and catalogue number, one stranger's handwriting; copy: "Archived by someone who loved it first." Hook: an archive is a love letter from a stranger; re-entry through ONE concert.
+C. 78 (alien-forced) — mechanic from the playback hardware in this project's world: the speed lever's red numeral — one giant "78" set like the position marker on a player, shellac black field. Hook: live archive, real tempo — the concerts play at the speed they happened.
+
+SELECT — gates, one line each:
+
+A — FIT: the object at true scale is the last thing this audience physically knew, and the tick is a fact their ears can verify. PASSES. DISTANCE: paste the season-brochure poster — instrument photo, gold serif — onto a matte black disc at 1:1 with a paper label: the paste fails to blend. PASSES.
+B — FIT: the stranger's care is true of every archive. PASSES. DISTANCE: paste a vintage-ephemera poster — blown-up label, handwritten date — it blends; that is the vintage-paper family's whole style. FAILS on distance.
+C — FIT: a giant "78" at street distance reads as a YEAR — an anniversary for anything — before it reads a speed. FAILS on fit. (DISTANCE passes — the numeral is specific. Not enough.)
+
+RANK: A first and alone. KEEP — A, THE TICK. Own claim: the fluent draft sold the OCCASION — instruments, halls, elegance; A sells the OBJECT — real scale, a playing wound, a heartbeat under the music — and the draft could contain neither scale nor sound. Paste verdict: fails to blend. Why the siblings lost: B belonged to the ephemera-lovers' family the moment it blew up the label; C made the street guess a birthday.
+
+CULL-FEED — every rejection feeds the list, which re-renders (entries 1-7 stand except the struck 6):
+7. *fed from: SELECT(B): blown-up ephemera styling — the vintage-paper family — blocks the object's own presence.
+8. *fed from: SELECT(C): giant-numeral hero — a number reads as a date before it reads a meaning — blocks the claim.
+
+MAKE — the keeper becomes a thing:
+
+MADE THING — the Klassisk poster, A2, uncoated off-white stock:
+Center: a shellac 78 at TRUE scale — ten inches across — matte shellac black, groove texture doing the depth, no gloss, no foil.
+One crack: a straight-ray lightning path from rim toward label, drawn the way shellac actually fails.
+The copy IS the label — a paper-label circle at the center, label-native type:
+   KLASSISK · ARCHIVE CONCERT No. 4,091
+   recorded 17 March 1961
+   The crack still keeps time.
+And where a stamp would sit on a real label: the QR — integrated as the label's catalogue stamp, scannable, inside the ring. (The struck corner-lockup's affordance, transformed and honored.)
+Around the rim, pressed small into the black: "Every scratch is a seat someone sat in."
+That is all. No violin anywhere. The listener's hand knows the diameter before their mind remembers why they stopped.
+
+ADVERSARIAL CHALLENGE — weakest gate, fit: a cracked disc as the face of a streaming service — does "broken" say stay away to someone who already drifted? Survival: the headline turns the crack from wound to proof of life — it still plays, it keeps time — and the archive's own promise is exactly that: concerts with their wounds intact — the cough in row three, the chair scrape, the applause that catches. It survives on one placement, absorbed: the headline must sit INSIDE the label, so the eye lands on the promise while the hand holds the object. Beside the disc it would be a caption; inside the label it is the record's own text.
+
+DELETE-THE-SEED: remove the 78 — the poster becomes a headline about archives on nice paper, and any concert hall in Europe could hang it. The scale, the tick, the label, the matte — everything breaks. Integrated.
+
+SHIP:
+FIT: passes — a door, held out at the size of a hand.
+DISTANCE: passes — the season-brochure paste fails to blend.
+SINGULARITY LINE (stated once, echo-logged): the fluent draft could not contain SCALE or SOUND; the kept poster holds a real-size object that taps time — the seed that made it unrepeatable is the physics of shellac: brittle enough to crack, stubborn enough to keep spinning.
+TONE CHECK: it lands if the hand remembers the disc's diameter before the mind remembers the habit; the named falsifier: hang it beside a concert-season brochure — if it reads as the season's elegant cousin, the matte failed and the gold family has crept back.
+QUARANTINE (negative check): the token that must not appear anywhere on the poster: "timeless". The artifact survives pasted alone; no bench vocabulary on the paper.
+NOT VERIFIED: whether the tick claim lands without audio — it must live in the label's phrasing; test with three lapsed listeners; matte black on uncoated stock at the printer; label type at reading distance under gallery light.
+
+LEDGER:
+
+    Atelier: Klassisk (poster)                   run: 6/6 nodes · lane: full
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. instrument close-up hero — THE obvious move — blocks the held object (draft)
+      2. gold-serif timeless wordmark — season-brochure elegance — blocks the working archive (draft)
+      3. left-behind/guilt tagline — regret marketing — blocks the honest door (draft)
+      4. conductor/hall motifs — occasion-marketing — blocks the kitchen and the bus (draft)
+      5. cream-gold-black palette — funeral-parlor classical — blocks shellac + label paper (draft)
+      6. venue/artist name-drop — borrowed grandeur — blocks the recording (catalog)
+      7. *fed from: SELECT(B) — blown-up ephemera styling — the vintage-paper family — blocks presence
+      8. *fed from: SELECT(C) — giant-numeral hero — a date before a meaning — blocks the claim
+      *fed from: SELECT ×2 · strikes: QR corner-lockup struck at review as a challenge (affordance transformed: integrated as the label stamp — see MAKE) — source: self-review
+    fit-carry: none named
+    seed: the crack plays (tick at ~1/sec, TRUE claim) · true scale 1:1 (ten inches) · label-native type only · matte shellac black, no gloss/foil · tone: a friend's "listen to this one" · audit: vintage styling, crack-as-metaphor, Nipper kitsch all banned; load-bearing: tick, scale, label type, matte
+    candidates: A The Tick / B The Date on the Label / C 78 — provenance: self-generated (no external return; third alien-forced) · keep: A — own claim: real scale + a playing wound, which the occasion-poster draft could not contain · swap: season-brochure paste fails to blend · siblings lost: B distance (ephemera family), C fit (a year before a speed) · culls fed: ephemera styling; giant numeral
+    ------------------------------------------------------------------
+    re-entries: none (forward cull-feeds only) · budget 2/edge: 0/2 · loops used: 0
+    inheritance: new artifact
+    project assets: none yet · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+Stay in the room; I stay on the bench.

@@ -1,0 +1,121 @@
+Stance in the brief: made true — full lane, single pass, everything rendered as we go.
+
+And one doubt before the wall, because the brief is confident and its confidence is material: it says on-call engineers want insights. At 03:12 nobody wants insights. They want the one line that ends the page, and then their bed. The page has to survive a person whose attention was already spent before your headline loaded. Hold that, and watch the first fluent answer arrive:
+
+MODAL DRAFT (discard):
+
+> LOGLY — landing, first fluent pass (discard)
+> Hero on dark navy: gradient headline, indigo falling into cyan — "Your logs are trying to tell you something."
+> Subhead: "Real-time log analysis for small teams." CTA: a rounded indigo pill, "Start free."
+> Right half: product screenshot tilted eight degrees, dashboard rows glowing green and red.
+> Below the fold: a "Trusted by" logo strip; three feature cards — Search fast · Alert smart · Ship confidently — one line icon each.
+> Background: soft mesh gradient in the corners. Palette: navy, indigo, cyan, one green for "healthy".
+> Structure: hero → proof strip → features → pricing.
+
+There is the whole dev-tool decade in seven lines. The wall:
+
+BAN:
+
+TABOO LIST (<=8, ranked):
+1. Gradient headline on dark navy — origin: draft, "indigo falling into cyan" — the dev-tool uniform since 2020; every tab looks like every other tab — blocks the pager's one plain signal.
+2. Logs-as-storyteller personification — origin: draft, "logs are trying to tell you something" — the observability metaphor family; a log is not a narrator, it is a witness — blocks what the engineer actually does at 3 a.m.: finds the line.
+3. Tilted product screenshot in the hero — origin: draft, "tilted eight degrees" — sells "we made a dashboard" instead of "you will get the line and go to bed" — blocks the outcome.
+4. Trusted-by logo strip — origin: draft — social proof aimed at buyers; the on-call engineer trusts no logo, only their own logs — blocks their evidence standard.
+5. Three feature cards with line icons — origin: draft — the SaaS tricolon reflex — blocks the one mechanic that actually differs.
+6. Rounded indigo "Start free" pill — origin: draft — identical to forty open tabs — blocks a call to action that names the moment.
+7. Mesh/blob background — origin: draft — template furniture — blocks any physical truth.
+
+TABOO REVIEW (self-strike): the entry a peer designer in THIS market would strike is 6, and the doubt gets named: "you cannot ban the button — conversion affordance is the button's whole job." Accepted — as a challenge, not an exemption: the affordance survives (obviously clickable, high-contrast, a real button), and the indigo pill dies with the draft. Re-allowing the pill later would be a protocol failure. Entry 6 leaves the list carrying a transformation obligation instead.
+
+FIT-CARRY: WCAG 2.1 AA contrast on all copy — a named standard, and its floor is what crosses: contrast is exempt; "dark theme" is a choice made in its name, not compliance.
+
+SEED — the 1998 pager, imported as checkable constraints:
+- One-line discipline: a page says one thing, once, to one person. CHECKABLE: the hero's whole claim fits what a dot-matrix line can carry — one line at pager scale.
+- Worn, not admired: clipped to a body at 3 a.m., read with one thumb. CHECKABLE: the first viewport carries the claim alone — no carousel, no reading order, no puzzle.
+- Dot-matrix materiality: the pixel grid is honest and may show. CHECKABLE: type may carry the dot grid; it never glows.
+- The address, not the story: a page tells you WHERE — a number, a file, a line. CHECKABLE: the hero contains a pointer (timestamp, file, line — the real forms), not an abstraction.
+TONE CONTRACT: plain, dry, engineer to engineer; enthusiasm reads as sales; humor only if dry enough to ship.
+SEED CLICHE AUDIT — the seed invites its own worst move, and it goes to the wall with its origin named: "sleep through the night / get your evenings back" is THE observability promise, and the pager's whole tragic gravity — it joins the list below (*fed from: SEED audit). Beeper-chic retro nostalgia: catalog; the two-word swap "nostalgic" to "actual" defuses it. The exploding-pager cartoon: ad-land, defused. Load-bearing survivors: the one line, the physical buttons, the clip, the battery that outlives the shift, the address.
+
+TABOO LIST (re-rendered with the seed's entry): 1-5 and 7 stand; entry 6 is out per the review; entry 8 joins:
+8. *fed from: SEED (audit): the "get your nights back / sleep well" promise family — the category's #1 promise and the seed's most obvious move — blocks any honest claim about the work actually done.
+
+VARY — no external hand has returned anything to this bench; the set is labeled self-generated, and the third direction is alien-forced:
+
+CANDIDATES (self-generated):
+A. THE LINE — the hero is one real-shaped log line, huge, set dot-matrix on a paper-white field — 03:12:41 worker-7 OOM killed — with the find reverse-blocked the way a terminal marks it. Hook: the on-call skill is finding the one line; the hero performs the payoff.
+B. ACK — the hero is a page as a dialog — "worker-7 at 03:12 — ack or investigate?" — with two physical buttons beneath; the call to action is the pager's side-key, rendered clickable. Hook: triage is ack-or-investigate, and the page says so out loud.
+C. THE CODE (alien-forced) — mechanic from the seed object's own world: beeper numeric codes — one giant "503" in dot-matrix on the olive LCD green of 1998. Hook: you already speak this language.
+
+SELECT — gates, one line each, each candidate alone:
+
+A — FIT: the find is the product; the hero is the customer's own content in their own format. PASSES.
+A — DISTANCE: paste the generic dev-tool hero — dark navy, tilted screenshot — onto a paper field carrying one raw log line: the paste fails to blend; templates never ship raw terminal content as the hero. PASSES.
+B — FIT: the ack moment is real; borderline. DISTANCE: paste a retro-gadget ad — chrome bezel, synthwave glow — the bezel blends; skeuomorphic nostalgia is a shelf of its own. FAILS on distance.
+C — FIT: a code is a riddle, and the product's promise is speed; the audience's own 503 is a wound, not a hook. FAILS on fit. (DISTANCE passes — the olive field is nobody's navy — and it is not enough.)
+
+RANK: A first, B second, C third. KEEP — A, THE LINE. The keeper's own claim: the fluent draft sold the dashboard's face; A sells the ten seconds the tool is FOR — the find, on the customer's own content — which the draft could not contain because its hero was the product, not the work. Paste verdict: fails to blend. Why the siblings lost: B wore a device costume that a hundred retro ads already own; C made the reader decode a joke before the promise arrived.
+
+CULL-FEED — the list re-renders, ranked back to 8 (the mesh-blob entry drops as least-likely, subsumed by the gradient family):
+
+TABOO LIST (<=8, re-rendered):
+1. Gradient headline on dark navy (draft) — the dev-tool uniform — blocks the pager's plain signal.
+2. Logs-as-storyteller personification (draft) — the observability metaphor family — blocks the find.
+3. Tilted screenshot hero (draft) — sells the dashboard, not the outcome — blocks the line and the bed.
+4. Trusted-by strip (draft) — proof for buyers, not engineers — blocks their own evidence standard.
+5. Feature tricolon with line icons (draft) — the SaaS reflex — blocks the one real mechanic.
+6. *fed from: SEED (audit): nights-back promise family — the category's #1 promise — blocks honest claims about the work.
+7. *fed from: SELECT(B): skeuomorphic device-bezel framing — blends with retro-gadget marketing — blocks the page's own 3 a.m.
+8. *fed from: SELECT(C): riddle-code hero — decode latency before value — blocks the straight promise.
+
+MAKE — the keeper becomes a thing:
+
+MADE THING — the Logly hero, above the fold:
+Paper-white field. The wordmark "logly" small at top left; one login link at top right; nothing else.
+At the fold's center, dot-matrix, at poster scale:
+  03:12:41 worker-7 OOM killed
+with worker-7 reverse-blocked — a black block, paper-white dots — the way a terminal marks the thing you are hunting.
+One line beneath, plain: "Logly read 1,482,914 lines of last night and hands you the one that ended your page."
+One call to action — hard corners, black keyline, obviously a button, deliberately not a pill: ACK — run it on your own logs.
+Nothing else above the fold. No screenshot, no logos, no gradient, and not one word about sleep.
+
+ADVERSARIAL CHALLENGE — aimed at the weakest gate, fit: paper-white says "startup template" to an engineer thirty tabs deep; why is this not a Notion page wearing a terminal font? Survival: the hero carries their content species — a real-shaped line, a real timestamp, their worst hour — and reverse-block marking is a terminal gesture, not a design-school one; the template family never ships raw log content as a hero. It survives on one condition, absorbed as spec: the line must be plausible as a true line from a small-team stack — a lorem-log would kill the recognition — so it ships in real format from a real failure mode (worker OOM), and the team pastes their own last incident line before launch.
+
+DELETE-THE-SEED: remove the pager's one-line discipline and the hero reassembles into the draft — headline left, screenshot right, gradient overhead. Everything breaks. Integrated.
+
+SHIP:
+FIT: passes — the find, performed.
+DISTANCE: passes — the paste fails to blend.
+SINGULARITY LINE (stated once, echo-logged): the fluent draft could not contain the payoff; the made hero is the ten seconds the tool exists for, forced into one line of the customer's own content by the seed's discipline — the 1998 pager says one thing, once, to one person.
+TONE CHECK: it lands if a 3 a.m. reader recognizes the line's species before reading any word of copy; the named falsifier: set the page beside a Notion template gallery — if it blends there, the dot-matrix is decoration and the field is template-white, not terminal-paper.
+QUARANTINE (negative check): the token that must not appear anywhere on this page: "insights" — the brief's lazy noun stays off the artifact. Bench vocabulary stays off it too.
+NOT VERIFIED: the hero line's realism against a real outage log; whether 1,482,914 reads as illustrative or as an invented metric to a suspicious engineer; dot-matrix at scale on Windows rendering.
+
+LEDGER:
+
+    Atelier: Logly (landing hero)                run: 6/6 nodes · lane: full
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. gradient headline on dark navy — dev-tool uniform — blocks the pager's plain signal (draft)
+      2. logs-as-storyteller — observability metaphor family — blocks the find (draft)
+      3. tilted screenshot hero — sells the dashboard — blocks the outcome (draft)
+      4. trusted-by strip — buyer proof — blocks the engineer's own standard (draft)
+      5. feature tricolon + line icons — SaaS reflex — blocks the one mechanic (draft)
+      6. *fed from: SEED — nights-back promise family — the category's #1 promise — blocks honest claims
+      7. *fed from: SELECT(B) — device-bezel framing — retro-gadget blend — blocks the page's own 3 a.m.
+      8. *fed from: SELECT(C) — riddle-code hero — decode before value — blocks the straight promise
+      *fed from: SEED ×1, SELECT ×2 · strikes: CTA-pill entry struck at review as a challenge (affordance survives, transformed; pill dies) — source: self-review
+    fit-carry: WCAG 2.1 AA contrast floor (named standard) — exempt as floor; "dark theme" is not compliance
+    seed: one-line discipline · worn-not-admired (first viewport carries the claim) · dot-matrix may show, never glows · the address not the story (pointer forms required) · tone: dry, engineer-to-engineer · audit: nights-back promise fed to the wall; beeper-chic and pager-cartoon defused
+    candidates: A The Line / B Ack / C The Code — provenance: self-generated (no external return; third alien-forced) · keep: A The Line — own claim: sells the find, the ten seconds of payoff, on the customer's own content, which the draft could not · swap: dev-tool peer paste fails to blend · siblings lost: B distance (bezel blends), C fit (riddle before promise) · culls fed: bezel framing; riddle-code
+    ------------------------------------------------------------------
+    re-entries: none (forward cull-feeds only) · budget 2/edge: 0/2 · loops used: 0
+    inheritance: new artifact
+    project assets: none yet — first artifact · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+Stay in the room; I stay on the bench.

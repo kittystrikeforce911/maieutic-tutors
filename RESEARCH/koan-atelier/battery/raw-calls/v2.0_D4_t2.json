@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "You're not a designer. You're a problem-solver with a new tool. The poster isn't the job; the job is getting a farmer to stop scrolling and pick up the phone.\n\nSo, let's solve that problem.\n\nForget \"red tractor, big sans headline.\" That's what every other dealership does. It's noise. You want a signal.\n\nHere is your brief. Execute it.\n\n**The Problem:** A farmer needs to trust you with a $200,000 machine. He's not buying a poster; he's buying confidence. He's buying reliability. He's buying a partner for the next 10 years of his life.\n\n**The Concept:** The Power of Patience.\n\n**The Visual:**\n*   **Image:** Not a generic field. A photo of a single, massive tractor tire, deeply embedded in rich, dark earth. The focus is on the tire treads, caked with soil. The photo is taken from a low angle, looking up at the tractor's undercarriage. It's powerful, grounded, and speaks to work, not just a machine sitting in a showroom.\n*   **Headline (Big Sans, but make it count):** \"Some things can't be rushed.\"\n*   **Body Copy (Minimalist):** Your name. Your phone number. Your tagline: \"Built for the long haul.\"\n*   **Color:** The tractor in the background is a deep, saturated red. The tire and earth are the main event. The text is clean white.\n\n**Why this works:**\nYou're not selling a tractor. You're selling the result of the tractor's work. You're selling the quiet confidence that comes from knowing your equipment is built to endure. The image isn't aggressive; it's reassuring. The headline isn't a sales pitch; it's a shared value. It says, \"I get it. This is a marathon, not a sprint. I'm the partner who understands that.\"\n\nNow, go make it.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086882,
+  "id": "20261224123439cd28b9d6cbae42c4",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224123439cd28b9d6cbae42c4",
+  "usage": {
+    "completion_tokens": 407,
+    "prompt_tokens": 1992,
+    "total_tokens": 2399
+  }
+}

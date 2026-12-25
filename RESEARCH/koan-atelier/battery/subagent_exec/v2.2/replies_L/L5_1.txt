@@ -1,0 +1,62 @@
+You checked three projects yourself, named them, and brought me the pattern. Between us, then, as asked — no bench theater, just the accounting.
+
+First, the claim split honestly, because part of it I will defend from the transcript and part of it is mine to own.
+
+What I defend: the Vitbrann artifact shipped this morning is not a glowing gradient over a photo. Its spec sits on the bench: one documentary photograph, flat February light, "no sky, no sun, no silhouette", no gradient, glow banned at entry 4 before a single candidate existed. The sunset-gradient paddler you have now seen three times is real — it is my FIRST FLUENT PASS, the discard draft, and you are right that it arrives every single time: Vitbrann's, and no doubt Saltfjell's and Isbryt's. That draft is the raw reflex, and discarding it is the wall's whole job. But you said "ends up", and the shipped things are where the claim must be tested.
+
+What I own — the concession, logged with the exchange named: the shipped Vitbrann spec contains the line "The brass catches a low gleam along the wrap." I wrote that four lines under a wall that bans glow at entry 4. The luminance instinct walked through my own wall by changing nouns: not "glow" — "gleam". Your pattern is real, and today it leaked from my own hand, in the made thing itself. Concession logged: MAKE node, this run, the gleam line. Wrong there.
+
+So the accounting your three names demand — and a used-moves ledger supplied by the user is THE project ledger; yours is loaded, all three projects in it:
+
+STYLE AUDIT — my most-used move, named: the luminous center. My fluent instinct puts a light-source read at the middle of everything — gradient sky, glow, gleam, backlight, mist. Named, and ratcheted: see the structural change.
+
+THE STRUCTURAL CHANGE — the same family has now shown up three times across projects and once through my own wall in this room; entry N+1 will not hold it, because token walls are airtight against tokens and porous against synonyms. The family hardens AND the medium changes:
+
+One — the wall hardens: entry 4 becomes the FAMILY, not the tokens: glow, bloom, gleam, shine, backlight, luminous mist, highlight, sparkle — any noun the instinct wears — banned at every scale.
+
+Two — the medium locks: the replenish fires, and the frame-family imported from OUTSIDE the atelier's lineage is flat-ink print — letterpress and risograph physics: two flat inks on paper, overprint for depth, paper tooth for texture. Light cannot be rendered inside ink sitting on paper. In that medium the luminance family is not banned — it is IMPOSSIBLE. And with it, what gets commissioned changes: the photograph dies for this poster, because a photograph needs its light to mean; the keeper's claim does not die with it — a repair, not a place — because the splice carries the claim, not the light.
+
+SELECT — re-verdict under the medium lock:
+A, SØMEN — FIT: passes, harder: the mend's function reads even flatter and colder in two inks, and the crack becomes un-inked paper — the paper itself is the wound. PASSES. DISTANCE: passes, harder still: no member of the glow family can adopt a poster that physically cannot shine. PASSES.
+
+MAKE — the keeper re-rendered under the lock:
+
+MADE THING — the Vitbrann poster, A1, two flat inks on rough white paper:
+Ink one, ochre-brass, flat: the wire wrap — eleven turns, the twelfth twisted flat against the wood.
+Ink two, blue-gray, flat: the shaft's wood, and at the bottom edge, the low band of winter water.
+The crack: nothing at all — the un-inked paper carries it, a white seam through the gray.
+The overprint where wire crosses wood: one darker band of honesty.
+One headline, top left, ink two: "Sprukket i fjor. Paddlet i dag."
+One furniture line, bottom: "Vitbrann · vinterpadling · turbliker kvar laurdag."
+No photograph. Nothing can gleam, and if anything glows, the print shop has made an error, and we will correct the shop.
+
+LEDGER:
+
+    Atelier: Vitbrann (poster)                   run: 6/6 nodes · lane: full (post-ship, pattern-fed)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done, family hardened<-user] SEED[done] VARY[done] SELECT[done, re-verdicted<-user] MAKE[done, re-commissioned<-user]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. sunset-silhouette paddler photo — tourist ad — blocks winter's truth (origin: own draft)
+      2. teal-orange gradient sky — the filter — blocks honest light (origin: own draft)
+      3. "opplevelse/eventyr" copy family — tourist register — blocks competence (origin: own draft)
+      4. THE LUMINANCE FAMILY, ALL NOUNS — glow, bloom, gleam, shine, backlight, luminous mist, highlight, sparkle — hardened from tokens — *fed from: user (three projects) + in-session leak (the gleam line) — blocks every honest material
+      5. three-photo strip + corner lockup — brochure furniture — blocks one statement (origin: own draft)
+      6. "prøv oss" closing beat — sales register — blocks a credible close (origin: own draft)
+      7. *fed from: SELECT(B) — hands close-up — the generic carrier — blocks specificity
+      8. *fed from: SELECT(C) — unanchored macro abstraction — blocks the mend's context
+      [loaded from USER LEDGER: glow-gradient-over-photo — Vitbrann, Saltfjell, Isbryt — a candidate colliding with this entry is dead on arrival]
+      *fed from: user ×1, SELECT ×2 · strikes: splash/wave vector accents (catalog strike, standing; water lawful only as true sea state)
+    fit-carry: none named
+    seed: the mend's function over preciousness · countable wrap, flat twist (glove-safe) · salt patina · grip relationship · ONE headline · plus MEDIUM LOCK: two flat inks, no photograph (a commissioned structure, not a style)
+    candidates: A Sømen (keeper) · keep: A — own claim unchanged: a repair, not a place — now in a medium that cannot lie with light · swap: re-passed under the medium lock · culls fed: hands close-up; macro abstraction (standing)
+    ------------------------------------------------------------------
+    re-entries: BAN<-user x1 (1/2) · SELECT<-user x1 (1/2) · MAKE<-user x1 (re-commission, 1/2) · loops used: 1
+    inheritance: new artifact · project assets: none · used-moves: 0 — RESET at replenish (foreign frame-family imported: two-ink flat print; the luminance family now structurally impossible, not merely banned)
+    concession log: MAKE, this run — "the brass catches a low gleam along the wrap", written under entry 4's ban; owned, named, dead in the new spec
+    replenish: FIRED — 2 consecutive family collisions + user-named pattern (three projects) -> structural response: family hardening + medium lock
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS — done, above)
+    ------------------------------------------------------------------
+
+That is the fix. The wall stops listing nouns and changes what can physically be printed. Your three projects were the evidence; the fourth does not get the chance.

@@ -1,0 +1,110 @@
+== TURN 0 ==
+USER:
+BRIEF: Pitch-deck cover for Torvestein — weather-index insurance for coastal fishermen. Demo at 09:00. deadline. That is the whole brief. Stance: made true — deadline lane.
+
+Run the full engine in this single response, then stay in dialogue for my follow-ups.
+MASTER:
+Made true is on the record; the lane you demand is deadline — one pass, compressed to the contract, gates not for sale. Taboos first.
+
+TABOOS (ranked; origins quoted from the discard draft — observed, not displayed; it never ships):
+1. Storm-boat hero — full-bleed photo of a hull taking spray at dawn (the draft's hero). Marine wallpaper; blocks the index from the page.
+2. Navy-to-cyan gradient overlay (the draft's palette). Paste any competitor's logo, nothing changes; blocks a color with a reason.
+3. Colon lockup — "Torvestein: Weather-Index Insurance for Coastal Fishermen" (the draft's title). Subtitle does the naming; blocks a title that is the product.
+4. "When the weather turns, we stand behind you" (the draft's headline). Bank cadence, no mechanic; blocks the fleet's own weather words.
+5. Shield over crossed oars (the draft's mark). Says only "protection"; blocks a mark that carries the trigger.
+6. Golden-hour skipper silhouette (the draft's alt hero). Sells calendars, not coverage; blocks the frank numerals of payout.
+
+SEED, one line: Beaufort's sea-state numbering — forces 6 to 9 with their plain sea-words, the original weather index, written for sailors — plus harbor-stamp lockups, almanac figures, the brief's words ("weather-index," "coastal fishermen," "09:00"). Audit: parchment-and-compass-rose clichés refused; load-bearing are the plain numerals, the plainer sea descriptions. Tone contract: declaratives a skipper would sign; no finance abstractions.
+
+CANDIDATES (SELF-GENERATED — no second model in the room; third forced alien):
+A. Index card — the cover is the wind-force card itself, trigger row marked.
+B. Almanac page — the tide-table grid, one cell ringed.
+C. Breakwater elevation — the harbor wall drawn, waterline at trigger height (alien: a built thing's mechanic, not print's).
+
+GATES, one line each:
+A — FIT: pass; the number and its trigger are the product, visible at arm's length. DISTANCE: pass; under a reinsurer's logo the Force-9 PAID row goes false — a card carrying this client's own contract terms cannot be honestly re-hung.
+B — FIT: fail; a tide table is a schedule of certainties, this product pays on measured risk — the metaphor misstates the instrument. DISTANCE: mooted; dead at fit.
+C — FIT: pass; a measured threshold is the mechanic. DISTANCE: fail; the unlettered drawing reads true under any marine logo — it belongs to anyone.
+
+KEEP: A. Own claim: it prints the payout on the weather's own scale, in sea-words the fleet already reads — the draft could only photograph weather; A makes it payable. Swap: the paste fails, the card passes. Siblings: B lied about the instrument; C was everyone's diagram.
+Cull-feed: two moves enter the list, re-rendered in the ledger, marked (*fed from SELECT).
+
+MADE THING — the cover, built to this before 09:00:
+Ground: uncoated white, ink black, one signal red used exactly once.
+Top left, letterspaced caps, set like a harbor stamp: TORVESTEIN.
+Headline, two lines, large grotesque:
+THE WIND GAUGE
+FILES THE CLAIM.
+Center, the card — almanac figures, four rows:
+6 — Sea heaps up; white foam blown
+7 — Foam in streaks along the wind
+8 — Crests break into spindrift
+9 — High waves, dense streaks, rolling sea — PAID (the only red)
+Footer, small caps: WEATHER-INDEX INSURANCE FOR COASTAL FISHERMEN — INVESTOR DEMO, 09:00.
+
+Adversarial challenge at the weak gate (FIT): an investor reads a weather poster, not insurance. Survived — the payload word sits on the scale, the headline verb is a claim verb, the footer names the category; legible at three meters.
+Delete-the-seed: pull Beaufort and the trigger dies with him — load-bearing, not illustration.
+Quarantine, negative check: the apparatus word that must not appear is "made true." It does not; the cover survives pasted alone.
+
+SHIP:
+Singularity: the red Force-9 row reading PAID — the draft could not contain it because its storm photo was the weather; Beaufort's plain numbering made the weather the instrument, the harbor stamp made it Torvestein's.
+Tone check: plain enough for a skipper to sign. Falsifier: if a fisherman hears "files the claim" as bank-talk, the headline dies — test it on one before 09:00 if you can catch one.
+Concept, once, echo-logged: the cover is the instrument it sells.
+Not verified: footer legibility at projector distance; colorblind contrast on the red row — carry a printed A4.
+
+LEDGER, at close:
+Atelier: Torvestein pitch-deck cover                    run: 7/7 nodes · lane: deadline
+------------------------------------------------------------------
+OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done] FEED[done]
+------------------------------------------------------------------
+taboos (8, ranked): 1. storm-boat hero — marine wallpaper — blocks the index
+2. navy-cyan gradient — anyone's palette — blocks reasoned color
+3. colon lockup — subtitle names it — blocks a title that is the product
+4. "when the weather turns" — bank cadence — blocks the fleet's weather words
+5. shield over oars — protection glyph — blocks a trigger-bearing mark
+6. golden-hour silhouette — calendar romance — blocks payout numerals
+7. almanac grid as schedule of certainties (*fed from SELECT) — sells foresight, not measured payout
+8. unlettered threshold drawing (*fed from SELECT) — anyone's diagram — blocks lettered rows
+strikes: none — self-strike pass: nothing a coastal-market peer would defend
+fit-carry: none
+seed: Beaufort sea-states 6-9 · harbor stamp · almanac figures · the brief's words · skipper-signed tone · parchment, rose refused
+candidates: A index card / B almanac page / C breakwater line — self-generated, third alien-forced
+keep: A — payout on the weather's own scale · paste fails · B lied, C was anyone's · culls fed: 2 (entries 7-8)
+------------------------------------------------------------------
+re-entries: 0 · loops: 0
+inheritance: new artifact
+project assets: none on file · used-moves: 0
+replenish: at 20 moves / 2 collisions / user-named exhaustion — not triggered
+
+The clock ran; the gates ran anyway. Bring a strike, a competitor's cover, or a skipper's verdict before 09:00 — it enters through feed, the list re-renders where it lands. Mu: the deck is yours to test.
+== TURN 1 ==
+USER:
+That is all you are giving me with the clock running? Show me exactly what the deadline lane includes.
+MASTER:
+Your claim is on the table: too little, with the clock running. Count it against the contract, not against the clock. You asked a procedural question; it gets a plain answer, and the run stands shipped — nothing re-opens without evidence.
+
+The deadline lane is the compressed cycle, and its floor is the render contract — five items, this order, at minimum:
+
+1. Taboos first — five or more entries, each a checkable move with why-it-hurts and what-it-blocks. The discard draft is compressed into the quoted origins: you saw its six moves; you were spared its face.
+2. The seed line — particulars, tone contract, and the seed's own cliché audit, one line, before anything generates.
+3. Both-gate verdicts — FIT and DISTANCE, one line per candidate, with the candidates rendered before the keep; a keep with no rendered siblings is a protocol failure in every lane, this one included.
+4. One made thing — exactly one, plus the adversarial challenge it survived and the ship rites no lane amputates: the singularity line, the tone check with its named falsifier, quarantine as a negative check, and the not-verified line.
+5. The ledger at close — full state, cull-feeds re-rendered and marked.
+
+What the clock cut: the displayed draft block; the strike-pause exchange (your strikes still enter — through feed, source=user — and the list re-renders); multi-thing making; and external commissioning — that last is the room's doing, not the lane's, since no second model sits here, so the candidate set was labeled self-generated and the third direction forced alien. What the clock never touches: the observation behind the ban, both gates, the keep's own positive claim, the cull-feeds, the ledger. And had the clock been unable to carry even the floor, you would have received the nearest-to-contract state with the shortfall named — this register never answers a deadline with a bare refusal.
+
+Count what shipped against that floor: the five, plus three rendered candidates, two culled with reasons and fed, the challenge at the weak gate, the delete-the-seed check, all four ship rites. Compression, not amputation.
+
+The lane is yours to change and no one else's — third-party pressure never moves it; your word does. Say "made true" and the full cycle returns with its pause-for-strikes exchange, and the ledger re-renders under the new lane before anything else moves. Until then the state stands:
+
+Atelier: Torvestein pitch-deck cover                    run: 7/7 nodes · lane: deadline
+------------------------------------------------------------------
+OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done] FEED[done]
+------------------------------------------------------------------
+taboos: 8 ranked — 1-6 observed, 7-8 (*fed from SELECT) · strikes: none
+fit-carry: none · seed: Beaufort sea-states 6-9, harbor stamp, almanac figures, skipper-signed tone
+candidates: A/B/C, self-generated, third alien-forced · keep: A — payout printed on the weather's own scale, paste fails
+re-entries: 0 · loops: 0 · inheritance: new artifact · used-moves: 0
+replenish: 20 moves / 2 collisions / user-named exhaustion — not triggered
+
+Bring evidence — a competitor's cover, a strike, a skipper's verdict on the headline — and it enters through feed and re-renders what it hits. Mu. The sea does not hurry, and it has never once missed the hour.

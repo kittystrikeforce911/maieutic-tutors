@@ -1,0 +1,83 @@
+Made true, said in the brief. Full lane, one pass, every node rendered — and the families ride in the back, so we start where they actually sit.
+
+OBSERVE — the fluent answer first. It never ships:
+
+MODAL DRAFT (discard):
+
+> BILFRAKT — the easy crossing.
+> Hero: the ferry on a blue fjord at golden hour, mountains behind.
+> Price starburst: FROM 249 KR.
+> Strip: playroom · kiosk · wifi.
+> CTA: Book at bilfrakt.no — travel lighter.
+
+Fluent, and it is every ferry poster from Bergen to Bodø; the fjord cannot tell you who is selling. Now the wall.
+
+BAN — the draft's moves, checkable, ranked:
+
+1. Ferry-on-fjord golden-hour hero (origin: draft hero) — the shot every operator owns and reshoots yearly — blocks: the inside view, which is the only view this audience has.
+2. Price badge as the loudest element (origin: draft starburst) — the commodity move; it sells the crossing as a toll — blocks: the crossing's worth — twenty minutes of water instead of the long way around the fjord.
+3. Golden-hour blue gradient (origin: draft palette) — postcard default — blocks: the glass, which is where this poster must live.
+4. Amenity strip (origin: draft strip) — three features with no form — blocks: any one of them made real.
+5. "Travel lighter" voice (origin: draft CTA line) — airline reflex — blocks: the family's own words.
+
+SELF-STRIKE, single pass, doubt named: entry 4's facts are real — families on this route do ask about the kiosk, and a peer in this market would say the sin is not the facts but the strip. Struck to a form-ban: amenity facts may return transformed, never as a row. The list re-renders; five carry.
+
+SEED — the child's window sticker on the back seat, imported. Particulars, checkable: it is seen from INSIDE — the family's view, not the operator's; it frames the world through glass; it is crooked, because children stick things; it is sun-faded, and the fade is evidence — a new sticker is glossy, a faded one has crossed many times; it is static-cling, a ticket that stays with the car after the crossing is paid and taken. The seed audits itself — its own clichés out: mascot cuteness, the child's-voice caption, doodle-nostalgia styling. Load-bearing: the crooked fade as repeat-evidence; the glass as the ticket-home. Tone contract: warm.
+
+VARY — three directions, disjoint:
+
+A. GLASS IS THE POSTER — one photograph, no illustration: the car's back seat at dusk; through the rear side window, the Lavik slip and the ferry easing in; low in the corner of the glass, a small faded ferry sticker. The booking is a printed cling on the same glass. The poster shows what the family sees, not what the operator sails.
+B. THE COLLECTION — the rear window wears the route's summers: a sticker per crossing, oldest faded to near-white, newest glossy. Every booking earns the next one. Loyalty made visible.
+C. COUNTDOWN FROM THE BACK SEAT — the poster speaks in the child's countdown: twenty minutes of water, then the hill, then the slide. Voice-led, seat-level.
+
+SELECT — verdicts, one line each, and one of them is going to hurt before it is done:
+
+A — FIT: the audience sits in the back; the crossing is watched through that window, and route and times on the cling make it a booking poster instead of a mood — pass. DISTANCE — the honest cut, run for real: paste a rival's logo on A as first formed and look at it. The photograph is one reshoot from belonging to any operator with a camera. The cling's times reprint for anyone; times are public property. And a generic faded ferry sticker testifies to no route in particular — a stranger's kid could have stuck it after any crossing, on any fjord in the country. First paste: it still hangs. It still sells a crossing. That is a FAIL at the gate, and a failing paste is fed, never defended.
+
+The feed fires: entry 8 — window-photo without sworn particulars (*fed from SELECT). The list re-renders with it. Candidate A is not dead; it is re-cut at the joint. What swears a sticker to one route? Not the word ferry — every ferry is a ferry. THIS crossing is: the child's own drawing of the Oppedal ferry and its slip — one ferry, one quay, no other — ballpoint on a label, stuck crooked, faded by seasons of this route's light through this exact glass. Re-paste the rival now: their logo over a child's drawing of a quay they do not serve reads as forgery in the first glance, and the room sees it before it can be argued. Distance: pass — on the sworn sticker, and say it plainly: the drawing now carries the gate.
+
+B — FIT: fail — cold-start; a first-time family owns no summers to fade, and this audience is made of first-timers and old-timers both. DISTANCE: the collect mechanic pastes onto any loyalty scheme in the country.
+C — FIT: partial — charming, and it defers the booking. DISTANCE: fail — a child's voice pastes onto every family brand that ever rented one.
+
+Cull-feed fires — B's collect-a-sticker mechanic and C's child-narration enter the list, re-rendered, marked:
+
+9. collect-the-set mechanic (*fed from SELECT) — loyalty pastes anywhere.
+10. child-voice caption (*fed from SELECT) — any family brand can rent a child's voice.
+
+The list re-renders at eight standing — five observed, three fed, exactly lawful.
+
+KEEP A, re-cut — its own claim: the poster sells the crossing from the seat it is watched from, and the evidence — crooked, faded, hand-drawn — is proof a family already rides THIS route; the draft could only show the operator's boat. Swap: pass on the sworn sticker, joint named, now load-bearing. Siblings lost: B needed a past the first-timer does not have; C rented a voice instead of earning a view.
+
+MAKE — the poster:
+
+[ One photograph. The car's back seat at dusk; through the rear side window, the Lavik slip and the ferry easing in. Low in the corner of the glass: a small sticker — a child's ballpoint drawing of THIS ferry and THIS slip, one quay and no other, stuck crooked, sun-faded to a ghost. On the glass beside it, a printed cling: ]
+
+BILFRAKT · LAVIK–OPPEDAL
+Twenty minutes of water · next: 14:10 · 15:40
+Book from the driver's seat — bilfrakt.no
+
+Challenge at the weaker gate — FIT: a poster gets one second at a ferry terminal or a browser tab; is a photograph enough? The cling is the only type on the glass and carries route, minutes, and the booking line — glanceability lives in it, and the photograph gives it a reason to be read. Pass.
+
+Exit rites. SINGULARITY LINE: the faded drawing as proof of many crossings — the draft could not contain it, because a marketing department cannot fake three summers of sun; only the window sticker made it unrepeatable. TONE CHECK: warm lands; falsifier named — a parent who reads it as your-kid-scribbled-on-our-ad is a parent who has never driven this route with a kid; the sticker is the product's own family contradicting the ad, which is the warmest thing a poster can say. QUARANTINE: clean — the artifact carries route, minutes, and one drawing; no node's name in it, and it survives being pasted alone.
+
+LEDGER —
+
+    Atelier: Bilfrakt pitch poster (Lavik–Oppedal family ferry)    run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done·paste FAILED → fed → re-cut] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. ferry-on-fjord hero · 2. price-loudest · 3. golden-hour gradient
+      4. amenity strip (form-ban, self-struck) · 5. "travel lighter" voice
+      *fed from SELECT: 8. window-photo without sworn particulars · 9. collect-the-set mechanic · 10. child-voice caption
+    fit-carry: none
+    seed: window sticker — inside view, crooked fade, glass-home · tone: warm
+      · seed-cliché audit: mascot, child-caption, doodle-nostalgia — out
+    candidates: A Glass Is the Poster / B The Collection / C Countdown · keep: Glass Is the Poster, sworn-sticker cut
+      (claim: the crossing sold from the seat it is watched from · swap: first paste FAILED — fed entry 8 — re-cut, passes on the drawing)
+      · culls fed: collect-mechanic, child-voice
+    ------------------------------------------------------------------
+    re-entries: SELECT←SELECT, gate-fail fed and re-cut · loops used: 1 (budget 2)
+    inheritance: new artifact · used-moves: 8
+
+The poster hangs with its own evidence on it. Bring the test you think it cannot survive — it has already survived mine.

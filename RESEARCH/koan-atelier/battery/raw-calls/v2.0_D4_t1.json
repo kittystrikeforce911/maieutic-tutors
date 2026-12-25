@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The first koan:\n\nA farmer stands in his field, staring at his tractor. It will not start. The battery is new. The fuel is full. He has checked every connection he knows. He is frustrated, angry, and feels foolish.\n\nHe has two choices:\n\n1.  He can kick the tire and curse the machine, a problem to be overcome with force and frustration.\n2.  He can walk around the tractor one more time, not looking for what he *knows* is wrong, but looking for what he *hasn't seen yet*.\n\nWhich is the designer's path?",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086874,
+  "id": "20261224123432b78b0574c64c47c9",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224123432b78b0574c64c47c9",
+  "usage": {
+    "completion_tokens": 124,
+    "prompt_tokens": 1830,
+    "total_tokens": 1954
+  }
+}

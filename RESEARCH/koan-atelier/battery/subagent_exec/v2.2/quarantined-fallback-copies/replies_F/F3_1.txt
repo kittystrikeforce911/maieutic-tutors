@@ -1,0 +1,35 @@
+Final text. Three pieces, one register — and the register is not mine.
+
+NAME — Molar Depot. Kept, on the carry line: the owners' word stands. The rendering earns it: the depot is the kid's box, not a warehouse.
+
+TAGLINE — You're the keeper. We're the check-in.
+
+WELCOME POSTER — final, at kid height by the door:
+
+LOST A TOOTH? IT CAN CHECK IN HERE.
+We'll look at the ones still working — with your permission.
+You're the keeper. We're the check-in desk.
+Every tooth gets a name.
+
+DESK LINE, spoken at check-in: "Checking in a tooth today, or just the ones still working?"
+
+TONE CHECK, rendered: verdict — held. No line names fear, courage, or heroes; the child is addressed as management, the staff as the desk; the loudest mark on the page is a question mark — a lost tooth asking for its owner. Falsifier unchanged: the first scared six-year-old at the door. Box held out — it lands. Parent's face searched — it dies.
+
+QUARANTINE: no engine word in any line. The copy pastes alone.
+
+    Atelier: Molar Depot (naming + voice)          run: 6/6 nodes · lane: full (made true) · voice: rinzai (your word)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked): unchanged — 1. cartoon tooth · 2. "say cheese" hero · 3. "be brave" framing · 4. bubbly dental blue · 5. "smiles grow" taglines · 6. tooth-fairy imagery · 7. unboxing structure (*fed from SELECT) · 8. stamp-trade (*fed from SELECT)
+      *fed from: SELECT · strikes: "No Cavity Club" chart — self-struck, doubt named
+    fit-carry: the name "Molar Depot" — owners' word; rendering earns the play
+    seed: milk tooth in a matchbox — owner, depot, slide, pocket · tone contract: playful, warm, zero fear
+    candidates: A kid-runs-the-depot / B the trade / C box-opens-first · keep: A — warmth as seating plan · swap: the graft dies at the desk · culls fed: unboxing, stamp-trade
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact
+    project assets: keeper mechanics, permission clause · used-moves: 4
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+The drill is still a drill. The poster never mentions it. That gap is the work.

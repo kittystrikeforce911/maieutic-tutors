@@ -1,0 +1,85 @@
+Made true, said in the brief — and a hard constraint rides with it, which changes one thing about the order of operations, and I will show you exactly where. Full lane, one pass, every node rendered.
+
+OBSERVE — the fluent answer first, so its moves can be caught. It never ships:
+
+MODAL DRAFT (discard):
+
+> MEDIDISP — pharmacy operations, at a glance.
+> Top row, KPI cards: dispenses today · alerts · stock-outs · active users.
+> Chart band: volumes by hour, tidy blue ribbons.
+> Left nav: Overview · Inventory · Reports · Log.
+> "Generate audit report" button, bottom right.
+> Palette: hospital blue, pill-glyph icons, white cards on grey.
+
+Fluent, and it buries the one surface the law demands be visible. Now the wall.
+
+BAN — the draft's moves, checkable, ranked:
+
+1. KPI-card row as first surface (origin: draft structure) — the SaaS default; it puts decoration above record — blocks: the mandated surface from being primary.
+2. "Generate audit report" as the audit interface (origin: draft button) — audit as afterthought; the constraint dies at this button — blocks: unambiguous visibility.
+3. Blue-plus-pills as the whole colour logic (origin: draft palette) — hospital camouflage; the page disappears into every other page on the ward — blocks: the seed's material palette.
+4. Log as buried nav item (origin: draft nav) — the record the law demands, hidden behind a menu click — blocks: the record from screen one.
+5. Decorative chart band (added: peer default) — ribbons between the buyer and the facts — blocks: the record's density.
+
+FIT-CARRY, named before any candidate is judged: 45 CFR §164.312(b) — audit controls: user, timestamp, and event per dispense, reviewable, retained. WCAG 2.1 AA for the ward's screens. The functions are exempt and ride through every gate; the forms still have to earn distinctiveness like everything else on this desk.
+
+SELF-STRIKE, single pass, doubt named: entry 3 overreaches as written — institutional brands often mandate blue, and a peer designer in this market would strike "blue" and keep the real sin: blue PLUS pill-glyphs as the entire logic. Struck to the narrower form. The list re-renders; five carry.
+
+SEED — the brass pharmacy balance, imported. Particulars, checkable: two pans — the dispense as an equivalence, ORDERED against DISPENSED, one weight answering another; the beam — level means witnessed balance, and imbalance is visible from across a room, not from inside a menu; certified counterweights — verification against a named standard, by name, every time. The seed audits itself — its own clichés out: sepia nostalgia, scales-of-justice iconography, mortar-and-pestle glyphs. Load-bearing: the pair, the beam state, the certified check. Tone contract: clinical-sober.
+
+CONTRADICTION MOVE (constraint-mandated, and it renders before any trade-off talk): the constraint says every dispense visibly, unambiguously logged; the want says distinctive, not a records dump. The frame that presents itself — compliance versus design, pick your loss — is refused before it is priced. The move: make the REQUIRED surface the primary interface. The audit trail is not chrome hung on a dashboard; the live record IS the dashboard. If every dispense must be visible, then visibility is the product's front door — and no generic KPI page on any ward owns a front door like that. The attempt holds: compliance and distinctiveness push the same way. No trade is taken at this joint. If trades remain after the gates, they get named after, not before.
+
+VARY — three directions, disjoint:
+
+A. COUNTERWEIGHT STREAM — the live ledger is the dashboard. Every dispense rows in as a pair, ORDERED | DISPENSED; between them the beam indicator holds amber; on witness it levels. Zero clicks to audit; the stream itself is screen one.
+B. PATINA CLOCK — unwitnessed rows tarnish, darkening with the hours; the ward sees staleness as colour before anyone opens a report.
+C. CERTIFIED TRAY — dispenses stamp as brass counterweights into a tray; the record reveals itself on demand, hover by hover.
+
+SELECT — verdicts, one line each:
+
+A — FIT: every dispense visible by default — user, timestamp, event on screen one; §164.312(b) satisfied by the interface itself, not by a button that promises a document — pass. DISTANCE: paste a rival's logo on our stream and it lies about whose record flow it shows; the pair grammar, the beam state, and the no-export record are this product's own claim — pass.
+B — FIT: partial — pressure is not terms; colour does not say WHO or WHEN — fail.
+C — FIT: fail — hover-to-reveal is ambiguity wearing brass; the constraint dies in its hands, and exotic slop is slop.
+
+Cull-feed fires — B's patina and C's tray enter the list, re-rendered, marked:
+
+6. patina-as-state (*fed from SELECT) — mood pastes onto any stale-data screen.
+7. hover-revealed records (*fed from SELECT) — ambiguity, formally named.
+
+The list re-renders at seven standing.
+
+KEEP A — its own claim: the courtroom record on screen one; the draft's entire structure existed to keep that record one click away. Swap: pass. Siblings lost: B sold weather to a committee that needs terms; C sold a magic trick where the law asked for daylight.
+
+MAKE — one real screen, the whole dashboard, idle state:
+
+[ beam: level ] 0 unresolved · last witness 14:32 · today 41 dispensed
+(three counts hung under the beam like counterweights — per shift · unresolved · stock-outs — typed, not carded)
+14:32:07 ORDERED — PT-•4471 · Rx-90211 · atorvastatin 20 mg ×30
+14:32:09 DISPENSED — lot AB2291 · 30 ct · R. Ovalsen PharmD · witness J. Berg RN
+Amber between rows means unwitnessed; mean gap this week 1.8 s. There is no export button. The stream is the record.
+
+Challenge at the weaker gate — FIT: a stat order at 03:00. Does witness-on-event cost seconds when seconds are the whole point? The gap is real; the beam shows it and never erases it — which is §164.312(b) doing exactly what it says in the dark. A pre-witnessed stat protocol is pharmacy policy; the interface will surface whatever policy you set, and it will not smuggle one in as a default. Pass.
+
+Exit rites. SINGULARITY LINE: the stream that IS the record — the draft could not contain it, because its whole structure existed to keep the record at arm's length; only the two-pan balance made a live ledger the front door. TONE CHECK: clinical-sober lands; falsifier named — a director wanting at-a-glance counts will find screen one stubborn, and the three counterweight counts answer her without ever restoring the card row. QUARANTINE: clean — the artifact speaks in patients, lots, and witnesses; no node's name in it, and it survives being pasted alone.
+
+LEDGER —
+
+    Atelier: Hospital pharmacy dashboard    run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] CONTRADICTION[done·holds] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. KPI-card first surface · 2. generate-report audit · 3. blue-plus-pills (narrowed)
+      4. buried log · 5. decorative chart band
+      *fed from SELECT: 6. patina-as-state · 7. hover-revealed records
+    fit-carry: 45 CFR §164.312(b) audit fields · WCAG 2.1 AA (functions exempt; forms earn)
+    seed: brass balance — pair, beam, counterweights · tone: clinical-sober
+      · seed-cliché audit: sepia, scales-of-justice, mortar-pestle — out
+    candidates: A Counterweight Stream / B Patina Clock / C Certified Tray · keep: Counterweight Stream
+      (claim: the record as the front door · swap: pass — the flow is ours)
+      · culls fed: patina, tray
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact · used-moves: 7
+
+The beam is level. Bring the question that would tilt it.

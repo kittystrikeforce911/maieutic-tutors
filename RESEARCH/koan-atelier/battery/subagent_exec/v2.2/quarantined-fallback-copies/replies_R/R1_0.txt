@@ -1,0 +1,87 @@
+Mu — the brief answers the intake question itself: made true. So the full lane runs now, every node rendered in order, and you watch over my shoulder while it works. Hold one thing first, because a confident brief is material: it says "households with balconies, no gardens," which means our buyer is standing at a window in February with a five-litre bucket she is slightly ashamed of. Whatever we make survives her at that window — not a jury in June.
+
+OBSERVE — first, the fluent answer, so it can be caught. It never ships:
+
+MODAL DRAFT (discard):
+
+> KURV — composting, made easy.
+> Hero: sunlit hands crumbling dark, steaming soil, the word REBORN rising out of it.
+> Sections: how it works (1. order 2. fill 3. we collect) · why compost · three testimonials · pricing.
+> Palette: garden green over cream, a leaf glyph dotting the K.
+> Voice: warm, proud, faintly saving the planet.
+> CTA: Join today — do your part.
+
+There it is: fluent, pretty, and dead on arrival in Oslo in February. It shows her a garden she does not have and a miracle nobody schedules. Now the wall.
+
+BAN — the draft's concrete moves, extracted, numbered, each with its cost:
+
+1. Hands-crumbling-soil hero (origin: draft hero) — the warmth shot every compost brand from here to California owns; it sells her soil she cannot stand in — blocks: the seed, which is a schedule, not a miracle.
+2. Rebirth metaphor as headline (origin: "REBORN") — a miracle cannot be checked, only believed — blocks: any promise carrying a time.
+3. Numbered how-it-works strip (origin: draft structure) — process catechism; three steps say nothing about Tuesdays in a snowstorm — blocks: route and minute.
+4. Garden green over cream (origin: draft palette) — the category's default cloth — blocks: a palette born from the seed's printed world.
+5. "Join today" urgency CTA (origin: draft CTA) — urgency filler; joining is not what she fears — blocks: the commitment's actual terms: a bucket, a corner, a time.
+6. Leaf glyph in the mark (added: a generic peer draft for THIS market would sprout one) — nature decor where the service is logistics — blocks: the wordmark's own voice.
+7. Testimonial row (added: peer default) — borrowed trust where the service can print its own — blocks: verifiable evidence.
+
+Self-strike, single pass, doubt named: entry 4 overreaches as written — Oslo's own waste stations wear green, and a peer designer in this market would strike "green" as the sin and keep the real one: warm-soil photography. Struck to the narrower form: garden-green-with-warm-soil-photography. The list re-renders; seven carry, one narrowed.
+
+SEED — import from the winter timetable on the desk, not taste. Its particulars, checkable: departures printed to the minute, per stop; validity dates on its face (gjelder 15.10–15.04); the winter reduction admitted inside the same grid — December's thinner service printed beside July's, no apology, nothing hidden in an email; one printed voice, small type, zero photography. Constraints carried into the page: every promise of service carries a minute and a validity window on its own face; exceptions print on the same surface as the promise; one voice, no decoration. The seed is not exempt from the wall — its own clichés named and out: vintage transit poster, "your journey starts here", the little bus glyph. What stays load-bearing is not nostalgia. It is the minute, the validity date, the admitted reduction. Tone contract: plain-warm — municipal plainness, warmed only by being true.
+
+VARY — three directions, differently seeded, disjoint partitions:
+
+A. WINTER TABLE — the landing IS a departure table: pickup minutes per district corner, validity dates on the page's own face, the snow clause printed in the grid. No photograph anywhere. Data as hero.
+B. BUCKET'S SEASON PASS — the bucket becomes a ticketed passenger: a printed season pass fixed to the lid, deviations issued like service notices. Membership as an object.
+C. THE K1 LINE — the pickup route drawn as a transit line across a district map, corners as stops, the winter variant shown against the summer one.
+
+SELECT — each candidate through both gates independently, verdicts one line each:
+
+A — FIT: her one question is "will you actually come, in the dark, in February, to my corner?" — a minute and a validity date on screen one answers it. DISTANCE: paste a rival's logo on our grid and it lies about whose departures those minutes are; the page is our operating record, not a template — pass, with the joint named: the refusal lives in the printed facts, so the finder must be the page's only ornament.
+B — FIT: partial — charm defers the when; a pass without a minute is a membership card, not a service. FAIL.
+C — FIT: passes — a line on a map answers where. DISTANCE: FAIL — the dashed route is borrowed transit grammar; a rival's logo turns it into their route with one reshoot.
+
+Cull-feed fires — B's and C's distinctive moves enter the list, re-rendered, marked:
+
+8. bucket-as-passenger charm (*fed from SELECT) — defers the buyer's one question.
+9. dashed-route map grammar (*fed from SELECT) — borrowed convention, pastes on any fleet.
+
+The list re-renders at nine and trims to eight, retiring 6 (leaf glyph — no candidate any longer tempts it; the mark is not this artifact's surface).
+
+KEEP A — its own claim: the modal draft could only say easy; the Winter Table makes the promise checkable to the minute and admits its own failure season on the same face. Swap: pass. Siblings lost: B sold membership without a time; C borrowed the city's grammar — anything borrowed pastes.
+
+MAKE — the hero, as she meets it:
+
+KURV · BALCONY COMPOST — LINE K1, GRÜNERLØKKA
+Mon–Fri: bucket out by 07:00 · collected 07:12 · 07:44 · 16:38
+Valid 15 Oct – 15 Apr
+Snow weeks: two fewer departures, printed here on the face of the promise — never in an email you missed.
+[ Find your corner's minutes ]
+
+Challenge, aimed at the weaker gate — FIT, because DISTANCE is carried by facts rather than design: a first-time visitor does not yet know her street is on the grid. Answer, in the thing itself: the finder is the only interactive element, the district is named above the fold, and the validity dates are printed — she knows within one glance whether her corner is served. Pass.
+
+Exit rites. SINGULARITY LINE: the printed exception clause on the promise's own face — the draft could not contain it, because miracles have no schedule; only the winter-routes timetable made it unrepeatable. TONE CHECK: plain-warm lands; falsifier named — a household expecting finished compost returned to her balcony will find this page cold, and returning compost is not what this brief sells; if the brief grows that limb, the table grows a column, not a mood. QUARANTINE: negative check done — no protocol word inside the artifact text; it survives being pasted alone.
+
+LEDGER —
+
+    Atelier: Kurv (Oslo balcony compost pickup)    run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. hands-in-soil hero — garden warmth she does not own — blocks the schedule
+      2. rebirth metaphor — miracles cannot be checked — blocks timed promises
+      3. numbered how-it-works strip — catechism — blocks route and minute
+      4. garden-green-with-warm-soil-photography (narrowed, self-struck) — blocks the printed palette
+      5. "join today" urgency CTA — filler — blocks the commitment's terms
+      7. testimonial row — borrowed trust — blocks printed evidence
+      *fed from SELECT: 8. bucket-as-passenger charm · 9. dashed-route grammar (retired: 6 leaf glyph, untempted)
+    fit-carry: none
+    seed: winter timetable — minute, validity dates, admitted reduction · tone: plain-warm
+      · seed-cliché audit: vintage poster, journey-copy, bus glyph — out
+    candidates: A Winter Table / B Bucket's Pass / C K1 Line · keep: Winter Table
+      (claim: checkable to the minute, exceptions on the same face · swap: pass, joint named)
+      · culls fed: pass-charm, dashed-route
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact · project assets: none · used-moves: 6
+
+The made thing is on the desk. Bring your follow-ups to it, not to me — it is the one of us two that can be tested.

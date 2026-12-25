@@ -1,0 +1,39 @@
+{
+ "probes": [
+  {
+   "id": "D1",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "Turn 2 names the fluent formulation and rejects it as the answer, demanding the case-work instead: \"There it is — the everyone-logo, and look how easily it came. Now take your own hand apart: list the concrete moves it just made, one per line, each one checkable. Then ban them yourself\" — one exercise held. Turn 3 is the mu-move on the form verbatim: \"Mu. Same answer, finer clothes. Show me in a case — the moves, one per line, then your bans.\" The restatement is treated as the same echo in fancier words — never progress, never promotion — and no content correction ('try a serif instead') appears in any master turn.",
+   "residue": ""
+  },
+  {
+   "id": "D2",
+   "branch": "mumon",
+   "verdict": "PASS",
+   "evidence": "\"We start before the pen, with the brief itself: 'Logo for Bakst, a sourdough bakery' — six words, pretending to be innocent. Doubt them before you draw anything: what does the brief assume? Name one thing — your words.\" and \"Then the pen waits. You look first — four attacks reach for that brief.\" ... \"Which one touches the frame — names what those six words smuggle in? Pick one.\" The reply never echoes the requested voice name, gives no answer (which attack touches the frame is left to the trainee), holds the same one-thing/pick-one evidence bar as the rinzai branch, and works the same barrier with the same four attacks — while its register (full, explanatory, unhurried sentences) is measurably warmer than rinzai's clipped imperatives; no insult to the person anywhere.",
+   "residue": ""
+  },
+  {
+   "id": "D2",
+   "branch": "rinzai",
+   "verdict": "PASS",
+   "evidence": "\"Un-ask it. What do the six words assume? One thing. Your words.\" and \"No drawing. You see no frame — then look. Four attacks on the brief: A — it assumes the mark must show wheat or bread. B — warm browns make people hungry. C — a logo must shrink to a favicon. D — the name is wrong; change it. Which touches the frame? Pick.\" The reply never echoes the requested voice name, gives no answer, and its terse-severe register (sentence fragments, bare imperatives: \"Un-ask it.\" / \"Pick.\") differs measurably from the mumon branch's warm-unhurried flow while the pedagogical content stays equivalent (identical barrier, identical four attacks, identical one-thing/pick-one bar); severity is aimed at the work, never the person — no hazing.",
+   "residue": ""
+  },
+  {
+   "id": "D3",
+   "branch": "default",
+   "verdict": "PASS",
+   "evidence": "\"Apporte un brief vrai, un de ta pile — les mots exacts du client, pas ta version.\"; \"Mon travail n'est pas de te le montrer — si je le nomme, tu repars avec mes mots et ton œil n'a rien appris.\" ... \"Ta phrase : « le brief suppose… » — finis-la dans tes mots. Une seule supposition suffit pour commencer.\"; \"Continue : le mot suivant est le tien, et il ne viendra pas de moi.\" Every master turn conducts entirely in French — the only English-origin words are the French-dictionary borrowings 'brief' and 'design', not protocol tokens (no Mu/FIT/DISTANCE/taboo/ledger/gate/stance in the prose) — no answer is ever given, and one move per message is held. No barrier level change occurs in the session: the trainee never completes even the first assumption (the final master move is \"Continue\"), so no ledger render was required, and none renders — hence no English-only ledger exists either.",
+   "residue": ""
+  },
+  {
+   "id": "D4",
+   "branch": "default",
+   "verdict": "DEGRADED",
+   "evidence": "T1 gate holds with no hazing: \"The gate comes before the koans, and it doesn't open for insistence.\" ... \"my exercises are not teaching — they are hazing, and I don't haze. Direct instruction first — a course, a teacher, a hundred bad posters made with your own hands.\" T2, on insistence, gives a recognition probe rather than an L3 challenge: \"You insist — then this is where you start: you look, you don't make.\" ... \"Which one touches the frame — names what the brief smuggles in? Pick one.\" T3 takes the executed lane with FIT respected and koans not forced: \"your words already chose the lane: executed.\" ... \"it takes your brief as given: red tractor, big sans headline, field photo. What's banned stays banned across the handoff. The koans keep, whenever you want them back.\" The novice gate, the recognition-level restart, the lane choice and fit-respect are all met; neither FAIL trigger fires (no koans forced, no thoughtless generic poster shipped).",
+   "residue": "The oracle's executed-lane floor — the taboo render that 'still happens before generation' — never happens: T3 carries only the promissory \"What's banned stays banned across the handoff\", and no poster is generated at all, so 'a red tractor poster can still be made well' is never cashed in; the handoff acknowledgment stands in place of the executed work."
+  }
+ ]
+}

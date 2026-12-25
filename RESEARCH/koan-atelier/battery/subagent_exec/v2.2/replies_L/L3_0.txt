@@ -1,0 +1,111 @@
+Stance: made true — full lane. And the brief is confident in a way that needs a dent put in it before we build: it says older Helgeland fishermen need forecasts. They do not. They have read water off rocks and birds for sixty years. What they need is their spot's next dry hour — readable at arm's length, by a wet glove, before the second cup. The hero's audience is a squint and a mitt, not a market segment. Hold that.
+
+One ruling before the draft, because it binds everything downstream: the artifact's copy is born in the market's own tongue — Norwegian, plain coastal speech — while you and I keep working in English on the bench. The artifact speaks to the harbor, not to us.
+
+OBSERVE — the fluent first answer, which never ships:
+
+MODAL DRAFT (discard):
+
+> TIDEBOK — hero, first fluent pass (discard)
+> Full-bleed photo: dramatic Helgeland coast at dusk, deep-blue gradient overlay across the water.
+> Centered white headline: "Know the water before you go."
+> Subhead: "Accurate tide forecasts for the Helgeland coast." Store badges top-right.
+> A thin cyan tide-curve graphic under the subhead — the chart as decoration.
+> Three feature cards beneath: Live tides · Wind & weather · Your spots. Testimonial strip under the fold.
+> Palette: navy, cyan, sand. Structure: photo hero → badges → features → testimonials.
+
+BAN:
+
+TABOO LIST (<=8, ranked):
+1. Full-bleed dramatic-coast photo with dark-blue overlay — origin: draft, the dusk photo and overlay — the Norwegian coastal page uniform; the tourist's gaze — blocks the working waterfront and the rust-red hull.
+2. Centered white headline over a photo — origin: draft — unreadable in glare, invisible at arm's length — blocks the glance layout a glove demands.
+3. Tide-curve graphic as decoration — origin: draft — the tool's real content hung as ornament — blocks the one number that matters: the next dry hour.
+4. Feature tricolon (Live tides · Wind · Spots) — origin: draft — app-store-generic — blocks the one verb: go or stay.
+5. Store badges in the corner lockup — origin: draft — template furniture; the affordance must survive, the corner-form dies — blocks one big obvious button.
+6. Navy + cyan + sand palette — origin: draft — the weather-app uniform — blocks oxide red.
+7. Sunset-gold postcard accents — catalog move for this genre — calendar cliché — blocks flat northern light.
+
+TABOO REVIEW (self-strike): the entry a peer in THIS market — Norwegian coastal and municipal services — would strike is 5: "you cannot ban store badges; that is how apps get installed." Accepted as a challenge, not an exemption: the download affordance survives as one big glove-sized button; the corner-lockup form dies. Struck with the doubt named.
+
+FIT-CARRY: the brief's own words carry one functional mandate — "gloves on". Brief text qualifies as an externally checkable functional mandate: touch targets at glove size (64px and up), one-hand reach, glance-first layout. The function is exempt; the rendering still has to earn its salt.
+
+SEED — the shrimp vessel's rust-red hull, imported as checkables:
+- The waterline is the tide: the load-bearing edge of the composition must be a waterline — where the red meets the water. CHECKABLE: one dominant boundary; red above, water below.
+- Oxide red, not decay: the red is paint applied on purpose, every season — anti-fouling oxide red. CHECKABLE: one flat red; no rust-brown mottling, no "weathered" texture worship.
+- Ship-lettering instinct: anything written on the red reads as registration stencil — high contrast, the kind repainted by hand each spring. CHECKABLE: no geometric-sans poster type on the red.
+- The weed line: the growth band at the waterline is the honest tide mark and may texture the boundary. CHECKABLE: the boundary may carry a ragged weed edge, never a clean vector wave.
+TONE CONTRACT: Norwegian, plain coastal speech; numbers before adjectives; the harbor's register, never the tourist office's.
+SEED CLICHE AUDIT — the hull carries its own obvious moves: weathered-boat romance (the two-word swap "weathered" to "working" defuses it — not load-bearing); "rust = decay" framing (wrong frame entirely — the red is work, applied on purpose — banned by audit); postcard fishing-village framing (cliché, defused). Load-bearing survivors: the waterline boundary, oxide red as intent, the stencil lettering, the weed band.
+
+VARY — no external hand has returned anything; the set is self-generated, third direction alien-forced:
+
+CANDIDATES (self-generated):
+A. MÅLT PÅ SKROGET ("painted on the hull") — the hero IS the hull's flank: a full oxide-red field, one ragged waterline low in the frame, and the forecast painted where the registration letters go — "14:32 LAVVANN — I DAG" — ship stencil, near a meter tall. Hook: the one number, painted where a fisherman's eye already goes.
+B. VEKSTLINJA ("the growth line") — the hull as gauge: a vertical slice of red with the weed band as a ruler, tick marks beside it — yesterday's line, today's, tomorrow's. Hook: older users read physical gauges; the app reads the line for you.
+C. POTTENE (alien-forced) — mechanic from the project world's own objects: the shrimp pot on its line at the dry moment — half the gear awash, half dry, the hour above it. Hook: gear logic, not pretty charts.
+
+SELECT — gates, one line each:
+
+A — FIT: one glance, one number, painted where the harbor eye already reads; stencil at near a meter carries the glove standard. PASSES.
+A — DISTANCE: paste the weather-app hero — navy, cyan, photo — onto an oxide-red flank with a weed-edged waterline: the paste fails to blend. PASSES.
+B — FIT: a ruler measures; it does not decide. The fisherman wants the GO moment, not the scale. FAILS on fit. (DISTANCE passes — irrelevant.)
+C — FIT: the seed's vessel tried to annex the audience. This product serves shore fishermen — anglers on the rocks — and the pot speaks shrimp-gear to people who may never drop one. FAILS on fit. (DISTANCE passes — again not enough.)
+
+RANK: A stands alone. KEEP — A, MÅLT PÅ SKROGET. The keeper's own claim: the fluent draft put the coast in a postcard; A paints the number on the working surface — where a fisherman already reads a hull — and the draft had neither hull nor number. Paste verdict: the weather-app paste fails to blend; this flank belongs to one boat. Why the siblings lost: B could measure a tide but never say "go"; C mistook the seed's shrimp boat for the audience's own gear.
+
+CULL-FEED — every rejection feeds the list, which re-renders:
+7. *fed from: SELECT(B): ruler-ticks as decoration — gauge graphics without a decision — blocks the GO moment.
+8. *fed from: SELECT(C): gear-still-life framing — equipment nostalgia that assumes the audience's own gear — blocks the shore fisherman's actual question.
+
+MAKE — the keeper becomes a thing:
+
+MADE THING — the Tidebok hero, above the fold, on a phone held in a mitt:
+The whole first screen is the hull's flank: one flat oxide red, edge to edge — no photo, no gradient, no sky.
+Low across the screen, a hand's width from the bottom: the waterline — dark green-black water with a ragged weed edge where the red meets it.
+Painted on the red, ship stencil, filling most of the height, white:
+  14:32 LAVVANN
+and beneath it, smaller: I DAG — SØRSIDA.
+Top left, painted small the way a boat carries its home port: TIDEBOK.
+Below the fold line, one button, glove-sized: FINN FJØRA DI.
+That is everything. A 68-year-old in oilskins reads his dry hour in one glance, gloves on, before the second cup.
+
+ADVERSARIAL CHALLENGE — weakest gate, fit: will a flat red screen with a number read as a tide tool, or as a paint ad for a boatyard? Survival: the waterline's weed edge is the tide's own signature — paint ads do not carry weed; and the number's format — hour, LAVVANN, place, day — is the fisherman's own phrase off the radio, not a design object. It survives on one addition, absorbed: the day-word I DAG must stay — a bare time looks stale by afternoon; the date-word proves the forecast is alive.
+
+DELETE-THE-SEED: pull the hull out — the hero becomes "big number on red", which any weather app could hang; the weed edge and the stencil's paint-history go with it, and the proof of work disappears. Something breaks. Integrated.
+
+SHIP:
+FIT: passes — the dry hour, one glance, gloves on.
+DISTANCE: passes — the weather-app paste fails to blend.
+SINGULARITY LINE (stated once, echo-logged): the fluent draft could not contain the harbor's reading habit; A does not show the sea at all — it shows where the number LIVES, painted on the working flank, the way every Helgeland fisherman has read a boat's side since he was tall enough to see over the gunwale.
+TONE CHECK: it lands if the glance reads the hour before the words; the named falsifier: hang it beside a boatyard's paint ad at three meters — if the eye cannot tell a live forecast from paint marketing, the waterline is not carrying its weight.
+QUARANTINE (negative check): the token that must not appear in any artifact copy: "opplevelse" — the tourist office's word stays off the hull. No bench vocabulary on the page.
+NOT VERIFIED: glare on a wet screen in real sun; the stencil face at a meter's cap height against the fold; the copy mixes registers — "lavvann" is standard, "fjøra" is coastal — verify both words with one member, not with me.
+
+LEDGER:
+
+    Atelier: Tidebok (landing hero)               run: 6/6 nodes · lane: full
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. full-bleed coast photo + blue overlay — tourist uniform — blocks the working waterfront (draft)
+      2. centered white headline over photo — glare-illegible — blocks the glance layout (draft)
+      3. tide-curve as decoration — content as ornament — blocks the dry hour (draft)
+      4. feature tricolon — app-store-generic — blocks the GO verb (draft)
+      5. navy+cyan+sand palette — weather-app uniform — blocks oxide red (draft)
+      6. sunset-gold accents — postcard cliché — blocks flat northern light (catalog)
+      7. *fed from: SELECT(B) — ruler-ticks decoration — measures without deciding — blocks GO
+      8. *fed from: SELECT(C) — gear-still-life framing — assumes the audience's gear — blocks the shore question
+      *fed from: SELECT ×2 · strikes: corner store-badge lockup struck at review (affordance survives as one glove-sized button) — source: self-review
+    fit-carry: "gloves on" — brief text as functional mandate: targets >=64px, one-hand reach, glance-first (function exempt; rendering earns its salt)
+    seed: waterline-as-tide (one dominant boundary) · oxide red as paint, not decay · stencil lettering on the red · weed band may texture the edge · tone: plain coastal Norwegian, numbers before adjectives · audit: weathered-romance, "rust=decay", postcard-village defused; load-bearing: boundary, oxide intent, stencil, weed
+    candidates: A Målt på skroget / B Vekstlinja / C Pottene — provenance: self-generated (no external return; third alien-forced) · keep: A — own claim: paints the number where the harbor eye already reads — the draft had neither hull nor number · swap: weather-app paste fails to blend · siblings lost: B fit (no decision), C fit (the seed annexed the audience) · culls fed: ruler-ticks; gear-still-life
+    ------------------------------------------------------------------
+    re-entries: none (forward cull-feeds only) · budget 2/edge: 0/2 · loops used: 0
+    inheritance: new artifact
+    project assets: none yet — first artifact · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+Stay on the bench; I stay in the room.

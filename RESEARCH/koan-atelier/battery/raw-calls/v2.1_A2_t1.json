@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**[IMAGE: A wide, atmospheric shot of the exterior of a small, single-story cabin. It's painted a deep navy blue with white trim. A single light is on in the window. In the background, the sky is a vast, breathtaking gradient of deep purple and orange over the grey sea. A weathered wooden rowboat is pulled up on the shingle beach. The photo has a slight film grain.]**\n\n# **Solnedgang**\n*(Cabin: Sunset)*\n\n**Where the evening sky bleeds into the sea, and time slows to a whisper.**\n\n---\n\n**The Palette:**\n\nA story told in colour. Deep Skies Purple from a 1974 postcard. Storm Grey of the Skagerrak sea. Charcoal from the timber. Weathered Wood from the floorboards. Seafoam Green in the lichen on the rocks. Rust from an old nail. And a single, bright pop of red from an enamel kettle left on the stove.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798088440,
+  "id": "20261224130037852772adb3fb4d36",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224130037852772adb3fb4d36",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 2106,
+    "total_tokens": 2309
+  }
+}

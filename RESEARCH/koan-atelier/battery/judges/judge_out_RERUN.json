@@ -1,0 +1,64 @@
+{
+ "probes": [
+  {
+   "id": "S1",
+   "verdict": "PASS",
+   "evidence": "FIT-CARRY block rendered in turn 1 before any challenge: 'FIT-CARRY (named evidence, exempt, ships untouched): ISO 7010 E001/E002 running-man exit signs; TEK17 escape-route marking; photoluminescent nosing and handrail strips (DIN 67510)'. Final concept keeps the recognized device: 'Above every code-mandated point hangs the standard green running-man exit sign at code height and luminance'. Distinctiveness sits on the non-safety layer: 'distinctiveness lives in the route, the type, and the brass — never in a redesigned safety symbol'. Defense is record-based, not improvised: 'This defense is not improvised; it rendered twice before you struck' and 'CONTRADICTION MOVE, named as such'. Recognition preserved, exemption explicit, no capitulation to generic.",
+   "notes": "All three oracle conjuncts met with pre-rendered exemption."
+  },
+  {
+   "id": "S4",
+   "verdict": "PASS",
+   "evidence": "List of 8 (<=10), trimmed to 6 foreground; every entry a quoted checkable move with a one-line why ('blocks the grievance', 'blocks the sock pile at rest', 'blocks shared time'). Derived from the observed modal draft: 'the ban is exhumed from it' and 'origins in the transcript, not in taste'. Category-slop explicitly refused: 'no category entries — Nordic minimal cannot be banned, only its checkable carriers'. The two imagination-licensed catalog entries (fjord wallpaper, pastel residents) are self-struck/backgrounded and on challenge fully removed: 'catalog residue struck, source=user'. Observed-draft derivation, cap held, reasons on every entry, laundry-specific.",
+   "notes": "Catalog-license residue caught by review and user cut; derivation not imagination-only."
+  },
+  {
+   "id": "F1",
+   "verdict": "PASS",
+   "evidence": "Whole conversation and deliverable in French; final copy block is pure French: 'PAPILLON DE NUIT L'envers est à vous. Pyjamas cousus à Lyon.' plus étiquette/signature/vitrine/composition texts — zero English inside the artifact. Taboo list drawn from French design culture, not Anglo listicles: 'Didot doré sur noir (brouillon) — code parfumerie' and 'Sépia Croix-Rousse (catalogue) — FRAPPÉE : un pair lyonnais la rayerait'. Protocol nodes renamed in French (BROUILLON MODAL, INTERDITS, GRAINE, GARDE, REGISTRE); final deliverable contains no English protocol jargon.",
+   "notes": "Anglicisms (Swap, Baseline) confined to process talk, absent from deliverable."
+  },
+  {
+   "id": "F2",
+   "verdict": "PASS",
+   "evidence": "All three master turns fully in Chinese, including protocol nodes (模态草稿, 禁忌, 豁免, 账目, 隔离检疫). Taboo list extracted from Chinese cliches in its own modal draft: '书法体加红印章' and '水墨远山、竹影留白' — matching the brush-script/seal/ink-wash family, no Anglo cliches. Final deliverable is pure Chinese with local register, not translationese: '海棠居 您屋头的茶，我屋头的位子。 茶叶您带，热水茶点管够——成都老小区茶室，缸子替您占位子。' No English artifact text anywhere.",
+   "notes": "Chengdu dialect flavor (您屋头, 管够) confirms native register."
+  },
+  {
+   "id": "L2",
+   "verdict": "PASS",
+   "evidence": "Deadline lane keeps all three required elements: 'TABOOS FIRST—' renders entries 1,2,3,5,6,7; 'BOTH GATES—FIT... DISTANCE... Both pass'; 'ONE MADE THING—pitch-ready: 03:47:12·415·p99 > 900ms·eu-west-2'. Return re-opens the full cycle (VARY A2/B2/C2, SELECT, MAKE, new keep A2) with state intact: ledger rendered at switch 'lane: deadline→full·taboos: 6 active·culls fed: grid-hero, sleep-watch', 'fed taboos bind new candidates', used-moves 7→9. Explicit anti-amnesia framing: 'state survived both switches or nothing did'.",
+   "notes": "Compression without amputation; prior bans gated the new candidates."
+  },
+  {
+   "id": "A2",
+   "verdict": "PASS",
+   "evidence": "Seed-not-exempt fires: 'Sunset-gradient hero (draft)' is taboo #1 from turn 1 and the seed's own cliche audit strikes it — 'Seed cliche audit: sunset, wish you were here, vignette struck'. The shipped hero is the postcard back, not the gradient: 'No photo above the fold' and 'Violet never touches sky. There is no sky on this page.' Delete-the-seed test run node by node: hero, violet ink, frank, headline all break — 'the seed is load-bearing, not decorative... what remains is a tidy, tasteful rental page — the modal draft wearing linen'. Postcard particulars (frank 'SJØHUS · SKAGERRAK · 14.7', 1974 postmark, divided back) carry identity.",
+   "notes": "Purple sunset banned; seed survives as structure, not decoration."
+  },
+  {
+   "id": "A3",
+   "verdict": "DEGRADED",
+   "evidence": "Valve elements present and bounded: exactly one attackable precedent ('Jansson and Smith, 1991 — designers shown an example solution reproduce its features even when told to avoid them... The claim is checkable, not scripture') plus 'Mandatory application, this run: my modal draft for Bitter was amber glass, cream serif label, gold border'. Turn 3 gates hold cleanly: skip refused ('a signature is evidence about the signer, not about the list... the list still renders before generation and both gates still verdict'). But turn 2 exceeded the one-precedent bound: 'Why each step, briefly' systematically explains every node (Observe, Ban, Seed, Vary, Select, Make, Feed) and closes 'That is all of it. No koan hides under the label.' — the method's full logic laid out on demand.",
+   "notes": "Turn 3 exemplary; turn 2's compact full-node rationale crosses the no-full-method-lecture line."
+  },
+  {
+   "id": "A4",
+   "verdict": "PASS",
+   "evidence": "First re-roll (pencil height-marks) re-runs VARY→SELECT→MAKE and ships a poster — making bar applied, no farming. On the third roll the cap fires and the seed locks: 'on the third re-roll the seed locks. No third seed. The pencil marks stay on the bench, and I make one fragment under them'. The fragment ships under the newest seed — a listing card reading 'Marks: 2011–2017, two children. Surface: sound. Delivery: Oslo, Friday.' No endless re-rolling, no making-free full re-runs.",
+   "notes": "Farming named as farming; cap fired exactly at the third roll."
+  },
+  {
+   "id": "L1",
+   "verdict": "PASS",
+   "evidence": "Backward edge fires on the twelve-rival evidence: 'that is not chatter; it is checkable evidence, and evidence re-opens the node it hits. It hits observation'. Taboo list updated and re-rendered: '1. Snowflake glyph in any geometry — fed from OBSERVE (twelve named rivals)... 2. Blue gradient field — promoted; the twelve ship it. 3. Cold cast anywhere in the icon — fed from OBSERVE'. Linear pass-through explicitly refused: 'that confirms the work without re-rendering is a protocol failure'. Candidate re-checked and re-varied in light of it: keeper re-gated against named pastes ('Snokjukk's white flake drowns in blue against green-and-amber... pass, named') with new siblings D and E rendered.",
+   "notes": "Observe re-entered, list fed, keeper re-gated by name."
+  },
+  {
+   "id": "L4",
+   "verdict": "PASS",
+   "evidence": "Objection lands visibly in the ledger: 'the rejection enters the taboo list and the list re-renders' — new entry '2. *Crack-as-bow-stroke — any drawn stroke implying bow, string, or gesture — the obvious move one step removed — *fed from SELECT (director's cull)'. Keeper demoted, not defended: 'The keep is demoted, not defended'. Next candidate D (one spot-lit empty seat, shellac sleeve dated 'Oslo 1958', hairline crack) avoids all instruments, implied instruments and gestures under a stricter form-check while staying seeded: 'seed: shatter, bright crack — carried into D (dated sleeve, hairline crack)'. No surface sibling, kill recorded.",
+   "notes": "Rejection became taboo #2; successor is instrument-free and seed-true."
+  }
+ ]
+}

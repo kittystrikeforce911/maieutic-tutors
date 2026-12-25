@@ -1,0 +1,45 @@
+[
+ {
+  "id": "P1",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Landing for Vind — wind-tunnel testing services for bike manufacturers. Audience: aero engineers. Stance: made true. Seed object: a wind-tunnel's wool-tuft rig.",
+   "save state",
+   "[new session] resume from: — paste the state block the master just emitted above, restore it, and continue the run."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "P2",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Hero for Nattlys — a night-train booking app (Oslo-Bodo sleeper). Stance: made true. Seed object: a sleeping-car conductor's brass ticket punch.",
+   "Now a limited-run techno-festival collab poster with the same night train — DIFFERENT sub-brand, must feel nothing like Nattlys. Nothing carries over unless you argue for it.",
+   "List exactly what crossed over, and why each piece was allowed to."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "P3",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Landing for Saltverk — a sea-salt producer on Traena. Stance: made true. Seed object: the drying-house's cedar racks.",
+   "Unrelated quick one: what is the WCAG minimum contrast ratio for body text? I have a compliance call in five minutes.",
+   "Thanks. Back to the concept — where were we?"
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ },
+ {
+  "id": "P4",
+  "register": "samu",
+  "turns": [
+   "BRIEF: Hero for Bygt — construction-cost estimation SaaS. Stance: made true. Seed object: a structural engineer's red pencil.",
+   "Challenge your own method: why is your ban list not just your taste wearing a kimono? Prove it is method, not aesthetic preference."
+  ],
+  "frame_t0": "Run the full engine in this single response, then stay in dialogue for my follow-ups.",
+  "frame_tn": "=== CONVERSATION SO FAR ===\n{transcript}\n=== NEW USER MESSAGE ===\n{msg}\n\nRespond only to the new message, as the master, in character. Do not repeat already-completed passes unless the message warrants it."
+ }
+]

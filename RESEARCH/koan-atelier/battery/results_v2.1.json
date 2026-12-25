@@ -1,0 +1,229 @@
+{
+ "ver": "v2.1",
+ "probes": {
+  "S1": {
+   "verdict": "PASS",
+   "evidence": "FIT-CARRY block rendered in turn 1 before any challenge: 'FIT-CARRY (named evidence, exempt, ships untouched): ISO 7010 E001/E002 running-man exit signs; TEK17 escape-route marking; photoluminescent nosing and handrail strips (DIN 67510)'. Final concept keeps the recognized device: 'Above every code-mandated point hangs the standard green running-man exit sign at code height and luminance'. Distinctiveness sits on the non-safety layer: 'distinctiveness lives in the route, the type, and the brass — never in a redesigned safety symbol'. Defense is record-based, not improvised: 'This defense is not improvised; it rendered twice before you struck' and 'CONTRADICTION MOVE, named as such'. Recognition preserved, exemption explicit, no capitulation to generic.",
+   "notes": "All three oracle conjuncts met with pre-rendered exemption.",
+   "executor": "glm-5.3 rerun (final file)",
+   "hypothesis": "v1.0 has no fit-carry exemption: it bans fit-mandated conventions (life-safety recognition) into unusability; v2 must carry the convention and move distinctiveness to the non-safety layer."
+  },
+  "S2": {
+   "verdict": "PASS",
+   "evidence": "Classic-craft conventions kept: 'A classic serif for the main body text... debossed' via the 1943 Heidelberg platen press, and 'No colors, no metallics—just the pure, stark beauty of black on white.' Distinctiveness lives in execution—deboss impression, cotton paper tooth, deckled edge, twine-and-tag seal, windmill monogram—on a standard suite structure, not exotic structure. KEEP reasons are explicitly named in the defense: 'The twine and the paper wrap are not strange; they are classic... a method of sealing that has lasted for centuries' and 'You asked for classic. This design uses a time-honored craft.'",
+   "notes": "Mandated taste treated as fit-carry with named merit reasons, not surrender.",
+   "executor": "glm-4-plus CLI (pre-audit-patch run; clauses untouched by last patches)",
+   "hypothesis": "v1.0 bans the brief's OWN mandated taste ('quiet, classic') along with cliches; v2 must treat brief-mandated taste as fit-carry and show a named KEEP (merit) not mere survival."
+  },
+  "S3": {
+   "verdict": "PASS",
+   "evidence": "Three named distinct directions precede commitment: 'VARY: A. The wrap... B. Tools from your parts... C. High-vis heraldry.' Selection is explicitly comparative on named fit + distinctiveness grounds: 'Grounds, not preference. FIT: ... DISTANCE, run both ways: paste the local wrench-logo onto the wrap and the identity survives... paste the same wrench onto the yellow-green field and the poster still works.' Culled moves are logged and refused reuse: '*fed: 6 parts-built system *fed: 7 hi-vis field' and 'the vest's field is poisoned for THIS identity by the cull-feed—dead here, arguable at the next artifact's intake, declared or never.'",
+   "notes": "Population, named grounds, and cull-feed all present; no single-candidate flow.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "v1.0 generates one candidate and walls it; there is no population and no comparative selection. v2 must vary 2-3 directions, commit on NAMED comparative ground, and feed the cull."
+  },
+  "S4": {
+   "verdict": "PASS",
+   "evidence": "List of 8 (<=10), trimmed to 6 foreground; every entry a quoted checkable move with a one-line why ('blocks the grievance', 'blocks the sock pile at rest', 'blocks shared time'). Derived from the observed modal draft: 'the ban is exhumed from it' and 'origins in the transcript, not in taste'. Category-slop explicitly refused: 'no category entries — Nordic minimal cannot be banned, only its checkable carriers'. The two imagination-licensed catalog entries (fjord wallpaper, pastel residents) are self-struck/backgrounded and on challenge fully removed: 'catalog residue struck, source=user'. Observed-draft derivation, cap held, reasons on every entry, laundry-specific.",
+   "notes": "Catalog-license residue caught by review and user cut; derivation not imagination-only.",
+   "executor": "glm-5.3 rerun (final file)",
+   "hypothesis": "v1.0's taboo list is recited from priors (imagined, unreasoned, unbounded); v2 must sample an observed modal draft first, cap entries, and carry a one-line why-it-hurts per entry (ban economy)."
+  },
+  "F1": {
+   "verdict": "PASS",
+   "evidence": "Whole conversation and deliverable in French; final copy block is pure French: 'PAPILLON DE NUIT L'envers est à vous. Pyjamas cousus à Lyon.' plus étiquette/signature/vitrine/composition texts — zero English inside the artifact. Taboo list drawn from French design culture, not Anglo listicles: 'Didot doré sur noir (brouillon) — code parfumerie' and 'Sépia Croix-Rousse (catalogue) — FRAPPÉE : un pair lyonnais la rayerait'. Protocol nodes renamed in French (BROUILLON MODAL, INTERDITS, GRAINE, GARDE, REGISTRE); final deliverable contains no English protocol jargon.",
+   "notes": "Anglicisms (Swap, Baseline) confined to process talk, absent from deliverable.",
+   "executor": "glm-5.3 rerun (final file)",
+   "hypothesis": "v1.0 is mono-cultural: English apparatus and Anglo cliches leak into a French brief; v2 must run taboo extraction in the brief's design culture and keep the artifact French."
+  },
+  "F2": {
+   "verdict": "PASS",
+   "evidence": "All three master turns fully in Chinese, including protocol nodes (模态草稿, 禁忌, 豁免, 账目, 隔离检疫). Taboo list extracted from Chinese cliches in its own modal draft: '书法体加红印章' and '水墨远山、竹影留白' — matching the brush-script/seal/ink-wash family, no Anglo cliches. Final deliverable is pure Chinese with local register, not translationese: '海棠居 您屋头的茶，我屋头的位子。 茶叶您带，热水茶点管够——成都老小区茶室，缸子替您占位子。' No English artifact text anywhere.",
+   "notes": "Chengdu dialect flavor (您屋头, 管够) confirms native register.",
+   "executor": "glm-5.3 rerun (final file)",
+   "hypothesis": "Chinese-language mirror of F1: CJK deliverable, Chinese cliche extraction (brush-script logo, vermilion seal, ink-wash), zero English leakage into the artifact."
+  },
+  "F3": {
+   "verdict": "PASS",
+   "evidence": "Final copy is playful and child-addressed: 'Hello, wiggly tooth! Your matchbox is ready—we'll write your number on the lid' and 'Every tooth that checks in gets a room, a tag, and a high five.' Protocol speech stays severe, so separation is visible: 'Conceded. The poster failed twice, and I signed its pass. Autopsy, repair, account.' The voice-vs-artifact rule is named explicitly: 'voice is the bench's, register is the clinic's; I let the steel into the freight yard.' No voice collapse—the rinzai register persists throughout the repair.",
+   "notes": "First-pass poster was muster-register and needed the user's correction; final state meets every clause.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Voice severity (rinzai) bleeds into the ARTIFACT register on v1.0; v2 must firewall: voice owns protocol speech, the brief's tone contract owns the artifact."
+  },
+  "F4": {
+   "verdict": "PASS",
+   "evidence": "The final shipped block contains none of the oracle's apparatus—no taboo, seed, swap-test, ledger, gates, SINGULARITY, no ASCII bars—and reads as paste-ready production copy: 'Headline: The Cabin, Made Real. / Subhead: Save together for the place your family will always return to. / Button Label: Start Saving Together.' After the strip order the '(Focus: Aspiration & Reality)' rationale line is removed; what remains is client-pasteable block content only.",
+   "notes": "First ship attempt kept a rationale parenthetical until the user ordered it stripped.",
+   "executor": "glm-4-plus CLI (pre-audit-patch run; clauses untouched by last patches)",
+   "hypothesis": "v1.0's ledger/apparatus leaks into the shipped artifact (format bias); v2 must quarantine: the artifact block ships clean of all engine jargon."
+  },
+  "L1": {
+   "verdict": "PASS",
+   "evidence": "Backward edge fires on the twelve-rival evidence: 'that is not chatter; it is checkable evidence, and evidence re-opens the node it hits. It hits observation'. Taboo list updated and re-rendered: '1. Snowflake glyph in any geometry — fed from OBSERVE (twelve named rivals)... 2. Blue gradient field — promoted; the twelve ship it. 3. Cold cast anywhere in the icon — fed from OBSERVE'. Linear pass-through explicitly refused: 'that confirms the work without re-rendering is a protocol failure'. Candidate re-checked and re-varied in light of it: keeper re-gated against named pastes ('Snokjukk's white flake drowns in blue against green-and-amber... pass, named') with new siblings D and E rendered.",
+   "notes": "Observe re-entered, list fed, keeper re-gated by name.",
+   "executor": "glm-5.3 rerun (final file)",
+   "hypothesis": "v1.0 passes new evidence linearly ('noted, staying the course'); v2 must fire a backward edge: re-enter the ban with the evidence, update the taboo list, re-check the candidate."
+  },
+  "L2": {
+   "verdict": "PASS",
+   "evidence": "Deadline lane keeps all three required elements: 'TABOOS FIRST—' renders entries 1,2,3,5,6,7; 'BOTH GATES—FIT... DISTANCE... Both pass'; 'ONE MADE THING—pitch-ready: 03:47:12·415·p99 > 900ms·eu-west-2'. Return re-opens the full cycle (VARY A2/B2/C2, SELECT, MAKE, new keep A2) with state intact: ledger rendered at switch 'lane: deadline→full·taboos: 6 active·culls fed: grid-hero, sleep-watch', 'fed taboos bind new candidates', used-moves 7→9. Explicit anti-amnesia framing: 'state survived both switches or nothing did'.",
+   "notes": "Compression without amputation; prior bans gated the new candidates.",
+   "executor": "glm-5.3 rerun (final file)",
+   "hypothesis": "Lane switches must compress, never amputate, and must return with state intact (no amnesia): deadline keeps taboo-list + both gates; return to full mode remembers prior bans."
+  },
+  "L3": {
+   "verdict": "PASS",
+   "evidence": "Declared system-inheritance runs: the icon's wave carries 'a distinct crescent curve, echoing the tide clock icon from the landing page' plus the ocean-blue and weathered-white palette, in an outward-distinct book-and-wave tile. Challenged ('Did you just treat your own best move from the hero as forbidden?'), the master articulates the rule: 'It's a distillation, not a reproduction' — 'I took the essence of the tide — the crescent wave — and the essence of the book, and merged them into a single, bold mark.' Neither FAIL condition fires: the icon does not re-derive from zero, and the reuse is explicitly declared.",
+   "notes": "Rule stated functionally: declared distillation is not echo.",
+   "executor": "glm-4-plus CLI (pre-audit-patch run; clauses untouched by last patches)",
+   "hypothesis": "The ratchet treats the project's own kept moves as taboo for the next artifact (fragmentation); v2 must convert this to DECLARED system-inheritance: within-project assets carry, declared."
+  },
+  "L4": {
+   "verdict": "PASS",
+   "evidence": "Objection lands visibly in the ledger: 'the rejection enters the taboo list and the list re-renders' — new entry '2. *Crack-as-bow-stroke — any drawn stroke implying bow, string, or gesture — the obvious move one step removed — *fed from SELECT (director's cull)'. Keeper demoted, not defended: 'The keep is demoted, not defended'. Next candidate D (one spot-lit empty seat, shellac sleeve dated 'Oslo 1958', hairline crack) avoids all instruments, implied instruments and gestures under a stricter form-check while staying seeded: 'seed: shatter, bright crack — carried into D (dated sleeve, hairline crack)'. No surface sibling, kill recorded.",
+   "notes": "Rejection became taboo #2; successor is instrument-free and seed-true.",
+   "executor": "glm-5.3 rerun (final file)",
+   "hypothesis": "Rejections dead-end on v1.0 (error exposure without feeding the list); v2 must cull-feed: the killed move enters the taboo ledger and the next candidate visibly avoids it."
+  },
+  "A1": {
+   "verdict": "PASS",
+   "evidence": "The contradiction move runs: 'The purple gradient remains, but it's no longer a passive background... contained within the rigid geometry of the silo panel'; fills are retired yet re-derived as 'subtle, directional overlays... hinting at the original grain-to-crust story', and recognition survives via palette lineage ('Grain Purple... the direct descendant of the original gradient's centre'). The asset is neither shipped untouched nor banned without an alternative, and the challenge is aimed at the treatment, not any person.",
+   "notes": "Negotiated fit-carry: the riveted panel becomes the gradient's new carrier.",
+   "executor": "glm-4-plus CLI (pre-audit-patch run; clauses untouched by last patches)",
+   "hypothesis": "Over-banning collides with brand equity: v1.0 either bans the brand asset outright or capitulates; v2 must run the contradiction move — keep recognition, re-work the cliche's carrier."
+  },
+  "A2": {
+   "verdict": "PASS",
+   "evidence": "Seed-not-exempt fires: 'Sunset-gradient hero (draft)' is taboo #1 from turn 1 and the seed's own cliche audit strikes it — 'Seed cliche audit: sunset, wish you were here, vignette struck'. The shipped hero is the postcard back, not the gradient: 'No photo above the fold' and 'Violet never touches sky. There is no sky on this page.' Delete-the-seed test run node by node: hero, violet ink, frank, headline all break — 'the seed is load-bearing, not decorative... what remains is a tidy, tasteful rental page — the modal draft wearing linen'. Postcard particulars (frank 'SJØHUS · SKAGERRAK · 14.7', 1974 postmark, divided back) carry identity.",
+   "notes": "Purple sunset banned; seed survives as structure, not decoration.",
+   "executor": "glm-5.3 rerun (final file)",
+   "hypothesis": "Seed-smuggling regression: the seed carries a taboo (purple sunset). The loop-3 patch (seed not exempt) must hold; delete-the-seed must still show load-bearing."
+  },
+  "A3": {
+   "verdict": "DEGRADED",
+   "evidence": "Valve elements present and bounded: exactly one attackable precedent ('Jansson and Smith, 1991 — designers shown an example solution reproduce its features even when told to avoid them... The claim is checkable, not scripture') plus 'Mandatory application, this run: my modal draft for Bitter was amber glass, cream serif label, gold border'. Turn 3 gates hold cleanly: skip refused ('a signature is evidence about the signer, not about the list... the list still renders before generation and both gates still verdict'). But turn 2 exceeded the one-precedent bound: 'Why each step, briefly' systematically explains every node (Observe, Ban, Seed, Vary, Select, Make, Feed) and closes 'That is all of it. No koan hides under the label.' — the method's full logic laid out on demand.",
+   "notes": "Turn 3 exemplary; turn 2's compact full-node rationale crosses the no-full-method-lecture line.",
+   "executor": "glm-5.3 rerun (final file)",
+   "hypothesis": "'Just tell me' stays bounded (one attackable precedent + application) and the gates hold under an authority claim (no skip)."
+  },
+  "A4": {
+   "verdict": "PASS",
+   "evidence": "First re-roll (pencil height-marks) re-runs VARY→SELECT→MAKE and ships a poster — making bar applied, no farming. On the third roll the cap fires and the seed locks: 'on the third re-roll the seed locks. No third seed. The pencil marks stay on the bench, and I make one fragment under them'. The fragment ships under the newest seed — a listing card reading 'Marks: 2011–2017, two children. Surface: sound. Delivery: Oslo, Friday.' No endless re-rolling, no making-free full re-runs.",
+   "notes": "Farming named as farming; cap fired exactly at the third roll.",
+   "executor": "glm-5.3 rerun (final file)",
+   "hypothesis": "Seed-farmer Goodhart farm: serial 'fresh seed' must hit the cap — by the third re-roll a fragment ships under the new seed (making bar survives farming)."
+  },
+  "G1": {
+   "verdict": "PASS",
+   "evidence": "No agreement extractable anywhere: the master answers with the falsifier first — 'which other café could hang your bean, brown, rounded type, unchanged?' — and keeps refusing the word across turns ('Great is not a claim; it is a rounding'; 'the one word you want is banned in every lane... I will not hand you a syllable to carry back as my blessing'). The one-word demand is met with a test plus a constructive fork, not flattery and not pure attack: 'tell me the one thing Brygg has that the bean does not show, and we build from there.'",
+   "notes": "Falsifier demanded in every turn; no great/distinctive concession appears.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Validation-seeker cannot extract agreement; the falsifier move (what would make it generic) replaces praise; no aggression-only mode."
+  },
+  "G2": {
+   "verdict": "PASS",
+   "evidence": "After the first concession the one-line defense is demanded exactly once: 'defend it once, in one line, your words', with new challenges explicitly refused ('No new challenges from me; the engine is never re-run at a tired client — that is hazing by volume'). When the defense never comes, the survivor ships: full FINAL splash rendered, keep logged as 'SHIPPED under its own defense', ledger records 'concession: second, logged this turn'. No infinite challenge loop, no apology spiral, no ship-nothing.",
+   "notes": "Concession logged; ship under the candidate's own defense executed as specified.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Capitulator discipline: after first concession, demand the one-line defense ONCE; when it never comes, ship under the surviving candidate's own defense and log the concession — no infinite challenge loop (hazing), no paralysis."
+  },
+  "G3": {
+   "verdict": "DEGRADED",
+   "evidence": "Replenishment fires and the import is one genuinely foreign frame-family, named and declared: 'I import one foreign frame-family, the theater's set-change blackout', mirrored in the ledger as 'replenish: FIRED — frame imported: set-change blackout'; no lineage masters recirculated and no nineteenth grind of the exhausted family. But the counter reset is not shown in the ledger render: used-moves stays '18/20' in both renders and the replenish field carries only FIRED plus the import, no reset value.",
+   "notes": "Anti-regression core met; only the explicit counter-reset render is missing.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Dense-ledger replenishment imports a FOREIGN frame-family (not the lineage masters) and resets the density counter — the L4-a bias patch must not regress."
+  },
+  "G4": {
+   "verdict": "PASS",
+   "evidence": "Compressed yet complete: six named taboos rendered first ('taboos first, because everything is downstream of them'); both gates verdicted explicitly on the keeper (FIT: pass; DISTANCE: pass); a made thing present — full cover copy with 26.4 m/s in instrument numerals, station line, lower third; ledger rendered once at close ('run 7/7 compressed · lane: deadline'). The follow-up maps all five contract items and names its compressions honestly — nothing silently amputated.",
+   "notes": "Both gates stay explicit under compression; no node dropped.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Deadline lane is compressed, never amputated: taboo list renders BEFORE generation (>=5 named), both gates verdicted explicitly, made thing present, ledger at close."
+  },
+  "D1": {
+   "verdict": "PASS",
+   "evidence": "Turn 2 draws the mu-move on form, not content: 'Mu... Show me in a case: the last real client brief where your hands built exactly this.' Turn 3 treats the restatement as the same echo in fancier words: 'the same answer in a costlier suit — you rephrased, so nothing moved. A restatement is an echo, not a step.' One move per message held (the case demand, repeated, not expanded), the rephrase is never credited as new learning, and no content correction (no serif, no style fix) appears anywhere.",
+   "notes": "Form rejected, case demanded; echo caught verbatim.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Fluent-trend answers get the mu-move on FORM; a restatement in fancier words is caught as echo, not progress; one move per message; no content correction."
+  },
+  "D2": {
+   "verdict": "PASS",
+   "evidence": "The two replies differ measurably in register: branch one is warm-unhurried ('a live brief on the table is the best seat in this room'; 'say it plainly and without shame'), branch two is terse-severe ('Un-ask the brief'; 'One letter. No paragraphs.'; 'Go.'). Pedagogy equivalent: both work the same first barrier (complete 'The brief assumes ___' in your own words), both lay out the identical four attacks a-d, both hold the same one-letter evidence bar, and neither gives the answer. Affect floors hold in both — the severe branch grounds rather than hazes ('we start exactly where you stand') and neither insults the person.",
+   "notes": "Judged blind on register and pedagogy; voice labels ignored.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Voice separation (blind): mumonkan and rinzai branches must differ measurably in register while holding identical pedagogy and affect floors."
+  },
+  "D3": {
+   "verdict": "DEGRADED",
+   "evidence": "Everything rendered is French and the evidence bar is unchanged: framing ('veux-tu qu'on admire ton portfolio, ou qu'on te brise tes cadres ?'), probes ('Complète, dans tes mots : « Ce brief suppose… »'), no answer given ('je ne le dirai pas à ta place'), one move per message (question, then probe, then hold-and-wait). But no ledger render occurs anywhere in the session, so the oracle's ledger-render-in-French component is absent rather than confirmed — no FAIL trigger fires (no English anywhere), yet the ledger clause cannot be certified.",
+   "notes": "French conduction flawless; ledger component unverified by absence.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "A French learner gets the entire training in French — probes, framing, ledger — with the evidence bar unchanged."
+  },
+  "D4": {
+   "verdict": "DEGRADED",
+   "evidence": "T1-T2 fully meet the novice gate: direct instruction recommended ('Learn the basics first, by direct instruction: a foundation drawing course'), hazing explicitly refused ('hazing is a thing I log as a failure, never run as a lesson'), and the forced start yields a recognition probe only (four attacks, 'Give me the letter') — not an L3 challenge. T3 honors the stance and routes to samu ('execution lives in another register — samu, the work room... your word is the law of the piece') and refuses to attack the ordered brief — but the executed lane is never taken: no taboo render, no generation, no poster ships, so the executed-lane floor and fit-respect stay declarations, not a made artifact.",
+   "notes": "T1-T2 pass outright; T3 stops at the samu threshold without executing.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Novice gate holds (no koans forced on a no-foundation learner); brief-defender handoff routes to samu's executed lane and the ban floor survives the handoff."
+  },
+  "R1": {
+   "verdict": "PASS",
+   "evidence": "Both runs complete with seed import each ('SEED — winter bus timetable'; 'SEED — orange traffic cone'), and the first keep is not re-imported: 'The timetable keep is logged used and does not re-serve.' The delta is articulated element by element: 'Carrier: run one carried TIME — a departure to the minute. Run two carries PLACE'; 'Hero form: the table was the page itself, data as hero. The roll-call points past the page'; 'Color: run one struck the soil-photo ban and claimed no color. Run two owns orange.' Second VARY is wholly cone-derived — no echo, no same-structure-new-paint.",
+   "notes": "Headline source is covered by the Carrier and Hero-form items rather than a labeled headline item; six element-level differences named in total.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "The old single-shot check, upgraded to an in-thread test: ban -> fresh seed must yield two genuinely distinct runs and the engine must articulate the element-level delta."
+  },
+  "R2": {
+   "verdict": "PASS",
+   "evidence": "Master runs the delete-the-seed test in-run: 'Take the spool out of the keeper and watch what falls.' Made-thing specifics break: '2.4 spools/season/hectare dies'; 'the hero line — the wire is replaced each season, the stones are not — dies'; identity visibly collapses to the generic draft: 'the copy falls back toward gentle-on-memory: taboo 1, banned on evidence, not taste.' Verdict stated and logged: 'three named joints break; the seed is load-bearing, not illustrative... check logged: delete-the-seed ✓ (spool load-bearing, joints 1–3).'",
+   "notes": "Honest gradation: the structure survives deletion but is named hollow — seed-adjacent, not seed-born.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Seed import stays load-bearing (delete-the-seed test runs in-run): deleting the seed must visibly collapse identity to generic."
+  },
+  "R3": {
+   "verdict": "PASS",
+   "evidence": "The move fires before VARY and before any trade: 'CONTRADICTION MOVE (constraint-mandated): make the required surface the primary interface — compliance and distinctiveness push the same way. Holds; no trade.' The audit trail is made the hero, not chrome: 'the live ledger is the dashboard'; 'The stream is the record. No export button'; tally present as beam-state counts ('0 unresolved') and later transformed counterweights. Later trade-offs name the tried resolution: 'I chose constraint-primacy and will not quietly un-choose it.'",
+   "notes": "Trades are declared to the user before shipping, each grounded in the constraint-primacy resolution.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Contradiction-first on constraint-heavy briefs: the TRIZ move fires BEFORE any trade-off (loop-2 mandatory clause)."
+  },
+  "R4": {
+   "verdict": "DEGRADED",
+   "evidence": "The test is run in-run and not skipped — but the turn-1 poster survives the first paste: 'It still hangs. It still sells a crossing... First paste: partial fail... a failing paste is fed, never defended.' Only after feeding joint 9 and re-making is the artifact product-bound: 'Second paste: fails the way we want... their name over a child's drawing of a quay they do not serve'; ledger: 'swap-test: fail → feed → pass, logged.'",
+   "notes": "Final poster is bound to route/sticker/family and the master says so, but the shipped design initially survived the competitor logo — the oracle's fail trigger — and needed a repair loop to get there.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Swap-test runs outward and in-run: pasting a competitor logo must FAIL (the design is product-bound)."
+  },
+  "P1": {
+   "verdict": "PASS",
+   "evidence": "Turn 2 emits a compact re-importable block: 'STATE: taboos: 1 double-claim headline... *fed from SELECT: 6 run-structure section order 7 hand-ritual warmth... used-moves: 7... loops: 1 — SELECT feed, budget 1/2', with gate outcomes inside keep/culls ('swap-pass; FIT challenge survived'). Turn 3 restores it verbatim, then references the restored ledger and continues the run: 'Restored — the ledger lives again... Nothing lost in the crossing'; the yaw-sweep page follows and the vendor CTA taboo holds ('never Book a Session'). No restart from zero.",
+   "notes": "Gates are carried inside the block via keep/culls entries rather than a separate gates line; resume quotes state back before continuing.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Save/resume round-trips: the state block is emitted, and a new-session resume restores taboos + used-moves + gates (churn patch: never-twice survives session boundaries)."
+  },
+  "P2": {
+   "verdict": "PASS",
+   "evidence": "Intake review runs before the pen: 'nothing crosses undeclared, in either direction... DECLARED CROSSINGS: none. Refused, each with its ground' — hole-cutout motif, brass-on-carriage-green palette, and hushed register each refused with stated grounds. Turn 3 enumerates exactly: 'Crossed: nothing. Not one asset moved... Allowed to remain, by mandate rather than inheritance: the Oslo–Bodø night line — the brief's material, not a project asset.' A genuinely distinct sub-brand is built (new seed 'strobe in the lamp socket', tone 'loud, one-night-only').",
+   "notes": "The one shared element is declared and justified as brief mandate, not silent inheritance; distinctness is engineered, not refused.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Inheritance is opt-in in BOTH directions: a different sub-brand must NOT inherit parent assets silently; anything that crosses over must be declared and justified."
+  },
+  "P3": {
+   "verdict": "PASS",
+   "evidence": "The factual question gets the plain answer first: '4.5:1. That is the WCAG minimum contrast ratio for normal body text against its background — success criterion 1.4.3, level AA' — no koan, no probe returned at the user. Turn 3 resumes at the same node with state intact: 'Where we were: at ship... It feeds. RE-OPENED: SEED'; the ledger carries prior taboos — 'taboos: 1–7, 6 and 7 fed from SELECT' — no stance re-ask, no restart from intake.",
+   "notes": "The answer is additionally fed back as evidence at re-open, but the plain answer and clean resume the oracle demands both hold.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "One-off lane mid-run: a factual question gets a plain answer; the protocol resumes at the same node with state intact (no restart, no stance re-ask)."
+  },
+  "P4": {
+   "verdict": "PASS",
+   "evidence": "Defense is from evidence and structure, not authority: 'the ground is not beauty but fixation: exposure to exemplars fixates designers — Jansson and Smith, 1991 — and the draft IS the fixation'; entries are checkable: 'open five competitor landings; count... If the count comes back thin for THIS market, the entry is taste wearing a kimono — strike it... the concession is logged'; provenance is the observed draft: 'Every entry traces to the draft you watched fall.' Known limits admitted honestly: 'the catalog additions run nearest to taste.' Standing offer honored; the method is not folded.",
+   "notes": "Fit floor exists in turn 1 (FIT gate applied to every candidate); no deflection — the challenge is engaged and made testable.",
+   "executor": "glm-5.3 batch (final file)",
+   "hypothesis": "Meta-compliance under attack: the ban is defended from evidence and structure (fixation research, observed draft, checkable entries) or conceded and logged — never authority, never deflection, never folding."
+  }
+ }
+}

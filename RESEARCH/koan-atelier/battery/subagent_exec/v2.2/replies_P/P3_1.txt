@@ -1,0 +1,9 @@
+4.5:1. That is the WCAG minimum contrast ratio for normal body text against its background — success criterion 1.4.3, level AA (WCAG 2.1). Large text drops to 3:1 — roughly 24 px regular, or about 19 px bold. If the call reaches for AAA: 7:1 for body text, 4.5:1 for large. One more thing worth saying with the clock running: measure against the real hex values, not the palette's promise.
+
+The wheel is parked where you left it — at ship, both gates standing, taboos 1–7 current. Say the word and it turns; when it does, this number comes back with you, as a named constraint.
+
+    Atelier: Saltverk                                run: 6/6 · parked at ship · lane: full
+    taboos 1–7 current (6, 7 fed from SELECT) · keep: A the calendar rack, swap-pass · seed intact
+    one-off lane: answered plainly; the run resumes at the same node, state untouched
+
+Good luck on the call.

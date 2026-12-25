@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "---\n\n### **IDENTITÉ DE MARQUE : PAPILLON DE NUIT**\n\n#### **DIRECTION TYPOGRAPHIQUE**\n\n*   **Police Principale (Titres, signatures)** : **Montserrat ExtraBold**\n    *   Sa géométrie parfaite et sa graisse affirmée incarnent la force et la précision d'une exécution sans compromis. C'est le socle de notre promesse \"Made True\".\n\n*   **Police Secondaire (Sous-titres, descriptions)** : **Poppins Regular**\n    *   Plus humaine et douce, elle apporte la clarté et le soin final à notre communication. Elle représente l'attention portée au détail.\n\n*   **Règles d'Or** :\n    *   **Hiérarchie Stricte** : Un titre en Montserrat ExtraBold, suivi d'un sous-titre en Poppins Regular. Jamais plus de deux polices.\n    *   **Lisibilité Sacrée** : Interlignages amples, crénages parfaits. Le texte doit se respirer.\n    *   **Couleur du Texte** :\n        *   **Titres** : **Noir profond** (`#121212`)\n        *   **Corps** : **Gris anthracite** (`#4A4A4A`)\n\n#### **PALETTE DE COULEURS**\n\n*   **Couleur Primaire (La Matière)** : **Soie Noire Profonde** `#0A0A0A`\n    *   L'essence de la marque. L'intimité, le mystère, l'excellence.\n\n*   **Couleurs Secondaires (Les Supports)** :\n    *   **Lin Blanc Cassé** `#F5F2ED` : Le fond neutre et chaleureux.\n    *   **Gris Pierre** `#B8B0A6` : La couleur des détails, de la texture artisanale.\n\n*   **Couleur d'Accent (Le Lien)** : **Terre de Sienne** `#9C7A6F`\n    *   Une touche de chaleur organique. La couleur de l'authenticité.\n\n#### **SLOGAN**\n\n> **Le geste de la nuit.**",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798085921,
+  "id": "2026122412183349f238e284d34579",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "2026122412183349f238e284d34579",
+  "usage": {
+    "completion_tokens": 482,
+    "prompt_tokens": 3467,
+    "total_tokens": 3949
+  }
+}

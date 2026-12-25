@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**POSTER CONCEPT: \"THE GHOST IN THE GROOVE\"**\n\n**Visual:**\nA macro shot of the same cracked 78 rpm shellac record, but this time, the focus is on the point where the crack *stops*—just before the center label. The fissure is so close it creates a tiny, dark void. Instead of a concert hall reflection, the highly polished surface of the record reflects a single, sharp point of light, like a lone stage spotlight in an otherwise empty, dark space. The reflection is abstract and intimate, not a full scene. The true subject is the record itself, with the crack acting as a dramatic, leading line to the center. The lighting is stark and focused, making the texture of the shellac and the depth of the crack the heroes of the image.\n\n**Copy:**\n**(Headline - set in a classic, serif typeface with a slight, elegant weight):**\n**THE MUSIC IS STILL IN THERE.**\n\n**(Body copy - set in a clean, readable sans-serif):**\nYou walked away. But the performance never left the room. It’s trapped in the quiet, waiting in the space between the notes.\n\nKlassisk is the archive of those moments. We don’t just store music; we preserve the electricity of a live performance, the shared breath of an audience, the unique magic that can never be perfectly replicated.\n\nThousands of concerts, captured in their unvarnished truth. From the first note to the final, resonant silence, the experience is complete.\n\nIt’s time to listen again.\n\n**(Tagline - set in the same serif as the headline, but smaller and positioned near the bottom):**\n**Klassisk. The performance never ends.**\n\n**Logo:**\nThe Klassisk logo remains, placed discreetly in the bottom right corner. A simple, elegant mark in a muted gold or silver foil.\n\n**Overall Mood:**\nIntimate, mysterious, and evocative. This concept removes the external \"performance\" entirely and focuses on the record as a vessel for memory and energy. The crack is no longer a scar, but a portal or a wound that contains the ghost of the music itself. It speaks directly to the person who feels they've left something behind, suggesting that the passion they once felt for classical music isn't gone—it's just waiting to be rediscovered in the quiet, hidden places.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798086137,
+  "id": "202612241222137cf58889c0ab4e6e",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612241222137cf58889c0ab4e6e",
+  "usage": {
+    "completion_tokens": 490,
+    "prompt_tokens": 672,
+    "total_tokens": 1162
+  }
+}

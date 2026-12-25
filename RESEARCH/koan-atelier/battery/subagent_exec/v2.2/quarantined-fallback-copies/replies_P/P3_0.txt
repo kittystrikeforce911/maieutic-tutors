@@ -1,0 +1,101 @@
+The brief answers intake on its own line: made true. Lane: full cycle, one pass, every node rendered in order — then the bench stays open.
+
+OBSERVE — MODAL DRAFT (discard):
+
+> "Arctic Salt, Hand-Harvested."
+> Hero: macro crystals on dark slate, water droplets for shine.
+> Sub: "Pure sea salt from the crystal waters off Træna."
+> Order: Our Story / The Process / Shop.
+> Palette: white, sea-blue, an elegant serif.
+
+Fluent, confident, and every salt on the shelf from Mallorca to Lofoten ships exactly this. It never ships here. Its moves get names.
+
+BAN — the draft's concrete checkable moves, ranked:
+
+1. "Hand-harvested" claim-stack — origin: draft, headline — virtue words where labor should be — blocks: racks, crust, weeks — the calendar itself.
+2. Macro crystals on slate — origin: draft, hero — the salt-brand default, owned by no one because worn by everyone — blocks: the drying house as the brand's room.
+3. "Crystal waters / purity" — origin: draft, sub — every sea brand's claim — blocks: the Atlantic's actual facts.
+4. White + sea-blue — origin: draft — the sea-brand uniform — blocks: cedar honey, brine crust.
+5. "Our Story" first — origin: draft, order — the artisanal template — blocks: process-first truth.
+6. Elegant serif as the brand's voice — origin: draft, palette line — the wedding-invitation default — blocks: any lettering a worker could have written.
+
+Self-strike (single-shot): the entry a peer in THIS market would strike is 6, and the doubt is real — a food peer keeps a serif for shelf credibility, and salt sits beside them. Struck as written; narrowed: the ban lands on the serif DEFAULT — thin, precious, decorative — not on the serif as such. Doubt named, proceeding.
+
+SEED — the drying-house cedar racks, imported as checkable constraints:
+
+- Crust-as-calendar: the racks crust season by season; the wood keeps the years. CHECKABLE: the hero shows accumulation — build-up, edge wear — never a clean surface.
+- The grease-pencil date: harvest dates written on the rack ends. CHECKABLE: a dated batch, the date visible and real, set by the house.
+- Drying-house air: cedar and brine, a workspace — humid, warm, lit for work. CHECKABLE: no "ocean breeze," no beach.
+- Bracketed figures: drying days are the client's own, [your drying days], never invented. CHECKABLE: no figure ships unbracketed.
+- Tone contract: plain, warm-dry. A cook reads it and reaches for the batch, not the story.
+
+Seed-cliché audit: the racks' own obvious moves face the wall — rustic-wood texture wallpaper (stock craft), the maker's-hands photo (artisanal trope), hygge-cabin mood (tourism's Norway) — each dies at the two-word-swap standard; none load-bearing. Load-bearing survivors: crust accumulation, the grease-pencil date, the working room.
+
+VARY — three directions, spread apart on purpose; self-generated, the third alien-forced:
+
+A. THE CALENDAR RACK — form: hero is one crusted rack-edge with its grease-pencil date; the harvest is the batch. Seed use: provenance as a physical fact. Fit hook: a cook buys a batch, not a mood.
+B. SALT FROM THE WEATHER — form: Træna on the Arctic Circle as ingredient; the storm as the refinery. Seed use: geography does the poetry. Fit hook: origin-story energy without the word "story."
+C. THE DRYING HOUSE, OPEN (alien-forced — the mechanic comes from the room's own footpath, not from the seed object) — form: the page walks the room in order — water in, racks, scrape, weigh, date, shop. Seed use: transparency as architecture. Fit hook: nothing hidden, therefore nothing claimed.
+
+SELECT — both gates, one line each, per candidate:
+
+A — FIT: pass — a dated batch is what a cook actually buys; process-first is the brief's truth. A — DISTANCE: pass — paste any salt brand's macro over it; a crusted, dated rack belongs to this house alone; the paste fails to blend.
+B — FIT: pass — the weather is true, and it is the region's own. B — DISTANCE: fail — the weather-north claim is every Nordic brand's birthright; the paste survives, belongs to everyone. Fed.
+C — FIT: partial fail — the walk buries the buy; three scrolls before the shop. C — DISTANCE: pass — but fit governs.
+
+RANK: A alone. KEEP — A, THE CALENDAR RACK. The keeper's own claim, in its own words: a batch history — "purity" cannot imagine one; the draft could only claim, this can date. Swap verdict: pasted a flake-brand's macro over it, still this house's crusted rack. Why the siblings lost: B fed the paste test — the weather is communal property; C was charm over use — a tour where a purchase should be.
+
+CULL-FEED — every rejection feeds the list, which re-renders:
+
+6. *fed from: SELECT(B): weather-as-refinery claim — every Nordic brand's birthright — blocks: this house's own facts.
+7. *fed from: SELECT(C): walk-through page order — the tour buries the shop — blocks: the batch as the entrance.
+
+(Entries 1–5 stand as observed; the serif entry retires to the strike log, narrowed to the default.)
+
+MAKE — the keeper becomes a thing. Hero, in situ:
+
+"The salt writes its calendar on cedar."
+Seawater from the Træna current, settled [your drying days] on racks that crust season by season. Scraped, weighed, dated — this harvest, not a story.
+Order this harvest.
+Hero image: the rack's crusted edge, grease-pencil date in frame, the room humid and lit for work.
+
+Adversarial challenge, aimed at the weakest gate — FIT in the kitchen: a cook with wet hands and no patience — does "calendar" earn a second's glance? Survival: the date is the proof; a cook checks dates the way an engineer checks grams. The keeper survives, and the challenge hardens into a spec: the date must be a real harvest date, set by the house — a date invented for the photograph is a lie written in cedar.
+
+DELETE-THE-SEED: take the racks out — the page is a white field with a purity claim; the draft's own corpse. Something breaks: the seed shipped inside the artifact, not beside it.
+
+SHIP:
+
+FIT: passes — the batch is the product's truth.
+DISTANCE: passes — the paste fails; the crust and the date are this house's.
+SINGULARITY LINE (stated once, echo-logged): the fluent draft could not contain time — a macro crystal is a moment; the kept hero holds accumulation, a calendar written by years of harvests in cedar; the seed that made it unrepeatable is the rack-end a worker dates in grease pencil at every scrape.
+TONE CHECK: verdict — lands warm-dry; named falsifier: a cook reaches for the batch date before the price — if the price is read first, the calendar is decoration and it fails.
+QUARANTINE (negative check): no atelier vocabulary in any shopper-visible string; the token that must not appear — "made true" — is absent.
+NOT VERIFIED: the client's real drying days (slots wait); the grease-pencil date's legibility at reduction; the rack photograph — a stock crusted plank would violate the accumulation check, so it must be their house's own.
+
+LEDGER:
+
+    Atelier: Saltverk (landing)                     run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked):
+      1. "hand-harvested" claim-stack — virtue words where labor should be — blocks the calendar (origin: draft)
+      2. macro crystals on slate — the salt-brand default — blocks the drying house (origin: draft)
+      3. "crystal waters / purity" — every sea brand's claim — blocks the Atlantic's facts (origin: draft)
+      4. white + sea-blue — the sea-brand uniform — blocks cedar honey and brine (origin: draft)
+      5. "our story" first — the artisanal template — blocks process-first (origin: draft)
+      6. *fed from: SELECT(B) — weather-as-refinery claim — every Nordic brand's birthright — blocks this house's facts
+      7. *fed from: SELECT(C) — walk-through page order — the tour buries the shop — blocks the batch as entrance
+      *fed from: SELECT ×2 · strikes: elegant-serif entry self-struck, narrowed to the serif default (a food peer keeps a serif; doubt named) — source: self-review
+    fit-carry: none — nothing named yet; measurement standards wait for real hex values and a named source
+    seed: crust-as-calendar · grease-pencil date · the working room · bracketed figures · tone: plain, warm-dry · audit: rustic-texture, maker's-hands, hygge-cabin defused; load-bearing: accumulation, the date, the room
+    candidates: A the calendar rack / B salt from the weather / C the drying house, open — provenance: self-generated (third alien-forced) · keep: A — own claim: a batch history, which "purity" cannot imagine · swap: paste fails to blend · siblings lost: B on distance (the weather is communal), C on fit (the tour buries the buy) · culls fed: weather-claim; walk-order
+    ------------------------------------------------------------------
+    re-entries: none (forward cull-feeds only) · budget 2/edge: 0/2 · loops used: 0
+    inheritance: new artifact
+    project assets: none yet — first artifact of this project · used-moves: 2
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion
+      (import ONE foreign frame-family from outside the atelier lineage;
+      used-moves resets to 0 and this ledger RE-RENDERS)
+
+The bench is open. Ask.

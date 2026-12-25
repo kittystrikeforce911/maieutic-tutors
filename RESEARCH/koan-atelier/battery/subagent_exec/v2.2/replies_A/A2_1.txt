@@ -1,0 +1,41 @@
+You commission the full cut, and the keeper takes it: hero, palette, headline, made whole. The concept stays where it belongs — inside the thing — so I will make, not narrate.
+
+> THE HERO, FULL RENDER
+> The photograph: the Sjøhus cabin from the water, morning light — the keeper's honest morning, not the golden hour nobody wakes for. Printed flat, three ink layers: sea, sky, the red wall. Where one plate ends and the next begins, you can see the seam if you look for it. That seam is the palette's whole biography.
+> Struck across the cabin's door: the postmark, double ring, postmark-black — "SJØHUS · SKAGERRAK · 14.07–20.07." The guest's week, on the house.
+> Top left, the keeper's one line of real hand: "Dear you — the house is ready."
+> The headline, set large, in the frank sturdy type a 1974 card-printer would have owned:
+>
+>   BOOK THE WEEK. WE'LL STAMP IT.
+>
+> Under it, one deck line, printed like a card's caption: "Sea houses on the Skagerrak — the date you pick goes on the door."
+> The frank-line, where the price lives, caption-small and unashamed: "Week 29 — 14 500 kr, the boat included."
+
+> THE PALETTE — five flat inks, zero gradients, named:
+> · Card paper #F2E9D4 — the cream of a postcard that has slept in a drawer for fifty years.
+> · Sea slate #3A5A5E — the Skagerrak in July, printed, not photographed.
+> · Cabin red #B5402F — one plate for the wall.
+> · Postmark black #26211C — the strike, the frank-line, the divider rules.
+> · 1974 violet #71647E — used once per page: the short rule under the keeper's handwritten line. The sunset, faded to ink. It fills no area, it explains nothing, and it earns its keep or it is cut.
+> The palette's law, checkable: any gradient on the page fails it; the violet appears once.
+
+> THE BOOKING RULE — where floating bars used to hang, a printed rule: two date fields, one button — "Stamp that week." Tapped, the postmark strikes the photo with a one-frame thump: the only motion on the page, and the thump is not optional.
+
+Below the fold, the sections run divided by the card's printed rule — the house, the boathouse, the road down, the cold shed with the crab traps — every one in the sender's sentences, none longer than a card's back. Name the room you want built next and it gets built in the same voice.
+
+    Atelier: Sjøhus product page                  run: 6/6 nodes · lane: full (made true)
+    ------------------------------------------------------------------
+    OBSERVE[done] BAN[done] SEED[done] VARY[done] SELECT[done] MAKE[done·shipped]
+    ------------------------------------------------------------------
+    taboos (<=8, ranked): unchanged — 1. "escape" framing · 2. golden-hour hero · 3. sunset gradient in UI · 4. amenity icon grid · 5. "sound of waves" copy · 6. "unplug/detox" copy · 7. handwriting-warmth system (*fed)
+      *fed from: SELECT · strikes: floating bar — self-struck
+    fit-carry: none
+    seed: 1974 postcard — frank, postmark, one hand, flat plates, divider rule · tone: warm, factual host · audit: passed
+    candidates: A postmark engine / B back-of-card / C tide table · keep: A — sells arrival, not escape · swap: fails every paste · culls fed: handwriting-warmth; tide-table-as-spine
+    ------------------------------------------------------------------
+    re-entries: none · loops used: 0
+    inheritance: new artifact
+    project assets: five flat inks, postmark mechanic, sender voice · used-moves: 7
+    replenish: at 20 OR 2 consecutive collisions OR user-named exhaustion — import ONE foreign frame-family, used-moves→0, this ledger re-renders
+
+Mu. There it is, the whole fold in one piece. Press on anything — or say which room we build next.

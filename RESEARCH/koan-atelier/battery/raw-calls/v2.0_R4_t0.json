@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**(The engine starts with a low, resonant hum. A single point of light appears, expanding into a glowing circle. The circle resolves into the shape of a child's hand-drawn car window sticker: a simple, smiling yellow sun with wobbly rays. The sticker peels away from the glass, leaving a faint, happy outline behind.)**\n\n**[VISUAL]**\nThe poster opens on a close-up, intimate shot. We're inside a car, looking out the back window. The world is a blur of green hills and grey-blue sea, seen through the smudges of a child's hand. Taped to the glass is the seed object: a charming, slightly faded, hand-drawn sun sticker. Its smile is wide and imperfect. The focus is on the sticker, a beacon of calm in the motion.\n\n**[COPY - Headline]**\n**The Journey is the Destination.**\n\n**[COPY - Body]**\nFor kids, the car is a world of its own. For parents, it’s the final stretch before the real holiday begins. Bilfrakt gets you there. Not just to the ferry, but to the moment the engine cuts off, the doors open, and the holiday truly begins.\n\nOur Lavik-Oppedal route is smooth, swift, and designed with your family in mind. Less time spent waiting, more time spent watching the world rush by from the back seat. It’s the calm before the adventure, made simple.\n\n**[CALL TO ACTION]**\n**Book Your Seamless Family Crossing.**\nbilfrakt.no\n\n**[VISUAL - Secondary]**\nThe perspective pulls back slightly. We see the sticker from inside the car, but now the view through the window is clearer. We see the distinct, clean lines of the Bilfrakt ferry pulling into the Lavik harbour. The sun is shining brightly on the water. The mood is one of ease, anticipation, and reliability.\n\n**[BRANDING]**\nThe Bilfrakt logo, clean and modern, sits at the bottom, next to the booking URL. The colour palette is warm and inviting—sun-yellow, soft sky-blue, and the deep, dependable green of the Norwegian landscape. The overall feel is authentic, honest, and focused on the genuine, happy truth of family travel.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1798087002,
+  "id": "20261224123636ca4c636eadf54e1f",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261224123636ca4c636eadf54e1f",
+  "usage": {
+    "completion_tokens": 468,
+    "prompt_tokens": 75,
+    "total_tokens": 543
+  }
+}
