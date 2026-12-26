@@ -494,7 +494,10 @@ accounting, including tracked-down sources, is in
 
 [CONTRIBUTING.md](CONTRIBUTING.md) — how to add a skill to the pack.
 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) — Contributor Covenant.
-[LICENSE](LICENSE) — MIT.
+[LICENSE](LICENSE) — MIT + NO CLAUDE License (MITNC-1.0), source-available and
+not OSI open source; it excludes Anthropic, PBC from the rights granted. The
+imported Jane Street socratic-tutor file remains MIT
+([LICENSES/jane-street-mit.txt](LICENSES/jane-street-mit.txt)).
 One rule from the pack applies to the repository itself: levels are earned, not
 given. The README's narration runs on the **Here Be Dragons** thread: seventeen
 explorers sent out against the dragons that hide in reasoning and in everything

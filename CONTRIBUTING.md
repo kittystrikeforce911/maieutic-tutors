@@ -211,7 +211,11 @@ legible.
 
 Contributions are attributed to their authors in `ATTRIBUTION.md`, which is updated
 with every merge. Works merged without a named author are designated to the pack
-author (kittystrikeforce911) under the repository's MIT license, consistent with the
-existing designation of the pack's author-less works.
+author (kittystrikeforce911) under the repository's MIT + NO CLAUDE License
+(MITNC-1.0), consistent with the existing designation of the pack's author-less
+works. Contributions that quote or copy third-party MIT or other work keep that
+work's original license.
 
-Conduct: see `CODE_OF_CONDUCT.md`. License: see `LICENSE`.
+Conduct: see `CODE_OF_CONDUCT.md`. License: see `LICENSE` (MITNC-1.0 for this
+pack; the imported `SKILLS/socratic-tutor/SKILL.md` remains MIT under
+`LICENSES/jane-street-mit.txt`).

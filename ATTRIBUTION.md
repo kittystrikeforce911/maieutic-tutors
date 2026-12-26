@@ -9,7 +9,7 @@ checks on the two public sources named inside the pack.
 
 | Work | Attribution | Evidence |
 |---|---|---|
-| `SKILLS/socratic-tutor/SKILL.md` | Jane Street, `janestreet/agent_skills` (MIT) | Byte-identical to the published file at `raw.githubusercontent.com/janestreet/agent_skills/master/socratic-tutor/SKILL.md` (5,243 bytes, verified on the packaging date). Shipped unchanged, per that repository's MIT license. |
+| `SKILLS/socratic-tutor/SKILL.md` | Jane Street, `janestreet/agent_skills` (MIT) | Byte-identical to the published file at `raw.githubusercontent.com/janestreet/agent_skills/master/socratic-tutor/SKILL.md` (5,243 bytes, verified on the packaging date). Shipped unchanged, per that repository's MIT license; full text preserved at [`LICENSES/jane-street-mit.txt`](LICENSES/jane-street-mit.txt). |
 
 This one file is the imported root; every other skill in the pack was derived from it
 by the research programs annexed under `RESEARCH/`.
@@ -42,6 +42,11 @@ following are designated to **kittystrikeforce911** as author and publisher:
 - The whiteboard and other images under `ASSETS/`.
 - The repository scaffolding: README, this file, CONTRIBUTING, CODE_OF_CONDUCT,
   the EVALS/ harness and testing protocol.
+
+The pack's own works are published under the MIT + NO CLAUDE License (MITNC-1.0),
+published by The Shop at `github.com/the-shop/mitnc`; see `LICENSE`. The imported
+Jane Street root file remains under its upstream MIT license, preserved at
+[`LICENSES/jane-street-mit.txt`](LICENSES/jane-street-mit.txt).
 
 ## Quoted material inside the skills
 
